@@ -297,29 +297,13 @@
             "fabric_brand::ري ثوب": false,
             "fabric_brand::زخرفات": false
           },
-          "categories": {}
-        },
-        "audienceCategories": {
-          "kids": [
-            "1553846913",
-            "779809154",
-            "2011049884",
-            "1089963350",
-            "1716102369"
-          ],
-          "men": [
-            "1693788052",
-            "919750293",
-            "1835961503",
-            "1265055819",
-            "519551816",
-            "985266506",
-            "1611322960"
-          ],
-          "women": [
-            "1824113488",
-            "140706130"
-          ]
+          "categories": {},
+          "presentation": {
+            "style": "image",
+            "fabric_type": "image",
+            "fabric_feel": "image",
+            "fabric_design": "image"
+          }
         },
         "autoLoadMoreProducts": true,
         "availabilitySort": {
@@ -484,143 +468,157 @@
         "hideNativeSidebar": true,
         "hideNativeSort": true,
         "i18n": {
-          "apply": {
-            "ar": "عرض النتائج",
-            "en": "Show results"
+          "visualFilters": {
+            "ar": "الفلاتر المصورة",
+            "en": "Visual filters"
           },
-          "cached": {
-            "ar": "تم تحميل {{n}} منتج من الذاكرة المؤقتة",
-            "en": "Loaded {{n}} products from cache"
+          "sortRecommended": {
+            "ar": "موصى به",
+            "en": "Recommended"
           },
-          "clear": {
-            "ar": "مسح",
-            "en": "Clear"
+          "sortLatest": {
+            "ar": "الأحدث",
+            "en": "Latest"
           },
-          "close": {
-            "ar": "إغلاق",
-            "en": "Close"
+          "sortSales": {
+            "ar": "الأكثر مبيعاً",
+            "en": "Best selling"
           },
-          "currency": {
-            "ar": "ر.س",
-            "en": "SAR"
+          "sortPriceLow": {
+            "ar": "السعر: من الأقل",
+            "en": "Price: low to high"
           },
-          "empty": {
-            "ar": "لا توجد خيارات متاحة",
-            "en": "No options available"
-          },
-          "fields": {
-            "color": {
-              "ar": "اللون",
-              "en": "Color"
-            },
-            "fabric_brand": {
-              "ar": "براند الشماغ",
-              "en": "Brand"
-            },
-            "fabric_country": {
-              "ar": "بلد القماش",
-              "en": "Origin"
-            },
-            "fabric_design": {
-              "ar": "التصميم",
-              "en": "Design"
-            },
-            "fabric_feel": {
-              "ar": "قوام القماش",
-              "en": "Feel"
-            },
-            "fabric_season": {
-              "ar": "الموسم",
-              "en": "Season"
-            },
-            "fabric_type": {
-              "ar": "نوع القماش",
-              "en": "Fabric"
-            },
-            "fabric_use": {
-              "ar": "الاستعمال",
-              "en": "Use"
-            },
-            "price": {
-              "ar": "السعر",
-              "en": "Price"
-            },
-            "size": {
-              "ar": "المقاس",
-              "en": "Size"
-            },
-            "style": {
-              "ar": "الوقفة",
-              "en": "Style"
-            }
+          "sortPriceHigh": {
+            "ar": "السعر: من الأعلى",
+            "en": "Price: high to low"
           },
           "filter": {
             "ar": "تصفية",
             "en": "Filter"
           },
-          "limitedSizes": {
-            "ar": "مقاسات محدودة",
-            "en": "Limited sizes"
-          },
-          "loadMore": {
-            "ar": "عرض المزيد ({{n}})",
-            "en": "Load more ({{n}})"
-          },
-          "loading": {
-            "ar": "جاري تحميل المنتجات",
-            "en": "Loading products"
-          },
-          "loadingMeta": {
-            "ar": "جاري قراءة الحقول المخصصة",
-            "en": "Reading custom fields"
-          },
-          "loadingOptions": {
-            "ar": "جاري تجهيز الخيارات",
-            "en": "Preparing options"
-          },
-          "mySizeFirst": {
-            "ar": "المتوفر بمقاسك {{size}} أولاً",
-            "en": "Your size {{size}} in stock first"
-          },
-          "mySizeOff": {
-            "ar": "إلغاء",
-            "en": "Turn off"
-          },
-          "noProducts": {
-            "ar": "لا توجد منتجات مطابقة للفلاتر المختارة",
-            "en": "No products match the selected filters"
-          },
-          "noSearch": {
-            "ar": "لا توجد نتائج مطابقة",
-            "en": "No matching results"
-          },
-          "priceFrom": {
-            "ar": "من",
-            "en": "From"
-          },
-          "priceNote": {
-            "ar": "السعر النهائي شامل الضريبة",
-            "en": "Final price includes VAT"
-          },
-          "priceTo": {
-            "ar": "إلى",
-            "en": "To"
+          "sort": {
+            "ar": "ترتيب",
+            "en": "Sort"
           },
           "reset": {
             "ar": "مسح الكل",
             "en": "Clear all"
           },
+          "apply": {
+            "ar": "عرض النتائج",
+            "en": "Show results"
+          },
+          "close": {
+            "ar": "إغلاق",
+            "en": "Close"
+          },
+          "clear": {
+            "ar": "مسح",
+            "en": "Clear"
+          },
+          "empty": {
+            "ar": "لا توجد خيارات متاحة",
+            "en": "No options available"
+          },
+          "noProducts": {
+            "ar": "لا توجد منتجات مطابقة للفلاتر المختارة",
+            "en": "No products match the selected filters"
+          },
           "results": {
             "ar": "النتائج: {{n}} من {{total}}",
             "en": "Results: {{n}} of {{total}}"
+          },
+          "loading": {
+            "ar": "جاري تحميل المنتجات",
+            "en": "Loading products"
+          },
+          "loadingOptions": {
+            "ar": "جاري تجهيز الخيارات",
+            "en": "Preparing options"
+          },
+          "loadingMeta": {
+            "ar": "جاري قراءة الحقول المخصصة",
+            "en": "Reading custom fields"
           },
           "search": {
             "ar": "ابحث في {{field}}",
             "en": "Search {{field}}"
           },
-          "sort": {
-            "ar": "ترتيب",
-            "en": "Sort"
+          "noSearch": {
+            "ar": "لا توجد نتائج مطابقة",
+            "en": "No matching results"
+          },
+          "priceNote": {
+            "ar": "السعر النهائي شامل الضريبة",
+            "en": "Final price includes VAT"
+          },
+          "priceFrom": {
+            "ar": "من",
+            "en": "From"
+          },
+          "priceTo": {
+            "ar": "إلى",
+            "en": "To"
+          },
+          "currency": {
+            "ar": "ر.س",
+            "en": "SAR"
+          },
+          "loadMore": {
+            "ar": "عرض المزيد ({{n}})",
+            "en": "Load more ({{n}})"
+          },
+          "mySizeFirst": {
+            "ar": "المتوفر بمقاسك {{size}} أولاً",
+            "en": "Your size {{size}} in stock first"
+          },
+          "mySizeTitle": {
+            "ar": "رتّب حسب مقاسك",
+            "en": "Sort by your size"
+          },
+          "mySizePrompt": {
+            "ar": "سؤالين وتظهر الثياب المتوفرة بمقاسك أولاً",
+            "en": "Two questions, then your size shows first"
+          },
+          "mySizeSet": {
+            "ar": "حدد مقاسك",
+            "en": "Set my size"
+          },
+          "mySizeEdit": {
+            "ar": "تغيير المقاس",
+            "en": "Change size"
+          },
+          "mySizeSub": {
+            "ar": "سؤالين. بدون شريط قياس.",
+            "en": "Two questions. No measuring tape."
+          },
+          "mySizeHeight": {
+            "ar": "طولك",
+            "en": "Your height"
+          },
+          "mySizeShirt": {
+            "ar": "مقاس قميصك المعتاد",
+            "en": "Your usual shirt size"
+          },
+          "mySizeResult": {
+            "ar": "مقاسك: الطول {{length}} · العرض {{width}}",
+            "en": "Your size: length {{length}} · width {{width}}"
+          },
+          "mySizeApply": {
+            "ar": "اعرض مقاسي أولاً",
+            "en": "Show my size first"
+          },
+          "limitedSizes": {
+            "ar": "مقاسات محدودة",
+            "en": "Limited sizes"
+          },
+          "cached": {
+            "ar": "تم تحميل {{n}} منتج من الذاكرة المؤقتة",
+            "en": "Loaded {{n}} products from cache"
+          },
+          "mySizeOff": {
+            "ar": "إلغاء",
+            "en": "Turn off"
           }
         },
         "maxAutoFilters": 8,
@@ -724,107 +722,227 @@
             "field": "fabric_brand"
           }
         ],
-        "visualFields": [
-          "style",
-          "fabric_type",
-          "fabric_feel",
-          "fabric_design"
-        ],
-        "visualImages": [
-          {
-            "value": "وقفة كاملة",
-            "valueEn": "Full collar",
-            "field": "",
-            "audience": "",
-            "image": ""
-          },
-          {
-            "value": "قماش ياباني",
-            "valueEn": "Japanese fabric",
-            "field": "fabric_type",
-            "audience": "",
-            "image": ""
-          },
-          {
-            "value": "لا يتجعد",
-            "valueEn": "Wrinkle-free",
-            "field": "fabric_feel",
-            "audience": "",
-            "image": ""
-          },
-          {
-            "value": "جاكيت وسديري",
-            "valueEn": "Jacket and vest",
-            "field": "product_type",
-            "audience": "",
-            "image": "https://cdn.files.salla.network/homepage/2024087497/9deecdc0-595d-44b0-9e4c-a1069c905eb9-original.webp"
-          }
-        ],
-        "winterCollection": {
-          "categoryId": "2018055670",
-          "enabled": true,
-          "fieldName": "شتاء 2026",
-          "kidsSources": [
-            {
-              "ar": "ثوب",
-              "categoryId": "779809154",
-              "en": "Thobe",
-              "key": "thobe"
-            },
-            {
-              "ar": "أشمغة",
-              "categoryId": "2011049884",
-              "en": "Shemaghs",
-              "key": "shemagh"
-            },
-            {
-              "ar": "جلابيات",
-              "categoryId": "140706130",
-              "en": "Jalabiya",
-              "key": "jalabiya"
-            },
-            {
-              "ar": "جاكيت وسديري",
-              "categoryId": "1716102369",
-              "en": "Jacket and vest",
-              "key": "jacket"
-            }
-          ],
-          "label": {
-            "ar": "كولكشن الشتاء",
-            "en": "Winter Collection"
-          },
-          "showOnCategoryIds": [
-            2018055670
-          ],
-          "sources": [
-            {
-              "ar": "ثوب",
-              "categoryId": "919750293",
-              "en": "Thobe",
-              "key": "thobe"
-            },
-            {
-              "ar": "أشمغة",
-              "categoryId": "1835961503",
-              "en": "Shemaghs",
-              "key": "shemagh"
-            },
-            {
-              "ar": "جلابيات",
-              "categoryId": "519551816",
-              "en": "Jalabiya",
-              "key": "jalabiya"
-            },
-            {
-              "ar": "جاكيت وسديري",
-              "categoryId": "1611322960",
-              "en": "Jacket and vest",
-              "key": "jacket"
-            }
-          ]
-        },
         "fieldAliases": [
+          {
+            "label": "اللون",
+            "field": "color"
+          },
+          {
+            "label": "لون المنتج",
+            "field": "color"
+          },
+          {
+            "label": "الالوان",
+            "field": "color"
+          },
+          {
+            "label": "الألوان",
+            "field": "color"
+          },
+          {
+            "label": "color",
+            "field": "color"
+          },
+          {
+            "label": "المقاس",
+            "field": "size"
+          },
+          {
+            "label": "مقاس المنتج",
+            "field": "size"
+          },
+          {
+            "label": "المقاسات",
+            "field": "size"
+          },
+          {
+            "label": "size",
+            "field": "size"
+          },
+          {
+            "label": "براند القماش",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "براند الشماغ",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "البراند",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "الماركة",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "الاستعمال",
+            "field": "fabric_use"
+          },
+          {
+            "label": "المنشا",
+            "field": "fabric_country"
+          },
+          {
+            "label": "المنشأ",
+            "field": "fabric_country"
+          },
+          {
+            "label": "نوع القماش",
+            "field": "fabric_type"
+          },
+          {
+            "label": "القماش",
+            "field": "fabric_type"
+          },
+          {
+            "label": "الخامة",
+            "field": "fabric_type"
+          },
+          {
+            "label": "الموسم",
+            "field": "fabric_season"
+          },
+          {
+            "label": "القوام",
+            "field": "fabric_feel"
+          },
+          {
+            "label": "التصميم",
+            "field": "fabric_design"
+          },
+          {
+            "label": "الوقفة",
+            "field": "style"
+          },
+          {
+            "label": "نوع الوقفة",
+            "field": "style"
+          },
+          {
+            "label": "تصميم الثوب",
+            "field": "style"
+          },
+          {
+            "label": "قصة الثوب",
+            "field": "style"
+          },
+          {
+            "label": "fabric color",
+            "field": "color"
+          },
+          {
+            "label": "fabric colour",
+            "field": "color"
+          },
+          {
+            "label": "product color",
+            "field": "color"
+          },
+          {
+            "label": "product colour",
+            "field": "color"
+          },
+          {
+            "label": "colour",
+            "field": "color"
+          },
+          {
+            "label": "fabric brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "fabric use",
+            "field": "fabric_use"
+          },
+          {
+            "label": "fabric type",
+            "field": "fabric_type"
+          },
+          {
+            "label": "fabric season",
+            "field": "fabric_season"
+          },
+          {
+            "label": "fabric feel",
+            "field": "fabric_feel"
+          },
+          {
+            "label": "fabric texture",
+            "field": "fabric_feel"
+          },
+          {
+            "label": "fabric design",
+            "field": "fabric_design"
+          },
+          {
+            "label": "fabric country",
+            "field": "fabric_country"
+          },
+          {
+            "label": "fabric origin",
+            "field": "fabric_country"
+          },
+          {
+            "label": "country of origin",
+            "field": "fabric_country"
+          },
+          {
+            "label": "origin",
+            "field": "fabric_country"
+          },
+          {
+            "label": "style",
+            "field": "style"
+          },
+          {
+            "label": "collar",
+            "field": "style"
+          },
+          {
+            "label": "collar style",
+            "field": "style"
+          },
+          {
+            "label": "الياقة",
+            "field": "style"
+          },
+          {
+            "label": "الياقه",
+            "field": "style"
+          },
+          {
+            "label": "season",
+            "field": "fabric_season"
+          },
+          {
+            "label": "material",
+            "field": "fabric_type"
+          },
+          {
+            "label": "الطول",
+            "field": "length"
+          },
+          {
+            "label": "length",
+            "field": "length"
+          },
+          {
+            "label": "thobe length",
+            "field": "length"
+          },
+          {
+            "label": "العرض",
+            "field": "width"
+          },
+          {
+            "label": "width",
+            "field": "width"
+          },
           {
             "label": "لون الثوب",
             "field": "color"
@@ -1017,72 +1135,6 @@
             ]
           }
         ],
-        "visualTiles": [
-          {
-            "field": "thobe_type",
-            "value": "رسمي",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.files.salla.network/other/2024087497/648f95f6-b124-4142-a3fe-d221b551feed-original.webp"
-          },
-          {
-            "field": "fabric_feature",
-            "value": "عصري",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.salla.sa/PdBQYz/79af03cb-efe1-4e64-be9a-3f40fa49977b-333.33333333333x500-faIyjWX9Pj4CuvzsdRFf6uTpao7VL929lVLAUzvA.jpg"
-          },
-          {
-            "field": "fabric_feature",
-            "value": "مطرز",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.salla.sa/PdBQYz/829a3165-110c-4919-8f1a-85cfd85e99fd-333.33333333333x500-spQbg38xkLITv3iaHbmXXrLhb1ZZEyih7RdcjtcP.jpg"
-          },
-          {
-            "field": "fabric_feature",
-            "value": "ياباني",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.salla.sa/PdBQYz/e8bbcf65-1493-491e-881f-4309d976873d-333.33333333333x500-MQkgdkWjmNLQ4su6IvIyNyKNzNetW3EY9gbzcVpe.jpg"
-          },
-          {
-            "field": "fabric_feature",
-            "value": "سميراميس",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.salla.sa/PdBQYz/7cd99c9c-5471-4126-8ddb-3a4746b74cba-333.33333333333x500-hsqmKlOG9Uogg3C60YhstN1cUks37Mub6NbIhjkx.jpg"
-          },
-          {
-            "field": "fabric_feature",
-            "value": "مودال",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.salla.sa/PdBQYz/571b5aea-c842-48b1-8684-dd98a353e7ac-333.33333333333x500-LJ8f6AqRNnIaTqIrooeRDsDquFZuwVd1OGV1NVKF.jpg"
-          },
-          {
-            "field": "fabric_feature",
-            "value": "ملمس الصوف",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.files.salla.network/other/2024087497/67f5292c-8421-4747-802e-dd905b2af71b-original.webp"
-          },
-          {
-            "field": "fabric_season",
-            "value": "شتوي",
-            "label": "",
-            "labelEn": "",
-            "audience": "",
-            "image": "https://cdn.files.salla.network/other/2024087497/ddc33356-ad27-46f2-96ef-258f4343b59f-original.webp"
-          }
-        ],
         "visualTilesEnabled": true,
         "visualOrder": [
           {
@@ -1181,6 +1233,1258 @@
             "field": "fabric_brand",
             "value": "زخرفات"
           }
+        ],
+        "categoryRegistry": [
+          {
+            "id": "1693788052",
+            "ar": "رجالي",
+            "en": "Men",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1693788052",
+                "image": "",
+                "name": "رجالي"
+              }
+            ],
+            "menuAliases": [
+              "رجالي"
+            ]
+          },
+          {
+            "id": "604593805",
+            "ar": "شبابي",
+            "en": "Youth",
+            "audience": "",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "604593805",
+                "image": "",
+                "name": "شبابي"
+              }
+            ],
+            "menuAliases": [
+              "شبابي"
+            ]
+          },
+          {
+            "id": "1553846913",
+            "ar": "أطفال",
+            "en": "Kids",
+            "audience": "kids",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1553846913",
+                "image": "",
+                "name": "أطفال"
+              }
+            ],
+            "menuAliases": [
+              "ولادي",
+              "أطفال"
+            ]
+          },
+          {
+            "id": "1824113488",
+            "ar": "نسائي",
+            "en": "Women",
+            "audience": "women",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1824113488",
+                "image": "",
+                "name": "نسائي"
+              }
+            ],
+            "menuAliases": [
+              "نسائي"
+            ]
+          },
+          {
+            "id": "919750293",
+            "ar": "ثوب",
+            "en": "Thobe",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "919750293",
+                "image": "",
+                "name": "ثوب — رجال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "779809154",
+            "ar": "ثوب",
+            "en": "Thobe",
+            "audience": "kids",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "779809154",
+                "image": "",
+                "name": "ثوب — أطفال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1835961503",
+            "ar": "شماغ",
+            "en": "Shemagh",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1835961503",
+                "image": "",
+                "name": "شماغ — رجال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "2011049884",
+            "ar": "شماغ",
+            "en": "Shemagh",
+            "audience": "kids",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "2011049884",
+                "image": "",
+                "name": "شماغ — أطفال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1265055819",
+            "ar": "الملابس الداخلية",
+            "en": "Underwear",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1265055819",
+                "image": "",
+                "name": "الملابس الداخلية — رجال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1089963350",
+            "ar": "الملابس الداخلية",
+            "en": "Underwear",
+            "audience": "kids",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1089963350",
+                "image": "",
+                "name": "الملابس الداخلية — أطفال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "519551816",
+            "ar": "جلابيات",
+            "en": "Jalabiya",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "519551816",
+                "image": "",
+                "name": "جلابيات — رجال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "140706130",
+            "ar": "جلابيات",
+            "en": "Jalabiya",
+            "audience": "women",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "140706130",
+                "image": "",
+                "name": "جلابيات — أطفال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "985266506",
+            "ar": "أحذية",
+            "en": "Shoes",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "985266506",
+                "image": "",
+                "name": "أحذية — رجال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1611322960",
+            "ar": "جاكيت وسديري",
+            "en": "Jacket and vest",
+            "audience": "men",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1611322960",
+                "image": "",
+                "name": "جاكيت وسديري — رجال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1716102369",
+            "ar": "جاكيت وسديري",
+            "en": "Jacket and vest",
+            "audience": "kids",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1716102369",
+                "image": "",
+                "name": "جاكيت وسديري — أطفال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "476202123",
+            "ar": "عباية",
+            "en": "Abaya",
+            "audience": "",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "476202123",
+                "image": "",
+                "name": "عباية — نسائي"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1617996248",
+            "ar": "اوتليت",
+            "en": "Outlet",
+            "audience": "",
+            "headerLabel": true,
+            "images": [
+              {
+                "audience": "",
+                "id": "1617996248",
+                "image": "",
+                "name": "اوتليت"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "2018055670",
+            "ar": "كولكشن الشتاء",
+            "en": "Winter Collection",
+            "audience": "men",
+            "headerLabel": false,
+            "images": [
+              {
+                "audience": "men",
+                "id": "2018055670",
+                "image": "",
+                "name": "كولكشن الشتاء — رجال"
+              },
+              {
+                "audience": "kids",
+                "id": "2018055670",
+                "image": "",
+                "name": "كولكشن الشتاء — أطفال"
+              }
+            ],
+            "menuAliases": []
+          },
+          {
+            "id": "1373419672",
+            "ar": "عروض الجمعة البيضاء",
+            "en": "White Friday Offers",
+            "audience": "men",
+            "headerLabel": false,
+            "images": [],
+            "menuAliases": []
+          },
+          {
+            "id": "1796555749",
+            "ar": "عروض الجمعة البيضاء",
+            "en": "White Friday Offers",
+            "audience": "kids",
+            "headerLabel": false,
+            "images": [],
+            "menuAliases": []
+          }
+        ],
+        "filterDefinitions": {
+          "fieldDefinitions": [
+            {
+              "field": "style",
+              "ar": "الوقفة",
+              "en": "Style",
+              "override": false
+            },
+            {
+              "field": "color",
+              "ar": "اللون",
+              "en": "Color",
+              "override": false
+            },
+            {
+              "field": "fabric_brand",
+              "ar": "براند الشماغ",
+              "en": "Brand",
+              "override": false
+            },
+            {
+              "field": "fabric_use",
+              "ar": "الاستعمال",
+              "en": "Use",
+              "override": false
+            },
+            {
+              "field": "fabric_country",
+              "ar": "بلد القماش",
+              "en": "Origin",
+              "override": false
+            },
+            {
+              "field": "fabric_type",
+              "ar": "نوع القماش",
+              "en": "Fabric",
+              "override": false
+            },
+            {
+              "field": "fabric_season",
+              "ar": "الموسم",
+              "en": "Season",
+              "override": false
+            },
+            {
+              "field": "fabric_feel",
+              "ar": "قوام القماش",
+              "en": "Feel",
+              "override": false
+            },
+            {
+              "field": "fabric_design",
+              "ar": "التصميم",
+              "en": "Design",
+              "override": false
+            },
+            {
+              "field": "thobe_type",
+              "ar": "نوع الثوب",
+              "en": "Thobe type",
+              "override": false
+            },
+            {
+              "field": "fabric_feature",
+              "ar": "ميزة القماش",
+              "en": "Fabric feature",
+              "override": false
+            },
+            {
+              "field": "collar_type",
+              "ar": "نوع الرقبة",
+              "en": "Collar type",
+              "override": false
+            },
+            {
+              "field": "size",
+              "ar": "المقاس",
+              "en": "Size",
+              "override": false
+            },
+            {
+              "field": "price",
+              "ar": "السعر",
+              "en": "Price",
+              "override": false
+            },
+            {
+              "field": "product_type",
+              "ar": "النوع",
+              "en": "Type",
+              "override": false
+            },
+            {
+              "field": "length",
+              "ar": "الطول",
+              "en": "Length",
+              "override": false
+            },
+            {
+              "field": "width",
+              "ar": "العرض",
+              "en": "Width",
+              "override": false
+            }
+          ],
+          "visualAliases": [
+            {
+              "name": "ربع وقفة",
+              "field": "style",
+              "label": "ربع وقفة"
+            },
+            {
+              "name": "نص وقفة",
+              "field": "style",
+              "label": "نص وقفة"
+            },
+            {
+              "name": "نصف وقفة",
+              "field": "style",
+              "label": "نص وقفة"
+            },
+            {
+              "name": "وقفة كاملة",
+              "field": "style",
+              "label": "وقفة كاملة"
+            },
+            {
+              "name": "قماش ياباني",
+              "field": "fabric_type",
+              "label": "قماش ياباني"
+            },
+            {
+              "name": "ياباني",
+              "field": "fabric_type",
+              "label": "قماش ياباني"
+            },
+            {
+              "name": "لا يتجعد",
+              "field": "fabric_feel",
+              "label": "لا يتجعد"
+            },
+            {
+              "name": "ضد التجعد",
+              "field": "fabric_feel",
+              "label": "لا يتجعد"
+            },
+            {
+              "name": "مقاوم للتجعد",
+              "field": "fabric_feel",
+              "label": "لا يتجعد"
+            }
+          ],
+          "preferredVisualOrder": [
+            "ربع وقفة",
+            "نص وقفة",
+            "وقفة كاملة",
+            "قماش ياباني",
+            "لا يتجعد"
+          ],
+          "fieldOrder": [
+            "style",
+            "color",
+            "size",
+            "fabric_type",
+            "fabric_feel",
+            "fabric_design",
+            "fabric_brand",
+            "fabric_country",
+            "fabric_season",
+            "fabric_use",
+            "thobe_type",
+            "fabric_feature",
+            "collar_type",
+            "price"
+          ],
+          "excludedLabels": [
+            "رمز خاص",
+            "الرمز",
+            "رقم المنتج",
+            "رقم الموديل",
+            "الباركود",
+            "sku",
+            "ملاحظة",
+            "ملاحظات",
+            "الوصف"
+          ],
+          "fallbackColors": [
+            {
+              "name": "ابيض",
+              "hex": "#ffffff",
+              "en": "White"
+            },
+            {
+              "name": "أبيض",
+              "hex": "#ffffff",
+              "en": ""
+            },
+            {
+              "name": "white",
+              "hex": "#ffffff",
+              "en": ""
+            },
+            {
+              "name": "اسود",
+              "hex": "#111111",
+              "en": "Black"
+            },
+            {
+              "name": "أسود",
+              "hex": "#111111",
+              "en": ""
+            },
+            {
+              "name": "black",
+              "hex": "#111111",
+              "en": ""
+            },
+            {
+              "name": "كحلي",
+              "hex": "#1b365d",
+              "en": "Navy"
+            },
+            {
+              "name": "navy",
+              "hex": "#1b365d",
+              "en": ""
+            },
+            {
+              "name": "رمادي",
+              "hex": "#8b8680",
+              "en": "Grey"
+            },
+            {
+              "name": "gray",
+              "hex": "#8b8680",
+              "en": ""
+            },
+            {
+              "name": "grey",
+              "hex": "#8b8680",
+              "en": ""
+            },
+            {
+              "name": "بيج",
+              "hex": "#d4c4a8",
+              "en": "Beige"
+            },
+            {
+              "name": "beige",
+              "hex": "#d4c4a8",
+              "en": ""
+            },
+            {
+              "name": "كريمي",
+              "hex": "#efe6d6",
+              "en": "Cream"
+            },
+            {
+              "name": "cream",
+              "hex": "#efe6d6",
+              "en": ""
+            },
+            {
+              "name": "بني",
+              "hex": "#6f4b32",
+              "en": "Brown"
+            },
+            {
+              "name": "brown",
+              "hex": "#6f4b32",
+              "en": ""
+            },
+            {
+              "name": "ذهبي",
+              "hex": "#c2a15b",
+              "en": "Gold"
+            },
+            {
+              "name": "gold",
+              "hex": "#c2a15b",
+              "en": ""
+            },
+            {
+              "name": "زيتي",
+              "hex": "#4a5a32",
+              "en": "Olive"
+            },
+            {
+              "name": "اخضر",
+              "hex": "#2f6b3a",
+              "en": "Green"
+            },
+            {
+              "name": "أخضر",
+              "hex": "#2f6b3a",
+              "en": ""
+            },
+            {
+              "name": "ازرق",
+              "hex": "#2b4c7e",
+              "en": "Blue"
+            },
+            {
+              "name": "أزرق",
+              "hex": "#2b4c7e",
+              "en": ""
+            },
+            {
+              "name": "سماوي",
+              "hex": "#6fa8c9",
+              "en": "Sky blue"
+            },
+            {
+              "name": "عنابي",
+              "hex": "#6b1d2a",
+              "en": "Burgundy"
+            },
+            {
+              "name": "احمر",
+              "hex": "#9b1c1c",
+              "en": "Red"
+            },
+            {
+              "name": "أحمر",
+              "hex": "#9b1c1c",
+              "en": ""
+            },
+            {
+              "name": "وردي",
+              "hex": "#d48aa0",
+              "en": "Pink"
+            },
+            {
+              "name": "رملي",
+              "hex": "#cbb48a",
+              "en": "Sand"
+            },
+            {
+              "name": "عاجي",
+              "hex": "#f4ead7",
+              "en": "Ivory"
+            },
+            {
+              "name": "بيج فاتح",
+              "hex": "#e7d7be",
+              "en": "Light beige"
+            },
+            {
+              "name": "بيج غامق",
+              "hex": "#b89a72",
+              "en": "Dark beige"
+            },
+            {
+              "name": "بني فاتح",
+              "hex": "#a67c52",
+              "en": "Light brown"
+            },
+            {
+              "name": "رمادي فاتح",
+              "hex": "#d5d0c8",
+              "en": "Light grey"
+            },
+            {
+              "name": "رمادي مزرق",
+              "hex": "#8d99a8",
+              "en": "Bluish grey"
+            },
+            {
+              "name": "رمادي غامق",
+              "hex": "#5c5854",
+              "en": "Dark grey"
+            },
+            {
+              "name": "فحمي",
+              "hex": "#3a3a3a",
+              "en": "Charcoal"
+            },
+            {
+              "name": "كحلي غامق",
+              "hex": "#101b33",
+              "en": "Dark navy"
+            },
+            {
+              "name": "زيتي غامق",
+              "hex": "#2e3820",
+              "en": "Dark olive"
+            },
+            {
+              "name": "أخضر كستنائي",
+              "hex": "#4d5a32",
+              "en": ""
+            },
+            {
+              "name": "اخضر كستنائي",
+              "hex": "#4d5a32",
+              "en": "Pine green"
+            }
+          ],
+          "colorAliases": [
+            {
+              "names": [
+                "أبيض",
+                "ابيض",
+                "white"
+              ]
+            },
+            {
+              "names": [
+                "كريمي",
+                "cream"
+              ]
+            },
+            {
+              "names": [
+                "عاجي",
+                "ivory"
+              ]
+            },
+            {
+              "names": [
+                "بيج فاتح",
+                "light beige"
+              ]
+            },
+            {
+              "names": [
+                "بيج",
+                "beige"
+              ]
+            },
+            {
+              "names": [
+                "رملي",
+                "sand"
+              ]
+            },
+            {
+              "names": [
+                "بيج غامق",
+                "dark beige"
+              ]
+            },
+            {
+              "names": [
+                "بني فاتح",
+                "light brown"
+              ]
+            },
+            {
+              "names": [
+                "بني",
+                "brown"
+              ]
+            },
+            {
+              "names": [
+                "ذهبي",
+                "gold"
+              ]
+            },
+            {
+              "names": [
+                "رمادي فاتح",
+                "light gray",
+                "light grey"
+              ]
+            },
+            {
+              "names": [
+                "رمادي",
+                "gray",
+                "grey"
+              ]
+            },
+            {
+              "names": [
+                "رمادي مزرق",
+                "bluish gray",
+                "bluish grey"
+              ]
+            },
+            {
+              "names": [
+                "رمادي غامق",
+                "dark gray",
+                "dark grey"
+              ]
+            },
+            {
+              "names": [
+                "فحمي",
+                "charcoal"
+              ]
+            },
+            {
+              "names": [
+                "أسود",
+                "اسود",
+                "black"
+              ]
+            },
+            {
+              "names": [
+                "كحلي",
+                "navy",
+                "navy blue"
+              ]
+            },
+            {
+              "names": [
+                "كحلي غامق",
+                "dark navy"
+              ]
+            },
+            {
+              "names": [
+                "أزرق",
+                "ازرق",
+                "blue"
+              ]
+            },
+            {
+              "names": [
+                "سماوي",
+                "sky blue"
+              ]
+            },
+            {
+              "names": [
+                "زيتي",
+                "olive"
+              ]
+            },
+            {
+              "names": [
+                "زيتي غامق",
+                "dark olive"
+              ]
+            },
+            {
+              "names": [
+                "أخضر",
+                "اخضر",
+                "green"
+              ]
+            },
+            {
+              "names": [
+                "أخضر كستنائي",
+                "pine green"
+              ]
+            },
+            {
+              "names": [
+                "وردي",
+                "pink"
+              ]
+            },
+            {
+              "names": [
+                "أحمر",
+                "احمر",
+                "red"
+              ]
+            },
+            {
+              "names": [
+                "عنابي",
+                "burgundy",
+                "maroon"
+              ]
+            }
+          ]
+        },
+        "visualRules": [
+          {
+            "mode": "image",
+            "value": "وقفة كاملة",
+            "valueEn": "Full collar",
+            "field": "",
+            "audience": "",
+            "image": "",
+            "categoryIds": []
+          },
+          {
+            "mode": "image",
+            "value": "قماش ياباني",
+            "valueEn": "Japanese fabric",
+            "field": "fabric_type",
+            "audience": "",
+            "image": "",
+            "categoryIds": []
+          },
+          {
+            "mode": "image",
+            "value": "لا يتجعد",
+            "valueEn": "Wrinkle-free",
+            "field": "fabric_feel",
+            "audience": "",
+            "image": "",
+            "categoryIds": []
+          },
+          {
+            "mode": "image",
+            "value": "جاكيت وسديري",
+            "valueEn": "Jacket and vest",
+            "field": "product_type",
+            "audience": "",
+            "image": "https://cdn.files.salla.network/homepage/2024087497/9deecdc0-595d-44b0-9e4c-a1069c905eb9-original.webp",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "thobe_type",
+            "value": "رسمي",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.files.salla.network/other/2024087497/648f95f6-b124-4142-a3fe-d221b551feed-original.webp",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_feature",
+            "value": "عصري",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/79af03cb-efe1-4e64-be9a-3f40fa49977b-333.33333333333x500-faIyjWX9Pj4CuvzsdRFf6uTpao7VL929lVLAUzvA.jpg",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_feature",
+            "value": "مطرز",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/829a3165-110c-4919-8f1a-85cfd85e99fd-333.33333333333x500-spQbg38xkLITv3iaHbmXXrLhb1ZZEyih7RdcjtcP.jpg",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_feature",
+            "value": "ياباني",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/e8bbcf65-1493-491e-881f-4309d976873d-333.33333333333x500-MQkgdkWjmNLQ4su6IvIyNyKNzNetW3EY9gbzcVpe.jpg",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_feature",
+            "value": "سميراميس",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/7cd99c9c-5471-4126-8ddb-3a4746b74cba-333.33333333333x500-hsqmKlOG9Uogg3C60YhstN1cUks37Mub6NbIhjkx.jpg",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_feature",
+            "value": "مودال",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/571b5aea-c842-48b1-8684-dd98a353e7ac-333.33333333333x500-LJ8f6AqRNnIaTqIrooeRDsDquFZuwVd1OGV1NVKF.jpg",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_feature",
+            "value": "ملمس الصوف",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.files.salla.network/other/2024087497/67f5292c-8421-4747-802e-dd905b2af71b-original.webp",
+            "categoryIds": []
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_season",
+            "value": "شتوي",
+            "label": "",
+            "labelEn": "",
+            "audience": "",
+            "image": "https://cdn.files.salla.network/other/2024087497/ddc33356-ad27-46f2-96ef-258f4343b59f-original.webp",
+            "categoryIds": []
+          }
+        ],
+        "categoryNavigation": {
+          "departmentAliases": [
+            {
+              "name": "رجال",
+              "value": "رجالي"
+            },
+            {
+              "name": "رجالي",
+              "value": "رجال"
+            },
+            {
+              "name": "نسائي",
+              "value": "نساء"
+            },
+            {
+              "name": "نساء",
+              "value": "نسائي"
+            },
+            {
+              "name": "أطفال",
+              "value": "ولادي"
+            },
+            {
+              "name": "شبابي",
+              "value": "شباب"
+            },
+            {
+              "name": "شباب",
+              "value": "شبابي"
+            }
+          ],
+          "departmentTitles": [
+            {
+              "name": "رجالي",
+              "value": "رجال"
+            },
+            {
+              "name": "رجال",
+              "value": "رجال"
+            }
+          ]
+        },
+        "collectionRules": [
+          {
+            "key": "winter-2026",
+            "enabled": true,
+            "categoryId": "2018055670",
+            "showOnCategoryIds": [
+              2018055670
+            ],
+            "label": {
+              "ar": "كولكشن الشتاء",
+              "en": "Winter Collection"
+            },
+            "emptyLabel": {
+              "ar": "لا توجد منتجات في كولكشن الشتاء",
+              "en": "No products in the winter collection"
+            },
+            "audienceParam": "winterAudience",
+            "defaultAudience": "men",
+            "matchMode": "marker",
+            "fieldName": "شتاء 2026",
+            "markerAliases": [
+              "شتوي2026",
+              "شتوي 2026",
+              "شتاء 2026",
+              "شتاء2026"
+            ],
+            "sourceMatchers": [
+              {
+                "sourceKey": "shemagh",
+                "stems": [
+                  "شماغ",
+                  "أشمغة",
+                  "اشمغه",
+                  "غترة",
+                  "غتره",
+                  "shemagh",
+                  "ghutra"
+                ]
+              },
+              {
+                "sourceKey": "jalabiya",
+                "stems": [
+                  "جلابية",
+                  "جلابيه",
+                  "جلابيات",
+                  "jalabiya"
+                ]
+              },
+              {
+                "sourceKey": "jacket",
+                "stems": [
+                  "جاكيت",
+                  "جاكت",
+                  "سديري",
+                  "jacket",
+                  "vest"
+                ]
+              },
+              {
+                "sourceKey": "thobe",
+                "stems": [
+                  "ثوب",
+                  "ثياب",
+                  "thobe"
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "audience": "men",
+                "sources": [
+                  {
+                    "ar": "ثوب",
+                    "categoryId": "919750293",
+                    "en": "Thobe",
+                    "key": "thobe"
+                  },
+                  {
+                    "ar": "أشمغة",
+                    "categoryId": "1835961503",
+                    "en": "Shemaghs",
+                    "key": "shemagh"
+                  },
+                  {
+                    "ar": "جلابيات",
+                    "categoryId": "519551816",
+                    "en": "Jalabiya",
+                    "key": "jalabiya"
+                  },
+                  {
+                    "ar": "جاكيت وسديري",
+                    "categoryId": "1611322960",
+                    "en": "Jacket and vest",
+                    "key": "jacket"
+                  }
+                ],
+                "excludeTerms": [
+                  "شبابي",
+                  "شباب",
+                  "نسايي",
+                  "نساء",
+                  "بناتي",
+                  "بنات",
+                  "girl",
+                  "girls",
+                  "youth",
+                  "junior",
+                  "juniors",
+                  "teen",
+                  "teens",
+                  "women",
+                  "ladies",
+                  "اطفال",
+                  "طفل",
+                  "ولادي",
+                  "اولاد",
+                  "kid",
+                  "kids",
+                  "child",
+                  "children",
+                  "boy",
+                  "boys"
+                ],
+                "includeTerms": [],
+                "requireAudienceMatch": false
+              },
+              {
+                "audience": "kids",
+                "sources": [
+                  {
+                    "ar": "ثوب",
+                    "categoryId": "779809154",
+                    "en": "Thobe",
+                    "key": "thobe"
+                  },
+                  {
+                    "ar": "أشمغة",
+                    "categoryId": "2011049884",
+                    "en": "Shemaghs",
+                    "key": "shemagh"
+                  },
+                  {
+                    "ar": "جلابيات",
+                    "categoryId": "140706130",
+                    "en": "Jalabiya",
+                    "key": "jalabiya"
+                  },
+                  {
+                    "ar": "جاكيت وسديري",
+                    "categoryId": "1716102369",
+                    "en": "Jacket and vest",
+                    "key": "jacket"
+                  }
+                ],
+                "excludeTerms": [
+                  "شبابي",
+                  "شباب",
+                  "نسايي",
+                  "نساء",
+                  "بناتي",
+                  "بنات",
+                  "girl",
+                  "girls",
+                  "youth",
+                  "junior",
+                  "juniors",
+                  "teen",
+                  "teens",
+                  "women",
+                  "ladies",
+                  "رجالي",
+                  "رجال",
+                  "men",
+                  "mens",
+                  "adult"
+                ],
+                "includeTerms": [
+                  "اطفال",
+                  "طفل",
+                  "ولادي",
+                  "اولاد",
+                  "kid",
+                  "kids",
+                  "child",
+                  "children",
+                  "boy",
+                  "boys"
+                ],
+                "requireAudienceMatch": true
+              }
+            ],
+            "hideMarker": true,
+            "filterMode": "source"
+          }
         ]
       },
       "enabled": true,
@@ -1189,209 +2493,6 @@
     },
     "mobile-header": {
       "config": {
-        "categoryImages": [
-          {
-            "audience": "",
-            "id": "1693788052",
-            "image": "",
-            "name": "رجالي"
-          },
-          {
-            "audience": "",
-            "id": "604593805",
-            "image": "",
-            "name": "شبابي"
-          },
-          {
-            "audience": "",
-            "id": "1553846913",
-            "image": "",
-            "name": "أطفال"
-          },
-          {
-            "audience": "",
-            "id": "1824113488",
-            "image": "",
-            "name": "نسائي"
-          },
-          {
-            "audience": "",
-            "id": "919750293",
-            "image": "",
-            "name": "ثوب — رجال"
-          },
-          {
-            "audience": "",
-            "id": "779809154",
-            "image": "",
-            "name": "ثوب — أطفال"
-          },
-          {
-            "audience": "",
-            "id": "1835961503",
-            "image": "",
-            "name": "شماغ — رجال"
-          },
-          {
-            "audience": "",
-            "id": "2011049884",
-            "image": "",
-            "name": "شماغ — أطفال"
-          },
-          {
-            "audience": "",
-            "id": "1265055819",
-            "image": "",
-            "name": "الملابس الداخلية — رجال"
-          },
-          {
-            "audience": "",
-            "id": "1089963350",
-            "image": "",
-            "name": "الملابس الداخلية — أطفال"
-          },
-          {
-            "audience": "",
-            "id": "519551816",
-            "image": "",
-            "name": "جلابيات — رجال"
-          },
-          {
-            "audience": "",
-            "id": "140706130",
-            "image": "",
-            "name": "جلابيات — أطفال"
-          },
-          {
-            "audience": "",
-            "id": "985266506",
-            "image": "",
-            "name": "أحذية — رجال"
-          },
-          {
-            "audience": "",
-            "id": "1611322960",
-            "image": "",
-            "name": "جاكيت وسديري — رجال"
-          },
-          {
-            "audience": "",
-            "id": "1716102369",
-            "image": "",
-            "name": "جاكيت وسديري — أطفال"
-          },
-          {
-            "audience": "",
-            "id": "476202123",
-            "image": "",
-            "name": "عباية — نسائي"
-          },
-          {
-            "audience": "",
-            "id": "1617996248",
-            "image": "",
-            "name": "اوتليت"
-          },
-          {
-            "audience": "men",
-            "id": "2018055670",
-            "image": "",
-            "name": "كولكشن الشتاء — رجال"
-          },
-          {
-            "audience": "kids",
-            "id": "2018055670",
-            "image": "",
-            "name": "كولكشن الشتاء — أطفال"
-          }
-        ],
-        "categoryLabels": [
-          {
-            "ar": "رجالي",
-            "en": "Men",
-            "id": "1693788052"
-          },
-          {
-            "ar": "شبابي",
-            "en": "Youth",
-            "id": "604593805"
-          },
-          {
-            "ar": "أطفال",
-            "en": "Kids",
-            "id": "1553846913"
-          },
-          {
-            "ar": "نسائي",
-            "en": "Women",
-            "id": "1824113488"
-          },
-          {
-            "ar": "ثوب",
-            "en": "Thobe",
-            "id": "919750293"
-          },
-          {
-            "ar": "ثوب",
-            "en": "Thobe",
-            "id": "779809154"
-          },
-          {
-            "ar": "شماغ",
-            "en": "Shemagh",
-            "id": "1835961503"
-          },
-          {
-            "ar": "شماغ",
-            "en": "Shemagh",
-            "id": "2011049884"
-          },
-          {
-            "ar": "الملابس الداخلية",
-            "en": "Underwear",
-            "id": "1265055819"
-          },
-          {
-            "ar": "الملابس الداخلية",
-            "en": "Underwear",
-            "id": "1089963350"
-          },
-          {
-            "ar": "جلابيات",
-            "en": "Jalabiya",
-            "id": "519551816"
-          },
-          {
-            "ar": "جلابيات",
-            "en": "Jalabiya",
-            "id": "140706130"
-          },
-          {
-            "ar": "أحذية",
-            "en": "Shoes",
-            "id": "985266506"
-          },
-          {
-            "ar": "جاكيت وسديري",
-            "en": "Jacket and vest",
-            "id": "1611322960"
-          },
-          {
-            "ar": "جاكيت وسديري",
-            "en": "Jacket and vest",
-            "id": "1716102369"
-          },
-          {
-            "ar": "عباية",
-            "en": "Abaya",
-            "id": "476202123"
-          },
-          {
-            "ar": "اوتليت",
-            "en": "Outlet",
-            "id": "1617996248"
-          }
-        ],
         "featuredCategories": [
           {
             "ar": "كولكشن الشتاء",
@@ -1402,7 +2503,6 @@
               "رجال"
             ],
             "id": "2018055670",
-            "image": "",
             "slug": "كولكشن-الشتاء"
           },
           {
@@ -1415,61 +2515,60 @@
               "ولادي"
             ],
             "id": "2018055670",
-            "image": "",
             "slug": "كولكشن-الشتاء"
           }
         ],
         "homeMenus": [
           {
-            "aliases": "",
-            "ar": "رجالي",
-            "buttonId": "",
-            "en": "men",
             "id": "section-1",
+            "ar": "رجالي",
+            "en": "men",
             "menus": [
               {
-                "categoryId": "",
-                "label": "رجالي"
+                "label": "رجالي",
+                "categoryId": "1693788052"
               },
               {
-                "categoryId": "",
-                "label": "شبابي"
+                "label": "شبابي",
+                "categoryId": "604593805"
               }
-            ]
+            ],
+            "buttonId": "",
+            "aliases": ""
           },
           {
-            "aliases": "boys",
-            "ar": "أطفال",
-            "buttonId": "",
-            "en": "kids",
             "id": "section-2",
+            "ar": "أطفال",
+            "en": "kids",
             "menus": [
               {
-                "categoryId": "",
-                "label": "ولادي"
+                "label": "ولادي",
+                "categoryId": "1553846913"
               }
-            ]
+            ],
+            "buttonId": "",
+            "aliases": "boys"
           },
           {
-            "aliases": "نساء",
-            "ar": "نسائي",
-            "buttonId": "",
-            "en": "women",
             "id": "section-4",
+            "ar": "نسائي",
+            "en": "women",
             "menus": [
               {
-                "categoryId": "",
-                "label": "نسائي"
+                "label": "نسائي",
+                "categoryId": "1824113488"
               }
-            ]
+            ],
+            "buttonId": "",
+            "aliases": "نساء"
           },
           {
-            "aliases": "",
-            "ar": "رجال",
-            "buttonId": "",
-            "en": "men",
             "id": "section-1792479350079",
-            "menus": []
+            "ar": "رجال",
+            "en": "men",
+            "menus": [],
+            "buttonId": "",
+            "aliases": ""
           }
         ],
         "i18n": {

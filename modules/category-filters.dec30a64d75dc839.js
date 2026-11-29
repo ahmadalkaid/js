@@ -1,931 +1,6 @@
 /* Alshiaka module: category-filters */
 window.__SHEYAKA_CONFIGS__ = window.__SHEYAKA_CONFIGS__ || {};
-window.__SHEYAKA_CONFIGS__["category-filters"] = {
-  "showMySizeBar": false,
-  "enableCategorySizeFinder": true,
-  "filterVisibility": {
-    "customFields": [],
-    "customValues": [],
-    "fields": {
-      "style": false,
-      "fabric_country": false,
-      "fabric_use": false,
-      "fabric_design": false,
-      "fabric_brand": false
-    },
-    "values": {
-      "style::وقفه كامله": false,
-      "fabric_brand::الشياكه": false,
-      "fabric_brand::ريثوب": false,
-      "fabric_type::وقفه كامله": false,
-      "fabric_type::ساده": false,
-      "fabric_feel::ثقيل": false,
-      "fabric_feel::لا يتجعد": false,
-      "fabric_feel::وقفه كامله": false,
-      "fabric_feel::454": false,
-      "fabric_design::وقفه كامله": false,
-      "fabric_design::ساده": false,
-      "fabric_design::سميراميس": false,
-      "fabric_use::قماش بارد": false,
-      "fabric_use::عملي": false,
-      "fabric_use::مناسبات": false,
-      "fabric_country::قماش كوري": false,
-      "product_type::جاكيت وسديري": false,
-      "fabric_country::قماش ياباني": false,
-      "fabric_design::مطرز": false,
-      "fabric_design::عصري": false,
-      "fabric_brand::كلاسيك": false,
-      "fabric_brand::الفاخر": false,
-      "fabric_brand::اعمال": false,
-      "fabric_brand::ري ثوب": false,
-      "fabric_brand::زخرفات": false
-    },
-    "categories": {}
-  },
-  "audienceCategories": {
-    "kids": [
-      "1553846913",
-      "779809154",
-      "2011049884",
-      "1089963350",
-      "1716102369"
-    ],
-    "men": [
-      "1693788052",
-      "919750293",
-      "1835961503",
-      "1265055819",
-      "519551816",
-      "985266506",
-      "1611322960"
-    ],
-    "women": [
-      "1824113488",
-      "140706130"
-    ]
-  },
-  "autoLoadMoreProducts": true,
-  "availabilitySort": {
-    "coreSizes": [
-      "56",
-      "57",
-      "58",
-      "59",
-      "60",
-      "M",
-      "L",
-      "XL"
-    ],
-    "coreWeight": 2,
-    "enabled": true,
-    "fullFrom": 0.75,
-    "limitedBadge": true,
-    "partialFrom": 0.35,
-    "personalize": true
-  },
-  "cacheTtlMinutes": 15,
-  "clipHorizontalOverflow": true,
-  "colorOrder": [
-    {
-      "name": "أبيض",
-      "nameEn": "White",
-      "hex": "#ffffff"
-    },
-    {
-      "name": "كريمي",
-      "nameEn": "Cream",
-      "hex": "#efe6d6"
-    },
-    {
-      "name": "عاجي",
-      "nameEn": "Ivory",
-      "hex": "#f4ead7"
-    },
-    {
-      "name": "بيج فاتح",
-      "nameEn": "Light beige",
-      "hex": "#e7d7be"
-    },
-    {
-      "name": "بيج",
-      "nameEn": "Beige",
-      "hex": "#d4c4a8"
-    },
-    {
-      "name": "رملي",
-      "nameEn": "Sand",
-      "hex": "#cbb48a"
-    },
-    {
-      "name": "بيج غامق",
-      "nameEn": "Dark beige",
-      "hex": "#b89a72"
-    },
-    {
-      "name": "بني فاتح",
-      "nameEn": "Light brown",
-      "hex": "#a67c52"
-    },
-    {
-      "name": "بني",
-      "nameEn": "Brown",
-      "hex": "#6f4b32"
-    },
-    {
-      "name": "ذهبي",
-      "nameEn": "Gold",
-      "hex": "#c2a15b"
-    },
-    {
-      "name": "رمادي فاتح",
-      "nameEn": "Light grey",
-      "hex": "#d5d0c8"
-    },
-    {
-      "name": "رمادي",
-      "nameEn": "Grey",
-      "hex": "#8b8680"
-    },
-    {
-      "name": "رمادي مزرق",
-      "nameEn": "Bluish grey",
-      "hex": "#8d99a8"
-    },
-    {
-      "name": "رمادي غامق",
-      "nameEn": "Dark grey",
-      "hex": "#5c5854"
-    },
-    {
-      "name": "فحمي",
-      "nameEn": "Charcoal",
-      "hex": "#3a3a3a"
-    },
-    {
-      "name": "أسود",
-      "nameEn": "Black",
-      "hex": "#111111"
-    },
-    {
-      "name": "كحلي",
-      "nameEn": "Navy",
-      "hex": "#1b365d"
-    },
-    {
-      "name": "كحلي غامق",
-      "nameEn": "Dark navy",
-      "hex": "#101b33"
-    },
-    {
-      "name": "أزرق",
-      "nameEn": "Blue",
-      "hex": "#2b4c7e"
-    },
-    {
-      "name": "سماوي",
-      "nameEn": "Sky blue",
-      "hex": "#6fa8c9"
-    },
-    {
-      "name": "زيتي",
-      "nameEn": "Olive",
-      "hex": "#4a5a32"
-    },
-    {
-      "name": "زيتي غامق",
-      "nameEn": "Dark olive",
-      "hex": "#2e3820"
-    },
-    {
-      "name": "أخضر",
-      "nameEn": "Green",
-      "hex": "#2f6b3a"
-    },
-    {
-      "name": "أخضر كستنائي",
-      "nameEn": "Pine green",
-      "hex": "#4d5a32"
-    },
-    {
-      "name": "وردي",
-      "nameEn": "Pink",
-      "hex": "#d48aa0"
-    },
-    {
-      "name": "أحمر",
-      "nameEn": "Red",
-      "hex": "#9b1c1c"
-    },
-    {
-      "name": "عنابي",
-      "nameEn": "Burgundy",
-      "hex": "#6b1d2a"
-    }
-  ],
-  "enableCatalogueCache": true,
-  "enableProductOptionsInCards": false,
-  "hideNativeSidebar": true,
-  "hideNativeSort": true,
-  "i18n": {
-    "apply": {
-      "ar": "عرض النتائج",
-      "en": "Show results"
-    },
-    "cached": {
-      "ar": "تم تحميل {{n}} منتج من الذاكرة المؤقتة",
-      "en": "Loaded {{n}} products from cache"
-    },
-    "clear": {
-      "ar": "مسح",
-      "en": "Clear"
-    },
-    "close": {
-      "ar": "إغلاق",
-      "en": "Close"
-    },
-    "currency": {
-      "ar": "ر.س",
-      "en": "SAR"
-    },
-    "empty": {
-      "ar": "لا توجد خيارات متاحة",
-      "en": "No options available"
-    },
-    "fields": {
-      "color": {
-        "ar": "اللون",
-        "en": "Color"
-      },
-      "fabric_brand": {
-        "ar": "براند الشماغ",
-        "en": "Brand"
-      },
-      "fabric_country": {
-        "ar": "بلد القماش",
-        "en": "Origin"
-      },
-      "fabric_design": {
-        "ar": "التصميم",
-        "en": "Design"
-      },
-      "fabric_feel": {
-        "ar": "قوام القماش",
-        "en": "Feel"
-      },
-      "fabric_season": {
-        "ar": "الموسم",
-        "en": "Season"
-      },
-      "fabric_type": {
-        "ar": "نوع القماش",
-        "en": "Fabric"
-      },
-      "fabric_use": {
-        "ar": "الاستعمال",
-        "en": "Use"
-      },
-      "price": {
-        "ar": "السعر",
-        "en": "Price"
-      },
-      "size": {
-        "ar": "المقاس",
-        "en": "Size"
-      },
-      "style": {
-        "ar": "الوقفة",
-        "en": "Style"
-      }
-    },
-    "filter": {
-      "ar": "تصفية",
-      "en": "Filter"
-    },
-    "limitedSizes": {
-      "ar": "مقاسات محدودة",
-      "en": "Limited sizes"
-    },
-    "loadMore": {
-      "ar": "عرض المزيد ({{n}})",
-      "en": "Load more ({{n}})"
-    },
-    "loading": {
-      "ar": "جاري تحميل المنتجات",
-      "en": "Loading products"
-    },
-    "loadingMeta": {
-      "ar": "جاري قراءة الحقول المخصصة",
-      "en": "Reading custom fields"
-    },
-    "loadingOptions": {
-      "ar": "جاري تجهيز الخيارات",
-      "en": "Preparing options"
-    },
-    "mySizeFirst": {
-      "ar": "المتوفر بمقاسك {{size}} أولاً",
-      "en": "Your size {{size}} in stock first"
-    },
-    "mySizeOff": {
-      "ar": "إلغاء",
-      "en": "Turn off"
-    },
-    "noProducts": {
-      "ar": "لا توجد منتجات مطابقة للفلاتر المختارة",
-      "en": "No products match the selected filters"
-    },
-    "noSearch": {
-      "ar": "لا توجد نتائج مطابقة",
-      "en": "No matching results"
-    },
-    "priceFrom": {
-      "ar": "من",
-      "en": "From"
-    },
-    "priceNote": {
-      "ar": "السعر النهائي شامل الضريبة",
-      "en": "Final price includes VAT"
-    },
-    "priceTo": {
-      "ar": "إلى",
-      "en": "To"
-    },
-    "reset": {
-      "ar": "مسح الكل",
-      "en": "Clear all"
-    },
-    "results": {
-      "ar": "النتائج: {{n}} من {{total}}",
-      "en": "Results: {{n}} of {{total}}"
-    },
-    "search": {
-      "ar": "ابحث في {{field}}",
-      "en": "Search {{field}}"
-    },
-    "sort": {
-      "ar": "ترتيب",
-      "en": "Sort"
-    }
-  },
-  "maxAutoFilters": 8,
-  "maxPages": 100,
-  "maxValuesForAutoFilter": 30,
-  "maxVisualChips": 16,
-  "metadataRequestConcurrency": 3,
-  "minValuesForAutoFilter": 2,
-  "optionRequestConcurrency": 3,
-  "productsScrollOffset": 100,
-  "renderBatchSize": 32,
-  "requestRetries": 3,
-  "retryBaseDelay": 450,
-  "scrollToProductsOnFilter": true,
-  "searchableFilterThreshold": 10,
-  "showOnCategoryIds": [],
-  "valueLabels": [
-    {
-      "ar": "ربع وقفة",
-      "en": "Quarter collar",
-      "field": "fabric_feel"
-    },
-    {
-      "ar": "نص وقفة",
-      "en": "Half collar",
-      "field": "fabric_feel"
-    },
-    {
-      "ar": "وقفة كاملة",
-      "en": "Full collar",
-      "field": "style"
-    },
-    {
-      "ar": "منسدل",
-      "en": "Draped",
-      "field": "fabric_feel"
-    },
-    {
-      "ar": "ثقيل",
-      "en": "Heavy",
-      "field": "fabric_feel"
-    },
-    {
-      "ar": "سادة",
-      "en": "Plain",
-      "field": "fabric_type"
-    },
-    {
-      "ar": "سميراميس",
-      "en": "Semiramis",
-      "field": "fabric_type"
-    },
-    {
-      "ar": "عصري",
-      "en": "Modern",
-      "field": "fabric_type"
-    },
-    {
-      "ar": "مطرز",
-      "en": "Embroidered",
-      "field": "fabric_type"
-    },
-    {
-      "ar": "قماش ياباني",
-      "en": "Japanese fabric",
-      "field": "fabric_type"
-    },
-    {
-      "ar": "لا يتجعد",
-      "en": "Wrinkle-free",
-      "field": "fabric_feel"
-    },
-    {
-      "ar": "شتوي",
-      "en": "Winter",
-      "field": "fabric_season"
-    },
-    {
-      "ar": "صيفي",
-      "en": "Summer",
-      "field": "fabric_season"
-    },
-    {
-      "ar": "مناسبات",
-      "en": "Occasion",
-      "field": "fabric_use"
-    },
-    {
-      "ar": "عملي",
-      "en": "Everyday",
-      "field": "fabric_use"
-    },
-    {
-      "ar": "الشياكة",
-      "en": "Alshiaka",
-      "field": "fabric_brand"
-    },
-    {
-      "ar": "ريثوب",
-      "en": "Rethobe",
-      "field": "fabric_brand"
-    }
-  ],
-  "visualFields": [
-    "style",
-    "fabric_type",
-    "fabric_feel",
-    "fabric_design"
-  ],
-  "visualImages": [
-    {
-      "value": "وقفة كاملة",
-      "valueEn": "Full collar",
-      "field": "",
-      "audience": "",
-      "image": ""
-    },
-    {
-      "value": "قماش ياباني",
-      "valueEn": "Japanese fabric",
-      "field": "fabric_type",
-      "audience": "",
-      "image": ""
-    },
-    {
-      "value": "لا يتجعد",
-      "valueEn": "Wrinkle-free",
-      "field": "fabric_feel",
-      "audience": "",
-      "image": ""
-    },
-    {
-      "value": "جاكيت وسديري",
-      "valueEn": "Jacket and vest",
-      "field": "product_type",
-      "audience": "",
-      "image": "https://cdn.files.salla.network/homepage/2024087497/9deecdc0-595d-44b0-9e4c-a1069c905eb9-original.webp"
-    }
-  ],
-  "winterCollection": {
-    "categoryId": "2018055670",
-    "enabled": true,
-    "fieldName": "شتاء 2026",
-    "kidsSources": [
-      {
-        "ar": "ثوب",
-        "categoryId": "779809154",
-        "en": "Thobe",
-        "key": "thobe"
-      },
-      {
-        "ar": "أشمغة",
-        "categoryId": "2011049884",
-        "en": "Shemaghs",
-        "key": "shemagh"
-      },
-      {
-        "ar": "جلابيات",
-        "categoryId": "140706130",
-        "en": "Jalabiya",
-        "key": "jalabiya"
-      },
-      {
-        "ar": "جاكيت وسديري",
-        "categoryId": "1716102369",
-        "en": "Jacket and vest",
-        "key": "jacket"
-      }
-    ],
-    "label": {
-      "ar": "كولكشن الشتاء",
-      "en": "Winter Collection"
-    },
-    "showOnCategoryIds": [
-      2018055670
-    ],
-    "sources": [
-      {
-        "ar": "ثوب",
-        "categoryId": "919750293",
-        "en": "Thobe",
-        "key": "thobe"
-      },
-      {
-        "ar": "أشمغة",
-        "categoryId": "1835961503",
-        "en": "Shemaghs",
-        "key": "shemagh"
-      },
-      {
-        "ar": "جلابيات",
-        "categoryId": "519551816",
-        "en": "Jalabiya",
-        "key": "jalabiya"
-      },
-      {
-        "ar": "جاكيت وسديري",
-        "categoryId": "1611322960",
-        "en": "Jacket and vest",
-        "key": "jacket"
-      }
-    ]
-  },
-  "fieldAliases": [
-    {
-      "label": "لون الثوب",
-      "field": "color"
-    },
-    {
-      "label": "استعمال القماش",
-      "field": "fabric_use"
-    },
-    {
-      "label": "بلد القماش",
-      "field": "fabric_country"
-    },
-    {
-      "label": "تصميم القماش",
-      "field": "fabric_design"
-    },
-    {
-      "label": "موسم القماش",
-      "field": "fabric_season"
-    },
-    {
-      "label": "قوام القماش",
-      "field": "fabric_feel"
-    },
-    {
-      "label": "لون القماش",
-      "field": "color"
-    },
-    {
-      "label": "نوع الثوب",
-      "field": "thobe_type"
-    },
-    {
-      "label": "براند الثوب",
-      "field": "fabric_brand"
-    },
-    {
-      "label": "موسم الثوب",
-      "field": "fabric_season"
-    },
-    {
-      "label": "ملمس الثوب",
-      "field": "fabric_feel"
-    },
-    {
-      "label": "ميزة القماش",
-      "field": "fabric_feature"
-    },
-    {
-      "label": "نوع الرقبة",
-      "field": "collar_type"
-    }
-  ],
-  "fieldCatalog": [
-    {
-      "field": "color",
-      "label": "لون الثوب",
-      "values": [
-        "أبيض",
-        "كريمي",
-        "أسود",
-        "رمادي",
-        "بني",
-        "كحلي",
-        "أخضر",
-        "بيج",
-        "أزرق"
-      ]
-    },
-    {
-      "field": "fabric_use",
-      "label": "استعمال القماش",
-      "values": [
-        "عملي",
-        "مناسبات",
-        "قماش بارد"
-      ]
-    },
-    {
-      "field": "fabric_country",
-      "label": "بلد القماش",
-      "values": [
-        "قماش كوري",
-        "قماش ياباني"
-      ]
-    },
-    {
-      "field": "fabric_design",
-      "label": "تصميم القماش",
-      "values": [
-        "سادة",
-        "عصري",
-        "مطرز",
-        "سميراميس"
-      ]
-    },
-    {
-      "field": "fabric_season",
-      "label": "موسم القماش",
-      "values": [
-        "صيفي",
-        "شتوي"
-      ]
-    },
-    {
-      "field": "fabric_feel",
-      "label": "قوام القماش",
-      "values": [
-        "نص وقفة",
-        "ربع وقفة",
-        "ثقيل",
-        "منسدل"
-      ]
-    },
-    {
-      "field": "color",
-      "label": "لون القماش",
-      "values": [
-        "أبيض",
-        "كريمي",
-        "أسود",
-        "رمادي",
-        "بني",
-        "كحلي",
-        "أخضر",
-        "بيج",
-        "أزرق"
-      ]
-    },
-    {
-      "field": "thobe_type",
-      "label": "نوع الثوب",
-      "values": [
-        "رسمي",
-        "عصري",
-        "مطرز"
-      ]
-    },
-    {
-      "field": "fabric_brand",
-      "label": "براند الثوب",
-      "values": [
-        "كلاسيك",
-        "الفاخر",
-        "أعمال",
-        "ري ثوب",
-        "زخرفات"
-      ]
-    },
-    {
-      "field": "fabric_season",
-      "label": "موسم الثوب",
-      "values": [
-        "صيفي",
-        "شتوي"
-      ]
-    },
-    {
-      "field": "fabric_feel",
-      "label": "ملمس الثوب",
-      "values": [
-        "نص وقفة",
-        "منسدل",
-        "ربع وقفة",
-        "454"
-      ]
-    },
-    {
-      "field": "fabric_feature",
-      "label": "ميزة القماش",
-      "values": [
-        "مودال",
-        "سميراميس",
-        "ياباني",
-        "توفسيل",
-        "تترون",
-        "ملمس حريري",
-        "عصري",
-        "مطرز",
-        "ملمس الصوف"
-      ]
-    },
-    {
-      "field": "collar_type",
-      "label": "نوع الرقبة",
-      "values": [
-        "سادة",
-        "قلاب",
-        "قلاب ملكي"
-      ]
-    }
-  ],
-  "visualTiles": [
-    {
-      "field": "thobe_type",
-      "value": "رسمي",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.files.salla.network/other/2024087497/648f95f6-b124-4142-a3fe-d221b551feed-original.webp"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "عصري",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.salla.sa/PdBQYz/79af03cb-efe1-4e64-be9a-3f40fa49977b-333.33333333333x500-faIyjWX9Pj4CuvzsdRFf6uTpao7VL929lVLAUzvA.jpg"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "مطرز",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.salla.sa/PdBQYz/829a3165-110c-4919-8f1a-85cfd85e99fd-333.33333333333x500-spQbg38xkLITv3iaHbmXXrLhb1ZZEyih7RdcjtcP.jpg"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "ياباني",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.salla.sa/PdBQYz/e8bbcf65-1493-491e-881f-4309d976873d-333.33333333333x500-MQkgdkWjmNLQ4su6IvIyNyKNzNetW3EY9gbzcVpe.jpg"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "سميراميس",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.salla.sa/PdBQYz/7cd99c9c-5471-4126-8ddb-3a4746b74cba-333.33333333333x500-hsqmKlOG9Uogg3C60YhstN1cUks37Mub6NbIhjkx.jpg"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "مودال",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.salla.sa/PdBQYz/571b5aea-c842-48b1-8684-dd98a353e7ac-333.33333333333x500-LJ8f6AqRNnIaTqIrooeRDsDquFZuwVd1OGV1NVKF.jpg"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "ملمس الصوف",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.files.salla.network/other/2024087497/67f5292c-8421-4747-802e-dd905b2af71b-original.webp"
-    },
-    {
-      "field": "fabric_season",
-      "value": "شتوي",
-      "label": "",
-      "labelEn": "",
-      "audience": "",
-      "image": "https://cdn.files.salla.network/other/2024087497/ddc33356-ad27-46f2-96ef-258f4343b59f-original.webp"
-    }
-  ],
-  "visualTilesEnabled": true,
-  "visualOrder": [
-    {
-      "field": "thobe_type",
-      "value": "رسمي"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "عصري"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "مطرز"
-    },
-    {
-      "field": "fabric_feel",
-      "value": "نص وقفة"
-    },
-    {
-      "field": "fabric_feel",
-      "value": "ربع وقفة"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "ياباني"
-    },
-    {
-      "field": "fabric_type",
-      "value": "قماش ياباني"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "سميراميس"
-    },
-    {
-      "field": "fabric_design",
-      "value": "سميراميس"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "مودال"
-    },
-    {
-      "field": "fabric_feature",
-      "value": "ملمس الصوف"
-    },
-    {
-      "field": "fabric_feel",
-      "value": "منسدل"
-    },
-    {
-      "field": "fabric_season",
-      "value": "شتوي"
-    },
-    {
-      "field": "fabric_feel",
-      "value": "لا يتجعد"
-    },
-    {
-      "field": "fabric_feel",
-      "value": "454"
-    },
-    {
-      "field": "fabric_feel",
-      "value": "ثقيل"
-    },
-    {
-      "field": "fabric_design",
-      "value": "سادة"
-    },
-    {
-      "field": "fabric_design",
-      "value": "عصري"
-    },
-    {
-      "field": "fabric_design",
-      "value": "مطرز"
-    },
-    {
-      "field": "fabric_brand",
-      "value": "كلاسيك"
-    },
-    {
-      "field": "fabric_brand",
-      "value": "الفاخر"
-    },
-    {
-      "field": "fabric_brand",
-      "value": "أعمال"
-    },
-    {
-      "field": "fabric_brand",
-      "value": "ري ثوب"
-    },
-    {
-      "field": "fabric_brand",
-      "value": "زخرفات"
-    }
-  ]
-};
+window.__SHEYAKA_CONFIGS__["category-filters"] = {"showMySizeBar":false,"enableCategorySizeFinder":true,"filterVisibility":{"fields":{"style":false,"fabric_country":false,"fabric_use":false,"fabric_design":false,"fabric_brand":false},"values":{"style::وقفه كامله":false,"fabric_brand::الشياكه":false,"fabric_brand::ريثوب":false,"fabric_type::وقفه كامله":false,"fabric_type::ساده":false,"fabric_feel::ثقيل":false,"fabric_feel::لا يتجعد":false,"fabric_feel::وقفه كامله":false,"fabric_feel::454":false,"fabric_design::وقفه كامله":false,"fabric_design::ساده":false,"fabric_design::سميراميس":false,"fabric_use::قماش بارد":false,"fabric_use::عملي":false,"fabric_use::مناسبات":false,"fabric_country::قماش كوري":false,"product_type::جاكيت وسديري":false,"fabric_country::قماش ياباني":false,"fabric_design::مطرز":false,"fabric_design::عصري":false,"fabric_brand::كلاسيك":false,"fabric_brand::الفاخر":false,"fabric_brand::اعمال":false,"fabric_brand::ري ثوب":false,"fabric_brand::زخرفات":false},"categories":{},"presentation":{"style":"image","fabric_type":"image","fabric_feel":"image","fabric_design":"image"}},"autoLoadMoreProducts":true,"availabilitySort":{"coreSizes":["56","57","58","59","60","M","L","XL"],"coreWeight":2,"enabled":true,"fullFrom":0.75,"limitedBadge":true,"partialFrom":0.35,"personalize":true},"cacheTtlMinutes":15,"clipHorizontalOverflow":true,"colorOrder":[{"name":"أبيض","nameEn":"White","hex":"#ffffff"},{"name":"كريمي","nameEn":"Cream","hex":"#efe6d6"},{"name":"عاجي","nameEn":"Ivory","hex":"#f4ead7"},{"name":"بيج فاتح","nameEn":"Light beige","hex":"#e7d7be"},{"name":"بيج","nameEn":"Beige","hex":"#d4c4a8"},{"name":"رملي","nameEn":"Sand","hex":"#cbb48a"},{"name":"بيج غامق","nameEn":"Dark beige","hex":"#b89a72"},{"name":"بني فاتح","nameEn":"Light brown","hex":"#a67c52"},{"name":"بني","nameEn":"Brown","hex":"#6f4b32"},{"name":"ذهبي","nameEn":"Gold","hex":"#c2a15b"},{"name":"رمادي فاتح","nameEn":"Light grey","hex":"#d5d0c8"},{"name":"رمادي","nameEn":"Grey","hex":"#8b8680"},{"name":"رمادي مزرق","nameEn":"Bluish grey","hex":"#8d99a8"},{"name":"رمادي غامق","nameEn":"Dark grey","hex":"#5c5854"},{"name":"فحمي","nameEn":"Charcoal","hex":"#3a3a3a"},{"name":"أسود","nameEn":"Black","hex":"#111111"},{"name":"كحلي","nameEn":"Navy","hex":"#1b365d"},{"name":"كحلي غامق","nameEn":"Dark navy","hex":"#101b33"},{"name":"أزرق","nameEn":"Blue","hex":"#2b4c7e"},{"name":"سماوي","nameEn":"Sky blue","hex":"#6fa8c9"},{"name":"زيتي","nameEn":"Olive","hex":"#4a5a32"},{"name":"زيتي غامق","nameEn":"Dark olive","hex":"#2e3820"},{"name":"أخضر","nameEn":"Green","hex":"#2f6b3a"},{"name":"أخضر كستنائي","nameEn":"Pine green","hex":"#4d5a32"},{"name":"وردي","nameEn":"Pink","hex":"#d48aa0"},{"name":"أحمر","nameEn":"Red","hex":"#9b1c1c"},{"name":"عنابي","nameEn":"Burgundy","hex":"#6b1d2a"}],"enableCatalogueCache":true,"enableProductOptionsInCards":false,"hideNativeSidebar":true,"hideNativeSort":true,"i18n":{"visualFilters":{"ar":"الفلاتر المصورة","en":"Visual filters"},"sortRecommended":{"ar":"موصى به","en":"Recommended"},"sortLatest":{"ar":"الأحدث","en":"Latest"},"sortSales":{"ar":"الأكثر مبيعاً","en":"Best selling"},"sortPriceLow":{"ar":"السعر: من الأقل","en":"Price: low to high"},"sortPriceHigh":{"ar":"السعر: من الأعلى","en":"Price: high to low"},"winterEmpty":{"ar":"لا توجد منتجات في كولكشن الشتاء","en":"No products in the winter collection"},"filter":{"ar":"تصفية","en":"Filter"},"sort":{"ar":"ترتيب","en":"Sort"},"reset":{"ar":"مسح الكل","en":"Clear all"},"apply":{"ar":"عرض النتائج","en":"Show results"},"close":{"ar":"إغلاق","en":"Close"},"clear":{"ar":"مسح","en":"Clear"},"empty":{"ar":"لا توجد خيارات متاحة","en":"No options available"},"noProducts":{"ar":"لا توجد منتجات مطابقة للفلاتر المختارة","en":"No products match the selected filters"},"results":{"ar":"النتائج: {{n}} من {{total}}","en":"Results: {{n}} of {{total}}"},"loading":{"ar":"جاري تحميل المنتجات","en":"Loading products"},"loadingOptions":{"ar":"جاري تجهيز الخيارات","en":"Preparing options"},"loadingMeta":{"ar":"جاري قراءة الحقول المخصصة","en":"Reading custom fields"},"search":{"ar":"ابحث في {{field}}","en":"Search {{field}}"},"noSearch":{"ar":"لا توجد نتائج مطابقة","en":"No matching results"},"priceNote":{"ar":"السعر النهائي شامل الضريبة","en":"Final price includes VAT"},"priceFrom":{"ar":"من","en":"From"},"priceTo":{"ar":"إلى","en":"To"},"currency":{"ar":"ر.س","en":"SAR"},"loadMore":{"ar":"عرض المزيد ({{n}})","en":"Load more ({{n}})"},"mySizeFirst":{"ar":"المتوفر بمقاسك {{size}} أولاً","en":"Your size {{size}} in stock first"},"mySizeTitle":{"ar":"رتّب حسب مقاسك","en":"Sort by your size"},"mySizePrompt":{"ar":"سؤالين وتظهر الثياب المتوفرة بمقاسك أولاً","en":"Two questions, then your size shows first"},"mySizeSet":{"ar":"حدد مقاسك","en":"Set my size"},"mySizeEdit":{"ar":"تغيير المقاس","en":"Change size"},"mySizeSub":{"ar":"سؤالين. بدون شريط قياس.","en":"Two questions. No measuring tape."},"mySizeHeight":{"ar":"طولك","en":"Your height"},"mySizeShirt":{"ar":"مقاس قميصك المعتاد","en":"Your usual shirt size"},"mySizeResult":{"ar":"مقاسك: الطول {{length}} · العرض {{width}}","en":"Your size: length {{length}} · width {{width}}"},"mySizeApply":{"ar":"اعرض مقاسي أولاً","en":"Show my size first"},"limitedSizes":{"ar":"مقاسات محدودة","en":"Limited sizes"},"cached":{"ar":"تم تحميل {{n}} منتج من الذاكرة المؤقتة","en":"Loaded {{n}} products from cache"},"mySizeOff":{"ar":"إلغاء","en":"Turn off"}},"maxAutoFilters":8,"maxPages":100,"maxValuesForAutoFilter":30,"maxVisualChips":16,"metadataRequestConcurrency":3,"minValuesForAutoFilter":2,"optionRequestConcurrency":3,"productsScrollOffset":100,"renderBatchSize":32,"requestRetries":3,"retryBaseDelay":450,"scrollToProductsOnFilter":true,"searchableFilterThreshold":10,"showOnCategoryIds":[],"valueLabels":[{"ar":"ربع وقفة","en":"Quarter collar","field":"fabric_feel"},{"ar":"نص وقفة","en":"Half collar","field":"fabric_feel"},{"ar":"وقفة كاملة","en":"Full collar","field":"style"},{"ar":"منسدل","en":"Draped","field":"fabric_feel"},{"ar":"ثقيل","en":"Heavy","field":"fabric_feel"},{"ar":"سادة","en":"Plain","field":"fabric_type"},{"ar":"سميراميس","en":"Semiramis","field":"fabric_type"},{"ar":"عصري","en":"Modern","field":"fabric_type"},{"ar":"مطرز","en":"Embroidered","field":"fabric_type"},{"ar":"قماش ياباني","en":"Japanese fabric","field":"fabric_type"},{"ar":"لا يتجعد","en":"Wrinkle-free","field":"fabric_feel"},{"ar":"شتوي","en":"Winter","field":"fabric_season"},{"ar":"صيفي","en":"Summer","field":"fabric_season"},{"ar":"مناسبات","en":"Occasion","field":"fabric_use"},{"ar":"عملي","en":"Everyday","field":"fabric_use"},{"ar":"الشياكة","en":"Alshiaka","field":"fabric_brand"},{"ar":"ريثوب","en":"Rethobe","field":"fabric_brand"}],"winterCollection":{"categoryId":"2018055670","enabled":true,"fieldName":"شتاء 2026","kidsSources":[{"ar":"ثوب","categoryId":"779809154","en":"Thobe","key":"thobe"},{"ar":"أشمغة","categoryId":"2011049884","en":"Shemaghs","key":"shemagh"},{"ar":"جلابيات","categoryId":"140706130","en":"Jalabiya","key":"jalabiya"},{"ar":"جاكيت وسديري","categoryId":"1716102369","en":"Jacket and vest","key":"jacket"}],"label":{"ar":"كولكشن الشتاء","en":"Winter Collection"},"showOnCategoryIds":[2018055670],"sources":[{"ar":"ثوب","categoryId":"919750293","en":"Thobe","key":"thobe"},{"ar":"أشمغة","categoryId":"1835961503","en":"Shemaghs","key":"shemagh"},{"ar":"جلابيات","categoryId":"519551816","en":"Jalabiya","key":"jalabiya"},{"ar":"جاكيت وسديري","categoryId":"1611322960","en":"Jacket and vest","key":"jacket"}],"markerAliases":["شتوي2026","شتوي 2026","شتاء 2026","شتاء2026"],"sourceMatchers":[{"sourceKey":"shemagh","stems":["شماغ","أشمغة","اشمغه","غترة","غتره","shemagh","ghutra"]},{"sourceKey":"jalabiya","stems":["جلابية","جلابيه","جلابيات","jalabiya"]},{"sourceKey":"jacket","stems":["جاكيت","جاكت","سديري","jacket","vest"]},{"sourceKey":"thobe","stems":["ثوب","ثياب","thobe"]}]},"fieldAliases":[{"label":"اللون","field":"color"},{"label":"لون المنتج","field":"color"},{"label":"الالوان","field":"color"},{"label":"الألوان","field":"color"},{"label":"color","field":"color"},{"label":"المقاس","field":"size"},{"label":"مقاس المنتج","field":"size"},{"label":"المقاسات","field":"size"},{"label":"size","field":"size"},{"label":"براند القماش","field":"fabric_brand"},{"label":"براند الشماغ","field":"fabric_brand"},{"label":"البراند","field":"fabric_brand"},{"label":"الماركة","field":"fabric_brand"},{"label":"brand","field":"fabric_brand"},{"label":"الاستعمال","field":"fabric_use"},{"label":"المنشا","field":"fabric_country"},{"label":"المنشأ","field":"fabric_country"},{"label":"نوع القماش","field":"fabric_type"},{"label":"القماش","field":"fabric_type"},{"label":"الخامة","field":"fabric_type"},{"label":"الموسم","field":"fabric_season"},{"label":"القوام","field":"fabric_feel"},{"label":"التصميم","field":"fabric_design"},{"label":"الوقفة","field":"style"},{"label":"نوع الوقفة","field":"style"},{"label":"تصميم الثوب","field":"style"},{"label":"قصة الثوب","field":"style"},{"label":"fabric color","field":"color"},{"label":"fabric colour","field":"color"},{"label":"product color","field":"color"},{"label":"product colour","field":"color"},{"label":"colour","field":"color"},{"label":"fabric brand","field":"fabric_brand"},{"label":"fabric use","field":"fabric_use"},{"label":"fabric type","field":"fabric_type"},{"label":"fabric season","field":"fabric_season"},{"label":"fabric feel","field":"fabric_feel"},{"label":"fabric texture","field":"fabric_feel"},{"label":"fabric design","field":"fabric_design"},{"label":"fabric country","field":"fabric_country"},{"label":"fabric origin","field":"fabric_country"},{"label":"country of origin","field":"fabric_country"},{"label":"origin","field":"fabric_country"},{"label":"style","field":"style"},{"label":"collar","field":"style"},{"label":"collar style","field":"style"},{"label":"الياقة","field":"style"},{"label":"الياقه","field":"style"},{"label":"season","field":"fabric_season"},{"label":"material","field":"fabric_type"},{"label":"الطول","field":"length"},{"label":"length","field":"length"},{"label":"thobe length","field":"length"},{"label":"العرض","field":"width"},{"label":"width","field":"width"},{"label":"لون الثوب","field":"color"},{"label":"استعمال القماش","field":"fabric_use"},{"label":"بلد القماش","field":"fabric_country"},{"label":"تصميم القماش","field":"fabric_design"},{"label":"موسم القماش","field":"fabric_season"},{"label":"قوام القماش","field":"fabric_feel"},{"label":"لون القماش","field":"color"},{"label":"نوع الثوب","field":"thobe_type"},{"label":"براند الثوب","field":"fabric_brand"},{"label":"موسم الثوب","field":"fabric_season"},{"label":"ملمس الثوب","field":"fabric_feel"},{"label":"ميزة القماش","field":"fabric_feature"},{"label":"نوع الرقبة","field":"collar_type"}],"visualTilesEnabled":true,"visualOrder":[{"field":"thobe_type","value":"رسمي"},{"field":"fabric_feature","value":"عصري"},{"field":"fabric_feature","value":"مطرز"},{"field":"fabric_feel","value":"نص وقفة"},{"field":"fabric_feel","value":"ربع وقفة"},{"field":"fabric_feature","value":"ياباني"},{"field":"fabric_type","value":"قماش ياباني"},{"field":"fabric_feature","value":"سميراميس"},{"field":"fabric_design","value":"سميراميس"},{"field":"fabric_feature","value":"مودال"},{"field":"fabric_feature","value":"ملمس الصوف"},{"field":"fabric_feel","value":"منسدل"},{"field":"fabric_season","value":"شتوي"},{"field":"fabric_feel","value":"لا يتجعد"},{"field":"fabric_feel","value":"454"},{"field":"fabric_feel","value":"ثقيل"},{"field":"fabric_design","value":"سادة"},{"field":"fabric_design","value":"عصري"},{"field":"fabric_design","value":"مطرز"},{"field":"fabric_brand","value":"كلاسيك"},{"field":"fabric_brand","value":"الفاخر"},{"field":"fabric_brand","value":"أعمال"},{"field":"fabric_brand","value":"ري ثوب"},{"field":"fabric_brand","value":"زخرفات"}],"categoryRegistry":[{"id":"1693788052","audience":"men"},{"id":"604593805","audience":""},{"id":"1553846913","audience":"kids"},{"id":"1824113488","audience":"women"},{"id":"919750293","audience":"men"},{"id":"779809154","audience":"kids"},{"id":"1835961503","audience":"men"},{"id":"2011049884","audience":"kids"},{"id":"1265055819","audience":"men"},{"id":"1089963350","audience":"kids"},{"id":"519551816","audience":"men"},{"id":"140706130","audience":"women"},{"id":"985266506","audience":"men"},{"id":"1611322960","audience":"men"},{"id":"1716102369","audience":"kids"},{"id":"476202123","audience":""},{"id":"1617996248","audience":""},{"id":"2018055670","audience":"men"},{"id":"1373419672","audience":"men"},{"id":"1796555749","audience":"kids"}],"filterDefinitions":{"fieldDefinitions":[{"field":"style","ar":"الوقفة","en":"Style","override":false},{"field":"color","ar":"اللون","en":"Color","override":false},{"field":"fabric_brand","ar":"براند الشماغ","en":"Brand","override":false},{"field":"fabric_use","ar":"الاستعمال","en":"Use","override":false},{"field":"fabric_country","ar":"بلد القماش","en":"Origin","override":false},{"field":"fabric_type","ar":"نوع القماش","en":"Fabric","override":false},{"field":"fabric_season","ar":"الموسم","en":"Season","override":false},{"field":"fabric_feel","ar":"قوام القماش","en":"Feel","override":false},{"field":"fabric_design","ar":"التصميم","en":"Design","override":false},{"field":"thobe_type","ar":"نوع الثوب","en":"Thobe type","override":false},{"field":"fabric_feature","ar":"ميزة القماش","en":"Fabric feature","override":false},{"field":"collar_type","ar":"نوع الرقبة","en":"Collar type","override":false},{"field":"size","ar":"المقاس","en":"Size","override":false},{"field":"price","ar":"السعر","en":"Price","override":false},{"field":"product_type","ar":"النوع","en":"Type","override":false},{"field":"length","ar":"الطول","en":"Length","override":false},{"field":"width","ar":"العرض","en":"Width","override":false}],"visualAliases":[{"name":"ربع وقفة","field":"style","label":"ربع وقفة"},{"name":"نص وقفة","field":"style","label":"نص وقفة"},{"name":"نصف وقفة","field":"style","label":"نص وقفة"},{"name":"وقفة كاملة","field":"style","label":"وقفة كاملة"},{"name":"قماش ياباني","field":"fabric_type","label":"قماش ياباني"},{"name":"ياباني","field":"fabric_type","label":"قماش ياباني"},{"name":"لا يتجعد","field":"fabric_feel","label":"لا يتجعد"},{"name":"ضد التجعد","field":"fabric_feel","label":"لا يتجعد"},{"name":"مقاوم للتجعد","field":"fabric_feel","label":"لا يتجعد"}],"preferredVisualOrder":["ربع وقفة","نص وقفة","وقفة كاملة","قماش ياباني","لا يتجعد"],"fieldOrder":["style","color","size","fabric_type","fabric_feel","fabric_design","fabric_brand","fabric_country","fabric_season","fabric_use","thobe_type","fabric_feature","collar_type","price"],"excludedLabels":["رمز خاص","الرمز","رقم المنتج","رقم الموديل","الباركود","sku","ملاحظة","ملاحظات","الوصف"],"fallbackColors":[{"name":"ابيض","hex":"#ffffff","en":"White"},{"name":"أبيض","hex":"#ffffff","en":""},{"name":"white","hex":"#ffffff","en":""},{"name":"اسود","hex":"#111111","en":"Black"},{"name":"أسود","hex":"#111111","en":""},{"name":"black","hex":"#111111","en":""},{"name":"كحلي","hex":"#1b365d","en":"Navy"},{"name":"navy","hex":"#1b365d","en":""},{"name":"رمادي","hex":"#8b8680","en":"Grey"},{"name":"gray","hex":"#8b8680","en":""},{"name":"grey","hex":"#8b8680","en":""},{"name":"بيج","hex":"#d4c4a8","en":"Beige"},{"name":"beige","hex":"#d4c4a8","en":""},{"name":"كريمي","hex":"#efe6d6","en":"Cream"},{"name":"cream","hex":"#efe6d6","en":""},{"name":"بني","hex":"#6f4b32","en":"Brown"},{"name":"brown","hex":"#6f4b32","en":""},{"name":"ذهبي","hex":"#c2a15b","en":"Gold"},{"name":"gold","hex":"#c2a15b","en":""},{"name":"زيتي","hex":"#4a5a32","en":"Olive"},{"name":"اخضر","hex":"#2f6b3a","en":"Green"},{"name":"أخضر","hex":"#2f6b3a","en":""},{"name":"ازرق","hex":"#2b4c7e","en":"Blue"},{"name":"أزرق","hex":"#2b4c7e","en":""},{"name":"سماوي","hex":"#6fa8c9","en":"Sky blue"},{"name":"عنابي","hex":"#6b1d2a","en":"Burgundy"},{"name":"احمر","hex":"#9b1c1c","en":"Red"},{"name":"أحمر","hex":"#9b1c1c","en":""},{"name":"وردي","hex":"#d48aa0","en":"Pink"},{"name":"رملي","hex":"#cbb48a","en":"Sand"},{"name":"عاجي","hex":"#f4ead7","en":"Ivory"},{"name":"بيج فاتح","hex":"#e7d7be","en":"Light beige"},{"name":"بيج غامق","hex":"#b89a72","en":"Dark beige"},{"name":"بني فاتح","hex":"#a67c52","en":"Light brown"},{"name":"رمادي فاتح","hex":"#d5d0c8","en":"Light grey"},{"name":"رمادي مزرق","hex":"#8d99a8","en":"Bluish grey"},{"name":"رمادي غامق","hex":"#5c5854","en":"Dark grey"},{"name":"فحمي","hex":"#3a3a3a","en":"Charcoal"},{"name":"كحلي غامق","hex":"#101b33","en":"Dark navy"},{"name":"زيتي غامق","hex":"#2e3820","en":"Dark olive"},{"name":"أخضر كستنائي","hex":"#4d5a32","en":""},{"name":"اخضر كستنائي","hex":"#4d5a32","en":"Pine green"}],"colorAliases":[{"names":["أبيض","ابيض","white"]},{"names":["كريمي","cream"]},{"names":["عاجي","ivory"]},{"names":["بيج فاتح","light beige"]},{"names":["بيج","beige"]},{"names":["رملي","sand"]},{"names":["بيج غامق","dark beige"]},{"names":["بني فاتح","light brown"]},{"names":["بني","brown"]},{"names":["ذهبي","gold"]},{"names":["رمادي فاتح","light gray","light grey"]},{"names":["رمادي","gray","grey"]},{"names":["رمادي مزرق","bluish gray","bluish grey"]},{"names":["رمادي غامق","dark gray","dark grey"]},{"names":["فحمي","charcoal"]},{"names":["أسود","اسود","black"]},{"names":["كحلي","navy","navy blue"]},{"names":["كحلي غامق","dark navy"]},{"names":["أزرق","ازرق","blue"]},{"names":["سماوي","sky blue"]},{"names":["زيتي","olive"]},{"names":["زيتي غامق","dark olive"]},{"names":["أخضر","اخضر","green"]},{"names":["أخضر كستنائي","pine green"]},{"names":["وردي","pink"]},{"names":["أحمر","احمر","red"]},{"names":["عنابي","burgundy","maroon"]}]},"visualRules":[{"mode":"image","value":"وقفة كاملة","valueEn":"Full collar","field":"","audience":"","image":"","categoryIds":[]},{"mode":"image","value":"قماش ياباني","valueEn":"Japanese fabric","field":"fabric_type","audience":"","image":"","categoryIds":[]},{"mode":"image","value":"لا يتجعد","valueEn":"Wrinkle-free","field":"fabric_feel","audience":"","image":"","categoryIds":[]},{"mode":"image","value":"جاكيت وسديري","valueEn":"Jacket and vest","field":"product_type","audience":"","image":"https://cdn.files.salla.network/homepage/2024087497/9deecdc0-595d-44b0-9e4c-a1069c905eb9-original.webp","categoryIds":[]},{"mode":"tile","field":"thobe_type","value":"رسمي","label":"","labelEn":"","audience":"","image":"https://cdn.files.salla.network/other/2024087497/648f95f6-b124-4142-a3fe-d221b551feed-original.webp","categoryIds":[]},{"mode":"tile","field":"fabric_feature","value":"عصري","label":"","labelEn":"","audience":"","image":"https://cdn.salla.sa/PdBQYz/79af03cb-efe1-4e64-be9a-3f40fa49977b-333.33333333333x500-faIyjWX9Pj4CuvzsdRFf6uTpao7VL929lVLAUzvA.jpg","categoryIds":[]},{"mode":"tile","field":"fabric_feature","value":"مطرز","label":"","labelEn":"","audience":"","image":"https://cdn.salla.sa/PdBQYz/829a3165-110c-4919-8f1a-85cfd85e99fd-333.33333333333x500-spQbg38xkLITv3iaHbmXXrLhb1ZZEyih7RdcjtcP.jpg","categoryIds":[]},{"mode":"tile","field":"fabric_feature","value":"ياباني","label":"","labelEn":"","audience":"","image":"https://cdn.salla.sa/PdBQYz/e8bbcf65-1493-491e-881f-4309d976873d-333.33333333333x500-MQkgdkWjmNLQ4su6IvIyNyKNzNetW3EY9gbzcVpe.jpg","categoryIds":[]},{"mode":"tile","field":"fabric_feature","value":"سميراميس","label":"","labelEn":"","audience":"","image":"https://cdn.salla.sa/PdBQYz/7cd99c9c-5471-4126-8ddb-3a4746b74cba-333.33333333333x500-hsqmKlOG9Uogg3C60YhstN1cUks37Mub6NbIhjkx.jpg","categoryIds":[]},{"mode":"tile","field":"fabric_feature","value":"مودال","label":"","labelEn":"","audience":"","image":"https://cdn.salla.sa/PdBQYz/571b5aea-c842-48b1-8684-dd98a353e7ac-333.33333333333x500-LJ8f6AqRNnIaTqIrooeRDsDquFZuwVd1OGV1NVKF.jpg","categoryIds":[]},{"mode":"tile","field":"fabric_feature","value":"ملمس الصوف","label":"","labelEn":"","audience":"","image":"https://cdn.files.salla.network/other/2024087497/67f5292c-8421-4747-802e-dd905b2af71b-original.webp","categoryIds":[]},{"mode":"tile","field":"fabric_season","value":"شتوي","label":"","labelEn":"","audience":"","image":"https://cdn.files.salla.network/other/2024087497/ddc33356-ad27-46f2-96ef-258f4343b59f-original.webp","categoryIds":[]}]};
 window.__SHEYAKA_CONFIGS__["product-options"] = {
   "matrix": {
     "under-165": {
@@ -1124,7 +199,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
 
     // Optional visibility rules. Missing entries always mean "show".
     // fields: { color: false }, values: { "color::اسود": false }
-    // categories: { "1611322960": { fields: {color: true}, values: {} } }
+    // categories: category ID -> field/value/presentation overrides
     filterVisibility: { customFields: [], customValues: [], fields: {}, values: {}, categories: {} },
 
     // Independent merchant controls. Default true retains today's storefront.
@@ -1132,7 +207,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     enableCategorySizeFinder: true,
 
     // Fields shown as image chips at the top of the category.
-    visualFields: ['style', 'fabric_type', 'fabric_feel', 'fabric_design'],
+    visualFields: [],
 
     // Panel overrides: { value, field, audience, image }. Empty field matches every
     // visual field; empty audience applies to every department.
@@ -1147,33 +222,11 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     fieldAliases: [],
 
     // Category IDs per department, so an image set for kids stays on kids pages.
-    audienceCategories: {
-      men: ['1693788052', '919750293', '1835961503', '1265055819', '519551816', '985266506', '1611322960'],
-      kids: ['1553846913', '779809154', '2011049884', '1089963350', '1716102369'],
-      women: ['1824113488', '140706130'],
-    },
+    audienceCategories: {},
 
     // Standalone category. Only products whose custom field is شتاء 2026.
     // Chips are ثوب, أشمغة, جلابيات, and جاكيت وسديري, plus colors.
-    winterCollection: {
-      enabled: true,
-      categoryId: '2018055670',
-      showOnCategoryIds: ['2018055670'],
-      fieldName: 'شتاء 2026',
-      label: { ar: 'كولكشن الشتاء', en: 'Winter Collection' },
-      sources: [
-        { key: 'thobe', categoryId: '919750293', ar: 'ثوب', en: 'Thobe' },
-        { key: 'shemagh', categoryId: '1835961503', ar: 'أشمغة', en: 'Shemaghs' },
-        { key: 'jalabiya', categoryId: '519551816', ar: 'جلابيات', en: 'Jalabiya' },
-        { key: 'jacket', categoryId: '1611322960', ar: 'جاكيت وسديري', en: 'Jacket and vest' },
-      ],
-      kidsSources: [
-        { key: 'thobe', categoryId: '779809154', ar: 'ثوب', en: 'Thobe' },
-        { key: 'shemagh', categoryId: '2011049884', ar: 'أشمغة', en: 'Shemaghs' },
-        { key: 'jalabiya', categoryId: '140706130', ar: 'جلابيات', en: 'Jalabiya' },
-        { key: 'jacket', categoryId: '1716102369', ar: 'جاكيت وسديري', en: 'Jacket and vest' },
-      ],
-    },
+    winterCollection: { enabled: false, categoryId: '', showOnCategoryIds: [], fieldName: '', label: {}, sources: [], kidsSources: [] },
 
     // Admin-controlled swatch order. Empty falls back to PREFERRED_COLOR_ORDER.
     // Each row is { name, nameEn, hex }. name matches the Arabic value from Salla.
@@ -1197,198 +250,30 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
   }
   applySheyakaConfig(CONFIG, 'category-filters');
 
-  var FILTER_LABELS = {
-    style: { ar: 'الوقفة', en: 'Style' },
-    color: { ar: 'اللون', en: 'Color' },
-    fabric_brand: { ar: 'براند الشماغ', en: 'Brand' },
-    fabric_use: { ar: 'الاستعمال', en: 'Use' },
-    fabric_country: { ar: 'بلد القماش', en: 'Origin' },
-    fabric_type: { ar: 'نوع القماش', en: 'Fabric' },
-    fabric_season: { ar: 'الموسم', en: 'Season' },
-    fabric_feel: { ar: 'قوام القماش', en: 'Feel' },
-    fabric_design: { ar: 'التصميم', en: 'Design' },
-    thobe_type: { ar: 'نوع الثوب', en: 'Thobe type' },
-    fabric_feature: { ar: 'ميزة القماش', en: 'Fabric feature' },
-    collar_type: { ar: 'نوع الرقبة', en: 'Collar type' },
-    size: { ar: 'المقاس', en: 'Size' },
-    price: { ar: 'السعر', en: 'Price' },
-    product_type: { ar: 'النوع', en: 'Type' },
-  };
+  var FILTER_LABELS = {};
 
-  var KNOWN_LABELS = {
-    'اللون': 'color',
-    'لون المنتج': 'color',
-    'لون القماش': 'color',
-    'لون الثوب': 'color',
-    'الالوان': 'color',
-    'الألوان': 'color',
-    'color': 'color',
-    'المقاس': 'size',
-    'مقاس المنتج': 'size',
-    'المقاسات': 'size',
-    'size': 'size',
-    'براند القماش': 'fabric_brand',
-    'براند الثوب': 'fabric_brand',
-    'براند الشماغ': 'fabric_brand',
-    'البراند': 'fabric_brand',
-    'الماركة': 'fabric_brand',
-    'brand': 'fabric_brand',
-    'استعمال القماش': 'fabric_use',
-    'نوع الثوب': 'thobe_type',
-    'نوع الرقبة': 'collar_type',
-    'ميزة القماش': 'fabric_feature',
-    'ملمس الثوب': 'fabric_feel',
-    'موسم الثوب': 'fabric_season',
-    'الاستعمال': 'fabric_use',
-    'بلد القماش': 'fabric_country',
-    'المنشا': 'fabric_country',
-    'المنشأ': 'fabric_country',
-    'نوع القماش': 'fabric_type',
-    'القماش': 'fabric_type',
-    'الخامة': 'fabric_type',
-    'موسم القماش': 'fabric_season',
-    'الموسم': 'fabric_season',
-    'قوام القماش': 'fabric_feel',
-    'القوام': 'fabric_feel',
-    'تصميم القماش': 'fabric_design',
-    'التصميم': 'fabric_design',
-    'الوقفة': 'style',
-    'نوع الوقفة': 'style',
-    'تصميم الثوب': 'style',
-    'قصة الثوب': 'style',
-    'fabric color': 'color',
-    'fabric colour': 'color',
-    'product color': 'color',
-    'product colour': 'color',
-    'colour': 'color',
-    'fabric brand': 'fabric_brand',
-    'fabric use': 'fabric_use',
-    'fabric type': 'fabric_type',
-    'fabric season': 'fabric_season',
-    'fabric feel': 'fabric_feel',
-    'fabric texture': 'fabric_feel',
-    'fabric design': 'fabric_design',
-    'fabric country': 'fabric_country',
-    'fabric origin': 'fabric_country',
-    'country of origin': 'fabric_country',
-    'origin': 'fabric_country',
-    'style': 'style',
-    'collar': 'style',
-    'collar style': 'style',
-    'الياقة': 'style',
-    'الياقه': 'style',
-    'season': 'fabric_season',
-    'material': 'fabric_type',
-    'الطول': 'length',
-    'length': 'length',
-    'thobe length': 'length',
-    'العرض': 'width',
-    'width': 'width',
-  };
+  var KNOWN_LABELS = {};
 
   // Image custom fields named after the value itself (ربع وقفة, نص وقفة, …).
-  var VISUAL_VALUE_ALIASES = {
-    'ربع وقفة': { field: 'style', label: 'ربع وقفة' },
-    'نص وقفة': { field: 'style', label: 'نص وقفة' },
-    'نصف وقفة': { field: 'style', label: 'نص وقفة' },
-    'وقفة كاملة': { field: 'style', label: 'وقفة كاملة' },
-    'قماش ياباني': { field: 'fabric_type', label: 'قماش ياباني' },
-    'ياباني': { field: 'fabric_type', label: 'قماش ياباني' },
-    'لا يتجعد': { field: 'fabric_feel', label: 'لا يتجعد' },
-    'ضد التجعد': { field: 'fabric_feel', label: 'لا يتجعد' },
-    'مقاوم للتجعد': { field: 'fabric_feel', label: 'لا يتجعد' },
-  };
+  var VISUAL_VALUE_ALIASES = {};
 
-  var PREFERRED_VISUAL_ORDER = [
-    'ربع وقفة',
-    'نص وقفة',
-    'وقفة كاملة',
-    'قماش ياباني',
-    'لا يتجعد',
-  ];
+  var PREFERRED_VISUAL_ORDER = [];
 
   // Fallback order and spelling aliases. The control panel list replaces the order.
-  var PREFERRED_COLOR_ORDER = [
-    ['أبيض', 'ابيض', 'white'],
-    ['كريمي', 'cream'],
-    ['عاجي', 'ivory'],
-    ['بيج فاتح', 'light beige'],
-    ['بيج', 'beige'],
-    ['رملي', 'sand'],
-    ['بيج غامق', 'dark beige'],
-    ['بني فاتح', 'light brown'],
-    ['بني', 'brown'],
-    ['ذهبي', 'gold'],
-    ['رمادي فاتح', 'light gray', 'light grey'],
-    ['رمادي', 'gray', 'grey'],
-    ['رمادي مزرق', 'bluish gray', 'bluish grey'],
-    ['رمادي غامق', 'dark gray', 'dark grey'],
-    ['فحمي', 'charcoal'],
-    ['أسود', 'اسود', 'black'],
-    ['كحلي', 'navy', 'navy blue'],
-    ['كحلي غامق', 'dark navy'],
-    ['أزرق', 'ازرق', 'blue'],
-    ['سماوي', 'sky blue'],
-    ['زيتي', 'olive'],
-    ['زيتي غامق', 'dark olive'],
-    ['أخضر', 'اخضر', 'green'],
-    ['أخضر كستنائي', 'pine green'],
-    ['وردي', 'pink'],
-    ['أحمر', 'احمر', 'red'],
-    ['عنابي', 'burgundy', 'maroon'],
-  ];
+  var PREFERRED_COLOR_ORDER = [];
 
-  var EXCLUDED_FILTER_LABELS = [
-    'رمز خاص', 'الرمز', 'رقم المنتج', 'رقم الموديل', 'الباركود', 'sku',
-    'ملاحظة', 'ملاحظات', 'الوصف',
-  ];
+  var EXCLUDED_FILTER_LABELS = [];
 
-  var COLOR_SWATCHES = {
-    'ابيض': '#ffffff',
-    'أبيض': '#ffffff',
-    'white': '#ffffff',
-    'اسود': '#111111',
-    'أسود': '#111111',
-    'black': '#111111',
-    'كحلي': '#1b365d',
-    'navy': '#1b365d',
-    'رمادي': '#8b8680',
-    'gray': '#8b8680',
-    'grey': '#8b8680',
-    'بيج': '#d4c4a8',
-    'beige': '#d4c4a8',
-    'كريمي': '#efe6d6',
-    'cream': '#efe6d6',
-    'بني': '#6f4b32',
-    'brown': '#6f4b32',
-    'ذهبي': '#c2a15b',
-    'gold': '#c2a15b',
-    'زيتي': '#4a5a32',
-    'اخضر': '#2f6b3a',
-    'أخضر': '#2f6b3a',
-    'ازرق': '#2b4c7e',
-    'أزرق': '#2b4c7e',
-    'سماوي': '#6fa8c9',
-    'عنابي': '#6b1d2a',
-    'احمر': '#9b1c1c',
-    'أحمر': '#9b1c1c',
-    'وردي': '#d48aa0',
-    'رملي': '#cbb48a',
-    'عاجي': '#f4ead7',
-    'بيج فاتح': '#e7d7be',
-    'بيج غامق': '#b89a72',
-    'بني فاتح': '#a67c52',
-    'رمادي فاتح': '#d5d0c8',
-    'رمادي مزرق': '#8d99a8',
-    'رمادي غامق': '#5c5854',
-    'فحمي': '#3a3a3a',
-    'كحلي غامق': '#101b33',
-    'زيتي غامق': '#2e3820',
-    'أخضر كستنائي': '#4d5a32',
-    'اخضر كستنائي': '#4d5a32',
-  };
+  var COLOR_SWATCHES = {};
 
   var I18N = {
+    visualFilters: {"ar": "الفلاتر المصورة", "en": "Visual filters"},
+    sortRecommended: {"ar": "موصى به", "en": "Recommended"},
+    sortLatest: {"ar": "الأحدث", "en": "Latest"},
+    sortSales: {"ar": "الأكثر مبيعاً", "en": "Best selling"},
+    sortPriceLow: {"ar": "السعر: من الأقل", "en": "Price: low to high"},
+    sortPriceHigh: {"ar": "السعر: من الأعلى", "en": "Price: high to low"},
+    winterEmpty: {"ar": "لا توجد منتجات في كولكشن الشتاء", "en": "No products in the winter collection"},
     filter: { ar: 'تصفية', en: 'Filter' },
     sort: { ar: 'ترتيب', en: 'Sort' },
     reset: { ar: 'مسح الكل', en: 'Clear all' },
@@ -1429,56 +314,10 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
   };
 
   // English names for colours when the control panel leaves the English box empty.
-  var BUILTIN_COLOR_EN = {
-    'ابيض': 'White',
-    'كريمي': 'Cream',
-    'عاجي': 'Ivory',
-    'بيج فاتح': 'Light beige',
-    'بيج': 'Beige',
-    'رملي': 'Sand',
-    'بيج غامق': 'Dark beige',
-    'بني فاتح': 'Light brown',
-    'بني': 'Brown',
-    'ذهبي': 'Gold',
-    'رمادي فاتح': 'Light grey',
-    'رمادي': 'Grey',
-    'رمادي مزرق': 'Bluish grey',
-    'رمادي غامق': 'Dark grey',
-    'فحمي': 'Charcoal',
-    'اسود': 'Black',
-    'كحلي': 'Navy',
-    'كحلي غامق': 'Dark navy',
-    'ازرق': 'Blue',
-    'سماوي': 'Sky blue',
-    'زيتي': 'Olive',
-    'زيتي غامق': 'Dark olive',
-    'اخضر': 'Green',
-    'اخضر كستنائي': 'Pine green',
-    'وردي': 'Pink',
-    'احمر': 'Red',
-    'عنابي': 'Burgundy',
-  };
+  var BUILTIN_COLOR_EN = {};
 
   // Values Salla stores in Arabic, including on the English storefront.
-  var BUILTIN_VALUE_LABELS = [
-    { ar: 'ربع وقفة', en: 'Quarter collar', field: 'fabric_feel' },
-    { ar: 'نص وقفة', en: 'Half collar', field: 'fabric_feel', aliases: ['نصف وقفة'] },
-    { ar: 'وقفة كاملة', en: 'Full collar', field: 'style' },
-    { ar: 'منسدل', en: 'Draped', field: 'fabric_feel' },
-    { ar: 'ثقيل', en: 'Heavy', field: 'fabric_feel' },
-    { ar: 'سادة', en: 'Plain', field: 'fabric_type' },
-    { ar: 'سميراميس', en: 'Semiramis', field: 'fabric_type' },
-    { ar: 'عصري', en: 'Modern', field: 'fabric_type' },
-    { ar: 'مطرز', en: 'Embroidered', field: 'fabric_type' },
-    { ar: 'قماش ياباني', en: 'Japanese fabric', field: 'fabric_type', aliases: ['ياباني'] },
-    { ar: 'لا يتجعد', en: 'Wrinkle-free', field: 'fabric_feel', aliases: ['ضد التجعد', 'مقاوم للتجعد'] },
-    { ar: 'شتوي', en: 'Winter', field: 'fabric_season' },
-    { ar: 'صيفي', en: 'Summer', field: 'fabric_season' },
-    { ar: 'مناسبات', en: 'Occasion', field: 'fabric_use' },
-    { ar: 'عملي', en: 'Everyday', field: 'fabric_use' },
-    { ar: 'الشياكة', en: 'Alshiaka', field: 'fabric_brand' },
-    { ar: 'ريثوب', en: 'Rethobe', field: 'fabric_brand' },
-  ];
+  var BUILTIN_VALUE_LABELS = [];
 
   function mergeCopy(target, source) {
     if (!source || typeof source !== 'object') return;
@@ -1503,14 +342,35 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
       };
     });
   }
+  // Published definitions are authoritative, including intentionally empty lists.
+  var definitions = CONFIG.filterDefinitions;
+  function rowsToMap(rows, key, value) {
+    var map = Object.create(null);
+    (Array.isArray(rows) ? rows : []).forEach(function (row) {
+      if (row && row[key] && !['__proto__', 'constructor', 'prototype'].includes(row[key])) map[row[key]] = value(row);
+    });
+    return map;
+  }
+  if (definitions && typeof definitions === 'object') {
+    FILTER_LABELS = rowsToMap(definitions.fieldDefinitions, 'field', function (row) { return {ar:row.ar, en:row.en, override:row.override === true}; });
+    KNOWN_LABELS = rowsToMap(definitions.fallbackAliases, 'label', function (row) { return row.field; });
+    VISUAL_VALUE_ALIASES = rowsToMap(definitions.visualAliases, 'name', function (row) { return {field:row.field, label:row.label}; });
+    PREFERRED_VISUAL_ORDER = definitions.preferredVisualOrder || [];
+    PREFERRED_COLOR_ORDER = (definitions.colorAliases || []).map(function (row) {return row.names || [];});
+    EXCLUDED_FILTER_LABELS = definitions.excludedLabels || [];
+    COLOR_SWATCHES = rowsToMap(definitions.fallbackColors, 'name', function (row) {return row.hex;});
+    BUILTIN_COLOR_EN = rowsToMap(definitions.fallbackColors, 'name', function (row) {return row.en;});
+    BUILTIN_VALUE_LABELS = definitions.fallbackValueLabels || [];
+  }
+  if (Array.isArray(CONFIG.visualRules)) {
+    CONFIG.visualImages = CONFIG.visualRules.filter(function (row) {return row && row.mode === 'image';});
+    CONFIG.visualTiles = CONFIG.visualRules.filter(function (row) {return row && row.mode === 'tile';});
+  }
   mergeCopy(I18N, CONFIG.i18n);
 
-  var KNOWN_FIELD_ORDER = [
-    'style', 'color', 'size', 'fabric_type', 'fabric_feel', 'fabric_design',
-    'fabric_brand', 'fabric_country', 'fabric_season', 'fabric_use',
-    'thobe_type', 'fabric_feature', 'collar_type', 'price',
-  ];
+  var KNOWN_FIELD_ORDER = [];
 
+  if (definitions) KNOWN_FIELD_ORDER = definitions.fieldOrder || [];
   var MAX_ATTRIBUTE_LABEL_WORDS = 4;
 
   var state = {
@@ -1813,6 +673,8 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     KNOWN_LABEL_LOOKUP[arabicFacetKey(label)] = KNOWN_LABELS[label];
   });
 
+  (CONFIG.fieldAliases || []).forEach(function(row){if(row && /^[a-z][a-z0-9_-]*$/i.test(row.field || '')) KNOWN_LABEL_LOOKUP[arabicFacetKey(row.label)]=row.field;});
+
   var VISUAL_VALUE_LOOKUP = {};
   Object.keys(VISUAL_VALUE_ALIASES).forEach(function (label) {
     VISUAL_VALUE_LOOKUP[arabicFacetKey(label)] = VISUAL_VALUE_ALIASES[label];
@@ -1860,7 +722,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     // whose translation list is empty.
     if (Array.isArray(CONFIG.visualImages)) {
       CONFIG.visualImages.forEach(function (row) {
-        if (!row || !row.valueEn) return;
+        if (!row || row.enabled === false || !row.valueEn) return;
         var record = labelRecord(row.value || row.label, row.valueEn, row.field);
         if (record.ar) addLabelKeys(lookup, record, [record.ar, record.en]);
       });
@@ -1871,6 +733,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
       if (!row || typeof row !== 'object') return;
       var record = labelRecord(row.ar || row.name || row.value || '', row.en || row.nameEn || '', row.field);
       if (!record.ar) return;
+      record.override = row.override === true;
       var names = [record.ar, record.en];
       if (Array.isArray(row.aliases)) names = names.concat(row.aliases);
       else if (typeof row.aliases === 'string') names = names.concat(row.aliases.split('|'));
@@ -1921,8 +784,8 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
 
   function displayFacetLabel(field, label, source) {
     // Salla already sent this value in the page language. Keep their wording.
-    if (source && textScript(source) === LANG) return source;
     var record = valueLabelRecord(label) || (source ? valueLabelRecord(source) : null);
+    if (source && textScript(source) === LANG && !(record && record.override && (!record.field || record.field===field))) return source;
     var alias = record && VISUAL_VALUE_LOOKUP[arabicFacetKey(record.ar)];
     if (record && (!record.field || !field || record.field === field || (alias && alias.field === field))) {
       if (LANG === 'en') return record.en || source || record.ar || label;
@@ -2010,14 +873,6 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
 
   function knownField(rawLabel) {
     var key = arabicFacetKey(rawLabel);
-    // Merchant-entered aliases take precedence over built-ins. Key must match
-    // the JavaScript facet ID, not the Salla metadata field's opaque numeric ID.
-    var aliases = Array.isArray(CONFIG.fieldAliases) ? CONFIG.fieldAliases : [];
-    for (var i = aliases.length - 1; i >= 0; i -= 1) {
-      var item = aliases[i] || {};
-      var mapped = String(item.field || '').trim();
-      if (mapped && /^[a-z][a-z0-9_-]*$/i.test(mapped) && arabicFacetKey(item.label) === key) return mapped;
-    }
     return KNOWN_LABEL_LOOKUP[key] || null;
   }
 
@@ -2042,10 +897,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     return slug ? 'attr_' + slug : null;
   }
 
-  var EXTRA_FIELD_LABELS = {
-    length: { ar: 'الطول', en: 'Length' },
-    width: { ar: 'العرض', en: 'Width' },
-  };
+  var EXTRA_FIELD_LABELS = {};
 
   function registerFieldLabel(field, rawLabel) {
     var next = cleanFacetLabel(rawLabel);
@@ -2058,9 +910,10 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
 
   function fieldLabelFor(field) {
     var seen = state.fieldLabels[field];
+    if (FILTER_LABELS[field]?.override) return t(FILTER_LABELS[field]);
     if (seen && textScript(seen) === LANG) return seen;
     if (FILTER_LABELS[field]) return t(FILTER_LABELS[field]);
-    if (EXTRA_FIELD_LABELS[field]) return t(EXTRA_FIELD_LABELS[field]);
+    if (!definitions && EXTRA_FIELD_LABELS[field]) return t(EXTRA_FIELD_LABELS[field]);
     return seen || field;
   }
 
@@ -2097,7 +950,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     if (translated) return facetResult(translated.key, translated.label, label);
 
     var alias = visualAlias(label);
-    if (alias && (field === alias.field || field === 'style' || CONFIG.visualFields.indexOf(field) !== -1)) {
+    if (alias && (field === alias.field || field === 'style' || legacyVisualFields().indexOf(field) !== -1)) {
       return facetResult(arabicFacetKey(alias.label), alias.label, label);
     }
 
@@ -2112,6 +965,34 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
 
   // Visibility is configuration-only: no category IDs or attribute names are
   // hardcoded in the filtering engine. Category rules take precedence.
+  function categoryProfile() {
+    return ((CONFIG.filterVisibility || {}).categories || {})[String(state.categoryId || '')] || {};
+  }
+
+  function presentation(field) {
+    var profile = categoryProfile();
+    return (profile.presentation || {})[field] || ((CONFIG.filterVisibility || {}).presentation || {})[field] || '';
+  }
+
+  var visualScopeCache = null;
+  function visualScope() {
+    var key = String(state.categoryId || '') + ':' + pageAudience();
+    if (visualScopeCache && visualScopeCache.key === key) return visualScopeCache;
+    var fields = (CONFIG.visualFields || []).concat(Object.keys((CONFIG.filterVisibility || {}).presentation || {}), Object.keys(categoryProfile().presentation || {}));
+    var legacy = Array.from(new Set(fields)).filter(function (field) {
+      return presentation(field) === 'image' || (presentation(field) !== 'regular' && (CONFIG.visualFields || []).indexOf(field) !== -1);
+    });
+    var tiles = CONFIG.visualTilesEnabled ? (CONFIG.visualTiles || []).filter(function(row){return ruleApplies(row) && presentation(row.field) !== 'regular';}) : [];
+    var tileFields = Array.from(new Set(tiles.map(function(row){return String(row.field || '').trim();}).filter(Boolean)));
+    visualScopeCache = {key:key,legacy:legacy,tiles:tiles,tileFields:tileFields,active:Array.from(new Set(legacy.concat(tileFields)))};
+    return visualScopeCache;
+  }
+  function legacyVisualFields(){return visualScope().legacy;}
+
+  function ruleApplies(row) {
+    return row && row.enabled !== false && (!Array.isArray(row.categoryIds) || !row.categoryIds.length || row.categoryIds.some(function (id) {return String(id) === String(state.categoryId || '');})) && (!row.audience || row.audience === pageAudience());
+  }
+
   function filterRule(field, value) {
     var cfg = CONFIG.filterVisibility || {};
     var category = (cfg.categories || {})[String(state.categoryId || '')] || {};
@@ -2119,7 +1000,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     var key = value == null ? field : field + '::' + canonicalFacetValue(field, value).key;
     if (typeof (category[group] || {})[key] === 'boolean') return category[group][key];
     if (typeof (cfg[group] || {})[key] === 'boolean') return cfg[group][key];
-    return true;
+    return value == null ? (typeof category.defaultVisible === 'boolean' ? category.defaultVisible : cfg.defaultVisible !== false) : true;
   }
 
   function visibleField(field) { return filterRule(field); }
@@ -2265,11 +1146,13 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     return dynamicFieldKey(rawLabel);
   }
 
+  var winterScopeCache = null;
   function winterConfig() {
     var cfg = CONFIG.winterCollection;
     if (!cfg || typeof cfg !== 'object' || Array.isArray(cfg)) cfg = {};
     var label = cfg.label && typeof cfg.label === 'object' ? cfg.label : {};
     var kids = new URLSearchParams(window.location.search).get('winterAudience') === 'kids';
+    if (winterScopeCache && winterScopeCache.kids === kids) return winterScopeCache.value;
     var sources = kids ? cfg.kidsSources : cfg.sources;
     sources = Array.isArray(sources) ? sources : [];
     var normalised = sources.map(function (source) {
@@ -2283,44 +1166,25 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     }).filter(function (source) {
       return source.key && source.categoryId && source.ar;
     });
-    var byKey = {};
-    normalised.forEach(function (source) { byKey[source.key] = source; });
-    var winterSources = [
-      { key: 'thobe', categoryId: '919750293', ar: 'ثوب', en: 'Thobe' },
-      { key: 'shemagh', categoryId: '1835961503', ar: 'أشمغة', en: 'Shemaghs' },
-      { key: 'jalabiya', categoryId: '519551816', ar: 'جلابيات', en: 'Jalabiya' },
-      { key: 'jacket', categoryId: '1611322960', ar: 'جاكيت وسديري', en: 'Jacket and vest' },
-    ];
-    if (kids) {
-      var kidsIds = ['779809154', '2011049884', '140706130', '1716102369'];
-      winterSources.forEach(function (source, index) { source.categoryId = kidsIds[index]; });
-    }
-    normalised = winterSources.map(function (source) {
-      var configured = byKey[source.key];
-      return {
-        key: source.key,
-        categoryId: configured && configured.categoryId ? configured.categoryId : source.categoryId,
-        ar: source.ar,
-        en: source.en,
-      };
-    });
-    var categoryId = String(cfg.categoryId || '2018055670');
+    var categoryId = String(cfg.categoryId || '');
     var showOn = Array.isArray(cfg.showOnCategoryIds) && cfg.showOnCategoryIds.length
       ? cfg.showOnCategoryIds.map(String)
       : [categoryId];
     if (showOn.indexOf(categoryId) === -1) showOn.push(categoryId);
-    return {
+    var result = {
       enabled: cfg.enabled !== false,
       audience: kids ? 'kids' : 'men',
       categoryId: categoryId,
       showOnCategoryIds: showOn,
-      fieldName: cleanFacetLabel(cfg.fieldName || 'شتاء 2026') || 'شتاء 2026',
+      fieldName: cleanFacetLabel(cfg.fieldName || ''),
       label: {
-        ar: label.ar || 'كولكشن الشتاء',
-        en: label.en || 'Winter Collection',
+        ar: label.ar || '',
+        en: label.en || '',
       },
       sources: normalised,
     };
+    winterScopeCache = {kids:kids,value:result};
+    return result;
   }
 
   function winterPageHere() {
@@ -2348,12 +1212,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
   function winterSourceByText(text) {
     var compact = winterToken(text);
     if (!compact) return null;
-    var rules = [
-      { key: 'shemagh', stems: ['شماغ', 'أشمغة', 'اشمغه', 'غترة', 'غتره', 'shemagh', 'ghutra'] },
-      { key: 'jalabiya', stems: ['جلابية', 'جلابيه', 'جلابيات', 'jalabiya'] },
-      { key: 'jacket', stems: ['جاكيت', 'جاكت', 'سديري', 'jacket', 'vest'] },
-      { key: 'thobe', stems: ['ثوب', 'ثياب', 'thobe'] },
-    ];
+    var rules = ((CONFIG.winterCollection || {}).sourceMatchers || []).map(function (row) {return {key:row.sourceKey, stems:row.stems || []};});
     var found = null;
     rules.forEach(function (rule) {
       if (found) return;
@@ -2428,7 +1287,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
   }
 
   function winterTokens() {
-    var names = [winterConfig().fieldName, 'شتوي2026', 'شتوي 2026', 'شتاء 2026', 'شتاء2026'];
+    var names = [winterConfig().fieldName].concat((CONFIG.winterCollection || {}).markerAliases || []);
     var keys = [];
     names.forEach(function (name) {
       var key = winterToken(name);
@@ -2667,7 +1526,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
       attributes[key] = attributes[key].filter(Boolean);
     });
 
-    Array.from(new Set(CONFIG.visualFields.concat(configuredTileFields(), ['fabric_brand']))).forEach(function (field) {
+    Array.from(new Set(legacyVisualFields().concat(configuredTileFields(), ['fabric_brand']))).forEach(function (field) {
       (attributes[field] || []).forEach(function (value) {
         if (!state.facetImages[field] || !state.facetImages[field][canonicalFacetValue(field, value).key]) {
           rememberFacetImage(field, value, productImage(product));
@@ -3194,20 +2053,8 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     });
   }
 
-  function configuredTileFields() {
-    if (!CONFIG.visualTilesEnabled || !Array.isArray(CONFIG.visualTiles)) return [];
-    return Array.from(new Set(CONFIG.visualTiles.map(function (row) {
-      return String(row && row.field || '').trim();
-    }).filter(Boolean)));
-  }
-
-  function activeVisualFields() {
-    // Curated tiles extend the existing image-filter fields; they never replace them.
-    var legacyFields = Array.isArray(CONFIG.visualFields) ? CONFIG.visualFields : [];
-    return CONFIG.visualTilesEnabled
-      ? Array.from(new Set(legacyFields.concat(configuredTileFields())))
-      : legacyFields;
-  }
+  function configuredTileFields() { return visualScope().tileFields; }
+  function activeVisualFields() { return visualScope().active; }
 
   function detectFields(products) {
     var distinctByField = new Map();
@@ -3229,7 +2076,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     distinctByField.forEach(function (values, field) {
       if (values.size >= CONFIG.minValuesForAutoFilter && values.size <= CONFIG.maxValuesForAutoFilter) {
         detected.push(field);
-      } else if (values.size >= 1 && (FILTER_LABELS[field] || activeVisualFields().indexOf(field) !== -1)) {
+      } else if (values.size >= 1 && ((FILTER_LABELS[field] && field !== 'length' && field !== 'width') || activeVisualFields().indexOf(field) !== -1)) {
         detected.push(field);
       }
     });
@@ -3264,9 +2111,9 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     state.visualFields = detected.filter(function (field) {
       return field !== 'fabric_brand' && activeVisualFields().indexOf(field) !== -1;
     });
-    state.brandVisible = detected.indexOf('fabric_brand') !== -1;
+    state.brandVisible = detected.indexOf('fabric_brand') !== -1 && presentation('fabric_brand') !== 'regular';
     state.sheetFields = detected.filter(function (field) {
-      return field !== 'color' && field !== 'fabric_brand' && activeVisualFields().indexOf(field) === -1;
+      return field !== 'color' && (field !== 'fabric_brand' || !state.brandVisible) && activeVisualFields().indexOf(field) === -1;
     });
     return detected;
   }
@@ -3344,7 +2191,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
       return { value: entry[0], label: entry[1].label, source: entry[1].source, count: entry[1].count };
     });
 
-    if (CONFIG.visualFields.indexOf(field) !== -1) {
+    if (legacyVisualFields().indexOf(field) !== -1) {
       items.sort(function (a, b) {
         var ia = PREFERRED_VISUAL_ORDER.indexOf(a.label);
         var ib = PREFERRED_VISUAL_ORDER.indexOf(b.label);
@@ -3428,10 +2275,14 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     if (!alone) state.selections[field] = new Set([value]);
   }
 
+  var registryAudience = new Map((CONFIG.categoryRegistry || []).map(function(row){return [String(row.id),row.audience || ''];}));
   function pageAudience() {
     if (state.winterActive) return winterConfig().audience;
     var groups = CONFIG.audienceCategories || {};
     var id = String(state.categoryId || '');
+    if (Array.isArray(CONFIG.categoryRegistry)) {
+      return registryAudience.get(id) || '';
+    }
     return Object.keys(groups).find(function (audience) {
       return Array.isArray(groups[audience]) && groups[audience].map(String).indexOf(id) !== -1;
     }) || '';
@@ -3463,12 +2314,12 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     for (var i = 0; i < rows.length; i += 1) {
       var row = rows[i] || {};
       var image = typeof row.image === 'string' ? row.image.trim() : '';
-      if (!image) continue;
+      if (!image || !ruleApplies(row)) continue;
       var rowAudience = String(row.audience || '').trim();
       if (rowAudience && rowAudience !== audience) continue;
       var rowField = String(row.field || '').trim();
       if (rowField && rowField !== field) continue;
-      var rank = (rowAudience ? 2 : 0) + (rowField ? 1 : 0);
+      var rank = (row.categoryIds && row.categoryIds.length ? 4 : 0) + (rowAudience ? 2 : 0) + (rowField ? 1 : 0);
       if (rank <= bestRank) continue;
       var rowKeys = {};
       [row.value || row.label || '', row.valueEn].forEach(function (name) { addKeys(rowKeys, name); });
@@ -3485,7 +2336,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     state.visualFields.forEach(function (field) {
       // A newly curated field contributes only its explicitly chosen tiles,
       // not every other Salla value from that field.
-      if (CONFIG.visualFields.indexOf(field) === -1) return;
+      if (legacyVisualFields().indexOf(field) === -1) return;
       availableValues(field, { stable: true }).forEach(function (item) {
         var key = field + ':' + item.value;
         if (seen.has(key)) return;
@@ -3517,15 +2368,18 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
 
   function curatedVisualItems() {
     if (!CONFIG.visualTilesEnabled) return null;
-    var rows = Array.isArray(CONFIG.visualTiles) ? CONFIG.visualTiles : [];
+    var rows = visualScope().tiles;
+    rows = rows.slice().sort(function (a,b) {return Number(Boolean(b.categoryIds && b.categoryIds.length)) - Number(Boolean(a.categoryIds && a.categoryIds.length));});
     var audience = pageAudience();
     var seen = new Set();
+    var availableByField = new Map();
     return rows.map(function (row) {
       if (!row || !row.field || !row.value) return null;
       var field = String(row.field).trim();
-      if (!visibleField(field) || (row.audience && row.audience !== audience)) return null;
+      if (!visibleField(field) || presentation(field) === 'regular' || (row.audience && row.audience !== audience)) return null;
       var desired = canonicalFacetValue(field, row.value).key;
-      var item = availableValues(field, { stable: true }).find(function (candidate) {
+      if (!availableByField.has(field)) availableByField.set(field,availableValues(field,{stable:true}));
+      var item = availableByField.get(field).find(function (candidate) {
         return candidate.value === desired ||
           arabicFacetKey(candidate.label) === arabicFacetKey(row.value) ||
           arabicFacetKey(candidate.source) === arabicFacetKey(row.value);
@@ -3567,9 +2421,10 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     // missing on a particular category are ignored; unlisted chips stay at
     // the end in their original order. Nothing changes unless the admin saves
     // a non-empty visualOrder.
-    if (!Array.isArray(CONFIG.visualOrder) || !CONFIG.visualOrder.length) return combined;
+    var order = Array.isArray(categoryProfile().visualOrder) ? categoryProfile().visualOrder : CONFIG.visualOrder;
+    if (!Array.isArray(order) || !order.length) return combined;
     var positions = new Map();
-    CONFIG.visualOrder.forEach(function (entry) {
+    order.forEach(function (entry) {
       if (!entry || !entry.field || !entry.value) return;
       var field = String(entry.field).trim();
       var value = canonicalFacetValue(field, entry.value).key;
@@ -3642,7 +2497,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
       items = mergedVisualItems();
       if (winter) items.push(winter);
     }
-    var label = state.winterActive ? t(FILTER_LABELS.product_type) : (LANG === 'en' ? 'Visual filters' : 'الفلاتر المصورة');
+    var label = state.winterActive ? t(FILTER_LABELS.product_type) : (t(I18N.visualFilters));
     return chipRowHtml(items, label, '');
   }
 
@@ -3723,11 +2578,11 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
       }).filter(function (option) { return option.value; });
     }
     return [
-      { value: 'ourSuggest', label: LANG === 'ar' ? 'موصى به' : 'Recommended' },
-      { value: 'latest', label: LANG === 'ar' ? 'الأحدث' : 'Latest' },
-      { value: 'sales', label: LANG === 'ar' ? 'الأكثر مبيعاً' : 'Best selling' },
-      { value: 'priceFromLowToTop', label: LANG === 'ar' ? 'السعر: من الأقل' : 'Price: low to high' },
-      { value: 'priceFromTopToLow', label: LANG === 'ar' ? 'السعر: من الأعلى' : 'Price: high to low' },
+      { value: 'ourSuggest', label: t(I18N.sortRecommended) },
+      { value: 'latest', label: t(I18N.sortLatest) },
+      { value: 'sales', label: t(I18N.sortSales) },
+      { value: 'priceFromLowToTop', label: t(I18N.sortPriceLow) },
+      { value: 'priceFromTopToLow', label: t(I18N.sortPriceHigh) },
     ];
   }
 
@@ -3876,9 +2731,8 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     document.documentElement.classList.add('sk-filters-on');
 
     if (CONFIG.hideNativeSidebar) {
-      var hosts = nativeFilterHosts();
-      state.nativeFilters = hosts[0] || state.nativeFilters;
-      hosts.forEach(function (node) {
+      state.nativeFilters = nativeFilterHosts()[0] || state.nativeFilters;
+      nativeFilterHosts().forEach(function (node) {
         forceHide(node);
         var drawer = node.closest('.mm-ocd, .s-filters-drawer');
         if (drawer) forceHide(drawer);
@@ -3916,15 +2770,14 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
     }
 
     if (CONFIG.hideNativeSort) {
-      var sortSelect = nativeSortSelect();
       [
         document.querySelector('.prdoucts-list-filters'),
         document.querySelector('.products-list-filters'),
         document.querySelector('.prod-filter'),
         document.querySelector('.filters-trigger'),
         document.querySelector('salla-applied-filters'),
-        sortSelect && sortSelect.closest('salla-sort-products'),
-        sortSelect && sortSelect.closest('.prod-filter'),
+        nativeSortSelect() && nativeSortSelect().closest('salla-sort-products'),
+        nativeSortSelect() && nativeSortSelect().closest('.prod-filter'),
         document.querySelector('.s-infinite-scroll-wrapper'),
         document.querySelector('.s-infinite-scroll-btn'),
       ].forEach(function (el) {
@@ -5010,7 +3863,7 @@ window.__SHEYAKA_CONFIGS__["product-options"] = {
         empty.className = 'sk-no-products';
         var noneTagged = state.winterActive && !(state.winterProducts || []).length;
         empty.textContent = noneTagged
-          ? (LANG === 'ar' ? 'لا توجد منتجات في كولكشن الشتاء' : 'No products in the winter collection')
+          ? (t(I18N.winterEmpty))
           : t(I18N.noProducts);
         wrapper.appendChild(empty);
         watchForLateSallaCards(wrapper);

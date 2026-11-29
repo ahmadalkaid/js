@@ -119,89 +119,89 @@ window.__SHEYAKA_CONFIGS__["mobile-header"] = {
   ],
   "categoryLabels": [
     {
+      "id": "1693788052",
       "ar": "رجالي",
-      "en": "Men",
-      "id": "1693788052"
+      "en": "Men"
     },
     {
+      "id": "604593805",
       "ar": "شبابي",
-      "en": "Youth",
-      "id": "604593805"
+      "en": "Youth"
     },
     {
+      "id": "1553846913",
       "ar": "أطفال",
-      "en": "Kids",
-      "id": "1553846913"
+      "en": "Kids"
     },
     {
+      "id": "1824113488",
       "ar": "نسائي",
-      "en": "Women",
-      "id": "1824113488"
+      "en": "Women"
     },
     {
+      "id": "919750293",
       "ar": "ثوب",
-      "en": "Thobe",
-      "id": "919750293"
+      "en": "Thobe"
     },
     {
+      "id": "779809154",
       "ar": "ثوب",
-      "en": "Thobe",
-      "id": "779809154"
+      "en": "Thobe"
     },
     {
+      "id": "1835961503",
       "ar": "شماغ",
-      "en": "Shemagh",
-      "id": "1835961503"
+      "en": "Shemagh"
     },
     {
+      "id": "2011049884",
       "ar": "شماغ",
-      "en": "Shemagh",
-      "id": "2011049884"
+      "en": "Shemagh"
     },
     {
+      "id": "1265055819",
       "ar": "الملابس الداخلية",
-      "en": "Underwear",
-      "id": "1265055819"
+      "en": "Underwear"
     },
     {
+      "id": "1089963350",
       "ar": "الملابس الداخلية",
-      "en": "Underwear",
-      "id": "1089963350"
+      "en": "Underwear"
     },
     {
+      "id": "519551816",
       "ar": "جلابيات",
-      "en": "Jalabiya",
-      "id": "519551816"
+      "en": "Jalabiya"
     },
     {
+      "id": "140706130",
       "ar": "جلابيات",
-      "en": "Jalabiya",
-      "id": "140706130"
+      "en": "Jalabiya"
     },
     {
+      "id": "985266506",
       "ar": "أحذية",
-      "en": "Shoes",
-      "id": "985266506"
+      "en": "Shoes"
     },
     {
+      "id": "1611322960",
       "ar": "جاكيت وسديري",
-      "en": "Jacket and vest",
-      "id": "1611322960"
+      "en": "Jacket and vest"
     },
     {
+      "id": "1716102369",
       "ar": "جاكيت وسديري",
-      "en": "Jacket and vest",
-      "id": "1716102369"
+      "en": "Jacket and vest"
     },
     {
+      "id": "476202123",
       "ar": "عباية",
-      "en": "Abaya",
-      "id": "476202123"
+      "en": "Abaya"
     },
     {
+      "id": "1617996248",
       "ar": "اوتليت",
-      "en": "Outlet",
-      "id": "1617996248"
+      "en": "Outlet"
     }
   ],
   "featuredCategories": [
@@ -214,7 +214,6 @@ window.__SHEYAKA_CONFIGS__["mobile-header"] = {
         "رجال"
       ],
       "id": "2018055670",
-      "image": "",
       "slug": "كولكشن-الشتاء"
     },
     {
@@ -227,61 +226,60 @@ window.__SHEYAKA_CONFIGS__["mobile-header"] = {
         "ولادي"
       ],
       "id": "2018055670",
-      "image": "",
       "slug": "كولكشن-الشتاء"
     }
   ],
   "homeMenus": [
     {
-      "aliases": "",
-      "ar": "رجالي",
-      "buttonId": "",
-      "en": "men",
       "id": "section-1",
+      "ar": "رجالي",
+      "en": "men",
       "menus": [
         {
-          "categoryId": "",
-          "label": "رجالي"
+          "label": "رجالي",
+          "categoryId": ""
         },
         {
-          "categoryId": "",
-          "label": "شبابي"
+          "label": "شبابي",
+          "categoryId": ""
         }
-      ]
+      ],
+      "buttonId": "",
+      "aliases": ""
     },
     {
-      "aliases": "boys",
-      "ar": "أطفال",
-      "buttonId": "",
-      "en": "kids",
       "id": "section-2",
+      "ar": "أطفال",
+      "en": "kids",
       "menus": [
         {
-          "categoryId": "",
-          "label": "ولادي"
+          "label": "ولادي",
+          "categoryId": ""
         }
-      ]
+      ],
+      "buttonId": "",
+      "aliases": "boys"
     },
     {
-      "aliases": "نساء",
-      "ar": "نسائي",
-      "buttonId": "",
-      "en": "women",
       "id": "section-4",
+      "ar": "نسائي",
+      "en": "women",
       "menus": [
         {
-          "categoryId": "",
-          "label": "نسائي"
+          "label": "نسائي",
+          "categoryId": ""
         }
-      ]
+      ],
+      "buttonId": "",
+      "aliases": "نساء"
     },
     {
-      "aliases": "",
-      "ar": "رجال",
-      "buttonId": "",
-      "en": "men",
       "id": "section-1792479350079",
-      "menus": []
+      "ar": "رجال",
+      "en": "men",
+      "menus": [],
+      "buttonId": "",
+      "aliases": ""
     }
   ],
   "i18n": {
@@ -465,6 +463,9 @@ window.__SHEYAKA_CONFIGS__["nearest-branch"] = {
       branches: { ar: '{{count}} فرع', en: '{{count}} branches' },
       sizeGuide: { ar: 'دليل المقاسات', en: 'Size guide' },
       delivery: { ar: 'التوصيل والإرجاع', en: 'Delivery and returns' },
+      returnPolicy: { ar: 'سياسة الاستبدال والإرجاع', en: 'Exchange and Return Policy' },
+      discountLicense: { ar: 'ترخيص تخفيضات', en: 'Discount License' },
+      terms: { ar: 'الشروط والاحكام', en: 'Terms and Conditions' },
       contact: { ar: 'تواصل معنا', en: 'Contact us' },
       cart: { ar: 'السلة', en: 'Cart' },
       language: { ar: 'اللغة', en: 'Language' },
@@ -502,6 +503,14 @@ window.__SHEYAKA_CONFIGS__["nearest-branch"] = {
     var remote = bag && bag[slug];
     if (!remote || typeof remote !== 'object' || Array.isArray(remote)) return;
     Object.keys(remote).forEach(function (key) {
+      // Older published configurations may not include newly added labels.
+      // Preserve saved translations while keeping defaults for missing keys.
+      if (key === 'i18n') {
+        if (remote.i18n && typeof remote.i18n === 'object' && !Array.isArray(remote.i18n)) {
+          config.i18n = Object.assign({}, config.i18n, remote.i18n);
+        }
+        return;
+      }
       config[key] = remote[key];
     });
   }
@@ -1809,6 +1818,12 @@ window.__SHEYAKA_CONFIGS__["nearest-branch"] = {
     if (deliveryHref) help.push({ label: t(CONFIG.i18n.delivery), href: deliveryHref });
     var phone = contactHref();
     if (phone) help.push({ label: t(CONFIG.i18n.contact), href: phone });
+    var returnPolicyHref = pageHref(['سياسة الاستبدال', 'سياسة الإستبدال', 'Exchange and Return', 'Return and Exchange', 'Return Policy', 'Returns Policy', 'Refund Policy', 'Exchange and return', 'Return and exchange', 'Return policy', 'Returns policy', 'Refund policy']);
+    if (returnPolicyHref) help.push({ label: t(CONFIG.i18n.returnPolicy), href: returnPolicyHref });
+    var discountLicenseHref = pageHref(['ترخيص تخفيضات', 'ترخيص التخفيضات', 'Discount License', 'Discount Licence', 'Discount license', 'Discount licence', 'Sale License', 'Sale Licence', 'Sale license', 'Sale licence']);
+    if (discountLicenseHref) help.push({ label: t(CONFIG.i18n.discountLicense), href: discountLicenseHref });
+    var termsHref = pageHref(['الشروط والاحكام', 'الشروط والأحكام', 'Terms and Conditions', 'Terms and conditions', 'Terms & Conditions', 'Terms & conditions']);
+    if (termsHref) help.push({ label: t(CONFIG.i18n.terms), href: termsHref });
 
     var body = drawer.querySelector('[data-sk-dbody]');
     if (body) {
@@ -2018,9 +2033,8 @@ window.__SHEYAKA_CONFIGS__["nearest-branch"] = {
     new MutationObserver(function () {
       var count = cartCount();
       if (!header) return;
-      var label = count > 99 ? '99+' : String(count);
       Array.prototype.forEach.call(header.querySelectorAll('[data-sk-badge]'), function (badge) {
-        if (badge.textContent !== label) badge.textContent = label;
+        badge.textContent = count > 99 ? '99+' : String(count);
         badge.classList.toggle('is-on', count > 0);
       });
     }).observe(node, { childList: true, subtree: true, characterData: true });
@@ -2086,7 +2100,6 @@ window.__SHEYAKA_CONFIGS__["nearest-branch"] = {
     var lastMenuSig = '';
     var bootTimer = null;
     var menuTimer = null;
-    var maintenanceFrame = null;
 
     function menuSignature() {
       return readMenuGroups().map(function (group) {
@@ -2107,18 +2120,11 @@ window.__SHEYAKA_CONFIGS__["nearest-branch"] = {
     }
 
     new MutationObserver(function () {
-      // Salla may hydrate many components in separate mutation batches.
-      // Run document-wide maintenance at most once per animation frame.
-      if (maintenanceFrame === null) {
-        maintenanceFrame = window.requestAnimationFrame(function () {
-          maintenanceFrame = null;
-          translateHeading();
-          syncProductHeader();
-          watchTheme();
-          watchCart();
-          disarmLegacyMenuButton();
-        });
-      }
+      translateHeading();
+      syncProductHeader();
+      watchTheme();
+      watchCart();
+      disarmLegacyMenuButton();
       window.clearTimeout(menuTimer);
       menuTimer = window.setTimeout(refreshMenuIfChanged, 80);
       if (location.href === lastUrl) return;
