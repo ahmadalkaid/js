@@ -17,10 +17,10 @@ window.__SHEYAKA_MANIFEST__ = {
     ]
   },
   "category-filters": {
-    "file": "modules/category-filters.4b36b363940949f0.js"
+    "file": "modules/category-filters.b56b944b2f7b6320.js"
   },
   "mobile-header": {
-    "file": "modules/mobile-header.04d0c57b4d070c1f.js"
+    "file": "modules/mobile-header.7e8af8cb26f38dd6.js"
   },
   "nearest-branch": {
     "file": "modules/nearest-branch.e2190d7809a3a2b6.js",
