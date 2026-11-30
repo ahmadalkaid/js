@@ -323,7 +323,105 @@
               "values": {
                 "fabric_brand::الشياكه": false,
                 "color::زيتي": false
-              }
+              },
+              "visualOrder": [
+                {
+                  "field": "thobe_type",
+                  "value": "رسمي"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "عصري"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "مطرز"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "نص وقفة"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "ربع وقفة"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "ياباني"
+                },
+                {
+                  "field": "fabric_type",
+                  "value": "قماش ياباني"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "سميراميس"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "سميراميس"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "مودال"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "منسدل"
+                },
+                {
+                  "field": "fabric_season",
+                  "value": "شتوي"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "لا يتجعد"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "454"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "ثقيل"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "سادة"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "عصري"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "مطرز"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "كلاسيك"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "الفاخر"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "أعمال"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "ري ثوب"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "زخرفات"
+                }
+              ]
             },
             "604593805": {
               "fields": {
@@ -422,7 +520,105 @@
               "values": {
                 "fabric_brand::الشياكه": true,
                 "color::زيتي": true
-              }
+              },
+              "visualOrder": [
+                {
+                  "field": "thobe_type",
+                  "value": "رسمي"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "عصري"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "مطرز"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "نص وقفة"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "ربع وقفة"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "ياباني"
+                },
+                {
+                  "field": "fabric_type",
+                  "value": "قماش ياباني"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "سميراميس"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "سميراميس"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "مودال"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "منسدل"
+                },
+                {
+                  "field": "fabric_season",
+                  "value": "شتوي"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "لا يتجعد"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "454"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "ثقيل"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "سادة"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "عصري"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "مطرز"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "كلاسيك"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "الفاخر"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "أعمال"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "ري ثوب"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "زخرفات"
+                }
+              ]
             },
             "1716102369": {
               "fields": {
@@ -476,7 +672,121 @@
               "values": {
                 "fabric_brand::الشياكه": false,
                 "color::زيتي": false
-              }
+              },
+              "visualOrder": [
+                {
+                  "field": "thobe_type",
+                  "value": "رسمي"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "عصري"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "مطرز"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "نص وقفة"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "ربع وقفة"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "ياباني"
+                },
+                {
+                  "field": "fabric_type",
+                  "value": "قماش ياباني"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "سميراميس"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "سميراميس"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "مودال"
+                },
+                {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "منسدل"
+                },
+                {
+                  "field": "fabric_season",
+                  "value": "شتوي"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "لا يتجعد"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "454"
+                },
+                {
+                  "field": "fabric_feel",
+                  "value": "ثقيل"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "سادة"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "عصري"
+                },
+                {
+                  "field": "fabric_design",
+                  "value": "مطرز"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "كلاسيك"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "الفاخر"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "أعمال"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "ري ثوب"
+                },
+                {
+                  "field": "fabric_brand",
+                  "value": "زخرفات"
+                },
+                {
+                  "field": "product_type",
+                  "value": "جلابيات"
+                },
+                {
+                  "field": "product_type",
+                  "value": "ثوب"
+                },
+                {
+                  "field": "product_type",
+                  "value": "أشمغة"
+                },
+                {
+                  "field": "product_type",
+                  "value": "جاكيت وسديري"
+                }
+              ]
             }
           },
           "presentation": {
