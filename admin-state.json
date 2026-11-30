@@ -484,13 +484,13 @@
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false,
-                "style::وقفه كامله": true
+                "color::زيتي": false
               }
             },
             "1553846913": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "style": true
               },
               "values": {
                 "fabric_brand::الشياكه": false,
@@ -638,8 +638,7 @@
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false,
-                "style::وقفه كامله": true
+                "color::زيتي": false
               }
             },
             "1824113488": {
@@ -657,7 +656,8 @@
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false
+                "color::زيتي": false,
+                "fabric_type::ساده": true
               }
             },
             "2011049884": {
@@ -2758,6 +2758,28 @@
             "audience": "",
             "image": "https://cdn.files.salla.network/other/2024087497/ddc33356-ad27-46f2-96ef-258f4343b59f-original.webp",
             "categoryIds": []
+          },
+          {
+            "mode": "image",
+            "valueEn": "",
+            "audience": "",
+            "field": "fabric_type",
+            "value": "سادة",
+            "image": "https://cdn.salla.sa/PdBQYz/40b83785-aa9b-434e-8abf-2269d38a570a-375x500-b3d8ut2fMYxTYwmNHbmNWvoeumgldDlvXGK9VfVr.jpg",
+            "categoryIds": [
+              "1835961503"
+            ]
+          },
+          {
+            "mode": "image",
+            "valueEn": "",
+            "audience": "",
+            "field": "fabric_type",
+            "value": "سميراميس",
+            "image": "https://cdn.salla.sa/PdBQYz/40b83785-aa9b-434e-8abf-2269d38a570a-375x500-b3d8ut2fMYxTYwmNHbmNWvoeumgldDlvXGK9VfVr.jpg",
+            "categoryIds": [
+              "919750293"
+            ]
           }
         ],
         "categoryNavigation": {
