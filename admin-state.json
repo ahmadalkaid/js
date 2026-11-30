@@ -1677,6 +1677,10 @@
             "value": "منسدل"
           },
           {
+            "field": "product_type",
+            "value": "أشمغة"
+          },
+          {
             "field": "fabric_season",
             "value": "شتوي"
           },
@@ -1723,6 +1727,18 @@
           {
             "field": "fabric_brand",
             "value": "زخرفات"
+          },
+          {
+            "field": "product_type",
+            "value": "ثوب"
+          },
+          {
+            "field": "product_type",
+            "value": "جلابيات"
+          },
+          {
+            "field": "product_type",
+            "value": "جاكيت وسديري"
           }
         ],
         "categoryRegistry": [
