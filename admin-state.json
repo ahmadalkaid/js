@@ -479,11 +479,13 @@
             },
             "1373419672": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "style": true
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false
+                "color::زيتي": false,
+                "style::وقفه كامله": true
               }
             },
             "1553846913": {
@@ -631,11 +633,13 @@
             },
             "1796555749": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "style": true
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false
+                "color::زيتي": false,
+                "style::وقفه كامله": true
               }
             },
             "1824113488": {
@@ -2047,8 +2051,8 @@
           },
           {
             "id": "1373419672",
-            "ar": "عروض الجمعة البيضاء",
-            "en": "White Friday Offers",
+            "ar": "عروض نهاية السنة",
+            "en": "End of year sale",
             "audience": "men",
             "headerLabel": false,
             "images": [],
@@ -2056,8 +2060,8 @@
           },
           {
             "id": "1796555749",
-            "ar": "عروض الجمعة البيضاء",
-            "en": "White Friday Offers",
+            "ar": "عروض نهاية السنة",
+            "en": "End of year sale",
             "audience": "kids",
             "headerLabel": false,
             "images": [],
