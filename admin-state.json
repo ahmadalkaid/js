@@ -297,7 +297,168 @@
             "fabric_brand::ري ثوب": false,
             "fabric_brand::زخرفات": false
           },
-          "categories": {},
+          "categories": {
+            "140706130": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "476202123": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "519551816": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "604593805": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": true
+              }
+            },
+            "779809154": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "919750293": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "985266506": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1089963350": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1265055819": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1373419672": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1553846913": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1611322960": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1617996248": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1693788052": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": true
+              }
+            },
+            "1716102369": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1796555749": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1824113488": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "1835961503": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "2011049884": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            },
+            "2018055670": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::الشياكه": false
+              }
+            }
+          },
           "presentation": {
             "style": "image",
             "fabric_type": "image",
