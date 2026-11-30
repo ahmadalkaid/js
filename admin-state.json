@@ -303,7 +303,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "476202123": {
@@ -311,7 +312,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "519551816": {
@@ -319,7 +321,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "604593805": {
@@ -327,7 +330,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": true
+                "fabric_brand::الشياكه": true,
+                "color::زيتي": false
               }
             },
             "779809154": {
@@ -335,7 +339,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "919750293": {
@@ -343,7 +348,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "985266506": {
@@ -351,7 +357,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1089963350": {
@@ -359,7 +366,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1265055819": {
@@ -367,7 +375,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1373419672": {
@@ -375,7 +384,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1553846913": {
@@ -383,7 +393,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1611322960": {
@@ -391,7 +402,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1617996248": {
@@ -399,7 +411,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1693788052": {
@@ -407,7 +420,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": true
+                "fabric_brand::الشياكه": true,
+                "color::زيتي": true
               }
             },
             "1716102369": {
@@ -415,7 +429,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1796555749": {
@@ -423,7 +438,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1824113488": {
@@ -431,7 +447,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "1835961503": {
@@ -439,7 +456,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "2011049884": {
@@ -447,7 +465,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             },
             "2018055670": {
@@ -455,7 +474,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::الشياكه": false
+                "fabric_brand::الشياكه": false,
+                "color::زيتي": false
               }
             }
           },
