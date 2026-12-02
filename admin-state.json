@@ -294,7 +294,8 @@
             "fabric_brand::الفاخر": false,
             "fabric_brand::اعمال": false,
             "fabric_brand::ري ثوب": false,
-            "fabric_brand::زخرفات": false
+            "fabric_brand::زخرفات": false,
+            "thobe_type::رسمي": false
           },
           "categories": {
             "140706130": {
