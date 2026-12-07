@@ -803,7 +803,8 @@
             "fabric_type": "image",
             "fabric_feel": "image",
             "fabric_design": "image"
-          }
+          },
+          "syncWithSheet": true
         },
         "autoLoadMoreProducts": true,
         "availabilitySort": {
