@@ -264,7 +264,6 @@
           "customFields": [],
           "customValues": [],
           "fields": {
-            "style": false,
             "fabric_country": false,
             "fabric_use": false,
             "fabric_design": false,
