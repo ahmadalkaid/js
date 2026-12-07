@@ -803,7 +803,7 @@
             "fabric_feel": "image",
             "fabric_design": "image"
           },
-          "syncWithSheet": false
+          "syncWithSheet": true
         },
         "autoLoadMoreProducts": true,
         "availabilitySort": {
