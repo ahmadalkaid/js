@@ -494,7 +494,8 @@
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false
+                "color::زيتي": false,
+                "style::وقفه كامله": true
               }
             },
             "1611322960": {
@@ -517,11 +518,13 @@
             },
             "1693788052": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "style": true
               },
               "values": {
                 "fabric_brand::الشياكه": true,
-                "color::زيتي": true
+                "color::زيتي": true,
+                "style::وقفه كامله": true
               },
               "visualOrder": [
                 {
@@ -643,11 +646,13 @@
             },
             "1824113488": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "style": true
               },
               "values": {
                 "fabric_brand::الشياكه": false,
-                "color::زيتي": false
+                "color::زيتي": false,
+                "style::وقفه كامله": false
               }
             },
             "1835961503": {
