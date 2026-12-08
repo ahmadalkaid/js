@@ -279,7 +279,6 @@
             "fabric_feel::ثقيل": false,
             "fabric_feel::لا يتجعد": false,
             "fabric_feel::وقفه كامله": false,
-            "fabric_feel::454": false,
             "fabric_design::وقفه كامله": false,
             "fabric_design::ساده": false,
             "fabric_design::سميراميس": false,
@@ -303,7 +302,8 @@
             "fabric_type": "image",
             "fabric_feel": "image",
             "fabric_design": "image"
-          }
+          },
+          "syncWithSheet": false
         },
         "autoLoadMoreProducts": true,
         "availabilitySort": {
@@ -637,38 +637,13 @@
         "showOnCategoryIds": [],
         "valueLabels": [
           {
-            "ar": "ربع وقفة",
-            "en": "Quarter collar",
-            "field": "fabric_feel"
-          },
-          {
-            "ar": "نص وقفة",
-            "en": "Half collar",
-            "field": "fabric_feel"
-          },
-          {
             "ar": "وقفة كاملة",
             "en": "Full collar",
             "field": "style"
           },
           {
-            "ar": "منسدل",
-            "en": "Draped",
-            "field": "fabric_feel"
-          },
-          {
-            "ar": "ثقيل",
-            "en": "Heavy",
-            "field": "fabric_feel"
-          },
-          {
             "ar": "سادة",
             "en": "Plain",
-            "field": "fabric_type"
-          },
-          {
-            "ar": "سميراميس",
-            "en": "Semiramis",
             "field": "fabric_type"
           },
           {
@@ -687,21 +662,6 @@
             "field": "fabric_type"
           },
           {
-            "ar": "لا يتجعد",
-            "en": "Wrinkle-free",
-            "field": "fabric_feel"
-          },
-          {
-            "ar": "شتوي",
-            "en": "Winter",
-            "field": "fabric_season"
-          },
-          {
-            "ar": "صيفي",
-            "en": "Summer",
-            "field": "fabric_season"
-          },
-          {
             "ar": "مناسبات",
             "en": "Occasion",
             "field": "fabric_use"
@@ -712,14 +672,504 @@
             "field": "fabric_use"
           },
           {
-            "ar": "الشياكة",
-            "en": "Alshiaka",
-            "field": "fabric_brand"
-          },
-          {
             "ar": "ريثوب",
             "en": "Rethobe",
             "field": "fabric_brand"
+          },
+          {
+            "field": "color",
+            "ar": "أسود",
+            "en": "Black",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "رمادي",
+            "en": "Grey",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "بني",
+            "en": "Brown",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "كحلي",
+            "en": "Navy",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "أزرق",
+            "en": "Blue",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "أخضر",
+            "en": "Green",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "بيج",
+            "en": "Beige",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "أبيض",
+            "en": "White",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "كريمي",
+            "en": "Cream",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "عاجي",
+            "en": "Ivory",
+            "override": true
+          },
+          {
+            "field": "color",
+            "ar": "أحمر",
+            "en": "Red",
+            "override": true
+          },
+          {
+            "field": "thobe_type",
+            "ar": "عصري",
+            "en": "Modern",
+            "override": true
+          },
+          {
+            "field": "thobe_type",
+            "ar": "رسمي",
+            "en": "Formal",
+            "override": true
+          },
+          {
+            "field": "thobe_type",
+            "ar": "مطرز",
+            "en": "Embroidered",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "كلاسيك",
+            "en": "Classic",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "فاخر",
+            "en": "Fakher",
+            "override": true,
+            "aliases": [
+              "الفاخر"
+            ]
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "اعمال",
+            "en": "Business",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "اعمال برايم",
+            "en": "Business Prime",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "ري ثوب",
+            "en": "Rethobe",
+            "override": true,
+            "aliases": [
+              "ريثوب"
+            ]
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "زخرفات",
+            "en": "Zakhrafat",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "ڤيرزاتشي",
+            "en": "Versace",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "الشياكة",
+            "en": "Alshiaka",
+            "override": true,
+            "aliases": []
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "فينيري",
+            "en": "Vineri",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "إليزيه",
+            "en": "Elysee",
+            "override": true
+          },
+          {
+            "field": "fabric_brand",
+            "ar": "قطن 100%",
+            "en": "100% Cotton",
+            "override": true
+          },
+          {
+            "field": "fabric_season",
+            "ar": "صيفي",
+            "en": "Summer",
+            "override": true,
+            "aliases": []
+          },
+          {
+            "field": "fabric_season",
+            "ar": "شتوي",
+            "en": "Winter",
+            "override": true,
+            "aliases": []
+          },
+          {
+            "field": "fabric_feel",
+            "ar": "ثلث وقفة",
+            "en": "Semi Structured",
+            "override": true
+          },
+          {
+            "field": "fabric_feel",
+            "ar": "نص وقفة",
+            "en": "Structured",
+            "override": true,
+            "aliases": [
+              "Half collar"
+            ]
+          },
+          {
+            "field": "fabric_feel",
+            "ar": "منسدل",
+            "en": "Draped",
+            "override": true,
+            "aliases": []
+          },
+          {
+            "field": "fabric_feel",
+            "ar": "ربع وقفة",
+            "en": "Light Structured",
+            "override": true,
+            "aliases": [
+              "Quarter collar"
+            ]
+          },
+          {
+            "field": "fabric_feel",
+            "ar": "ثقيل",
+            "en": "Heavy",
+            "override": true,
+            "aliases": []
+          },
+          {
+            "field": "fabric_type",
+            "ar": "تترون كوري",
+            "en": "Korean Tetron",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "مودال",
+            "en": "Modal",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "سميراميس كوري درجة أولى",
+            "en": "First-Grade Korean Semiramis",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "مخلوط ڤينو ياباني",
+            "en": "Japanese Fino Blend",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "سلك درجة أولى",
+            "en": "First-Grade Silk",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "توفسيل ياباني",
+            "en": "Japanese Tufcel",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "تترون درجة أولى",
+            "en": "First-Grade Tetron",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "مخلوط ڤينو",
+            "en": "Fino Blend",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "ريثوب",
+            "en": "Rethobe",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "سميراميس",
+            "en": "Semiramis",
+            "override": true,
+            "aliases": []
+          },
+          {
+            "field": "fabric_type",
+            "ar": "ڤيسكوز",
+            "en": "Viscose",
+            "override": true
+          },
+          {
+            "field": "fabric_type",
+            "ar": "ڤيرزاتشي",
+            "en": "Versace",
+            "override": true
+          },
+          {
+            "field": "collar_type",
+            "ar": "سادة",
+            "en": "Regular Collar",
+            "override": true,
+            "aliases": [
+              "ياقة سادة"
+            ]
+          },
+          {
+            "field": "collar_type",
+            "ar": "قلاب",
+            "en": "Round Collar",
+            "override": true,
+            "aliases": [
+              "ياقة قلاب"
+            ]
+          },
+          {
+            "field": "collar_type",
+            "ar": "قلاب فرنسي",
+            "en": "French Collar",
+            "override": true,
+            "aliases": [
+              "ياقة قلاب فرنسي"
+            ]
+          },
+          {
+            "field": "collar_type",
+            "ar": "قلاب ملكي",
+            "en": "Royal Collar",
+            "override": true,
+            "aliases": [
+              "ياقة قلاب ملكي"
+            ]
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "عملي و ناعم",
+            "en": "Practical & Soft",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "بارد قابل للتهوية",
+            "en": "Cool & Breathable",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "يتنفس",
+            "en": "Breathable",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "ياباني رسمي",
+            "en": "Japanese Formal",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "ياباني فاخر",
+            "en": "Japanese Luxury",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "ملمس حريري",
+            "en": "Silky Feel",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "بارد ملمس حريري",
+            "en": "Cool Silky Feel",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "ملمس قطني عملي",
+            "en": "Practical Cotton Feel",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "مريح و ملمس حريري",
+            "en": "Comfortable Silky Feel",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "بارد وناعم",
+            "en": "Cool & Soft",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "عصري",
+            "en": "Modern",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "ملمس الصوف",
+            "en": "Wool-Like Feel",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "مقلم ملمس الصوف",
+            "en": "Striped Wool-Like Feel",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "منسوج محلياً",
+            "en": "Locally Woven",
+            "override": true
+          },
+          {
+            "field": "fabric_feature",
+            "ar": "سميراميس درجة أولى",
+            "en": "First-Grade Semiramis",
+            "override": true
+          },
+          {
+            "field": "product_category",
+            "ar": "ثوب",
+            "en": "Thobe",
+            "override": true
+          },
+          {
+            "field": "product_category",
+            "ar": "أشمغة",
+            "en": "shemagh",
+            "override": true
+          },
+          {
+            "field": "product_category",
+            "ar": "ملابس داخلية",
+            "en": "underwear",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "قطن مصري، الوان ساطعة وثابتة",
+            "en": "Egyptian Cotton, Bright Lasting Colors",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "قطن ١٠٠٪",
+            "en": "100% Cotton",
+            "override": true,
+            "aliases": [
+              "قطن 100%"
+            ]
+          },
+          {
+            "field": "product_benefit",
+            "ar": "خيوط إيطالية",
+            "en": "Italian Threads",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "كشميري",
+            "en": "Cashmere",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "قطن بارد، ما يوبر",
+            "en": "Cool Cotton, No Pilling",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "رزة ثابتة، تموج عالي",
+            "en": "Firm Crease, High Wave",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "قطن 100%",
+            "en": "100% Cotton",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "سوبيما",
+            "en": "Supima",
+            "override": true
+          },
+          {
+            "field": "product_benefit",
+            "ar": "ثيرمال",
+            "en": "Thermal",
+            "override": true
+          },
+          {
+            "field": "product_fabric",
+            "ar": "قطن 100%",
+            "en": "100% Cotton",
+            "override": true
+          },
+          {
+            "field": "product_fabric",
+            "ar": "سوبيما",
+            "en": "Supima",
+            "override": true
           }
         ],
         "fieldAliases": [
@@ -832,10 +1282,6 @@
             "field": "style"
           },
           {
-            "label": "fabric color",
-            "field": "color"
-          },
-          {
             "label": "fabric colour",
             "field": "color"
           },
@@ -869,10 +1315,6 @@
           },
           {
             "label": "fabric feel",
-            "field": "fabric_feel"
-          },
-          {
-            "label": "fabric texture",
             "field": "fabric_feel"
           },
           {
@@ -944,10 +1386,6 @@
             "field": "width"
           },
           {
-            "label": "لون الثوب",
-            "field": "color"
-          },
-          {
             "label": "استعمال القماش",
             "field": "fabric_use"
           },
@@ -964,26 +1402,6 @@
             "field": "fabric_season"
           },
           {
-            "label": "قوام القماش",
-            "field": "fabric_feel"
-          },
-          {
-            "label": "لون القماش",
-            "field": "color"
-          },
-          {
-            "label": "نوع الثوب",
-            "field": "thobe_type"
-          },
-          {
-            "label": "براند الثوب",
-            "field": "fabric_brand"
-          },
-          {
-            "label": "موسم الثوب",
-            "field": "fabric_season"
-          },
-          {
             "label": "ملمس الثوب",
             "field": "fabric_feel"
           },
@@ -992,8 +1410,108 @@
             "field": "fabric_feature"
           },
           {
+            "label": "لون الثوب",
+            "field": "color"
+          },
+          {
+            "label": "Thobe Color",
+            "field": "color"
+          },
+          {
+            "label": "نوع الثوب",
+            "field": "thobe_type"
+          },
+          {
+            "label": "Thobe Type",
+            "field": "thobe_type"
+          },
+          {
+            "label": "براند الثوب",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "Thobe Brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "موسم الثوب",
+            "field": "fabric_season"
+          },
+          {
+            "label": "Thobe Season",
+            "field": "fabric_season"
+          },
+          {
+            "label": "قوام القماش",
+            "field": "fabric_feel"
+          },
+          {
+            "label": "Fabric Texture",
+            "field": "fabric_feel"
+          },
+          {
+            "label": "اسم القماش",
+            "field": "fabric_type"
+          },
+          {
+            "label": "Fabric Name",
+            "field": "fabric_type"
+          },
+          {
             "label": "نوع الرقبة",
             "field": "collar_type"
+          },
+          {
+            "label": "Neck Type",
+            "field": "collar_type"
+          },
+          {
+            "label": "مزايا القماش",
+            "field": "fabric_feature"
+          },
+          {
+            "label": "Fabric Benefits",
+            "field": "fabric_feature"
+          },
+          {
+            "label": "تصنيف المنتج",
+            "field": "product_category"
+          },
+          {
+            "label": "Product Category",
+            "field": "product_category"
+          },
+          {
+            "label": "لون القماش",
+            "field": "color"
+          },
+          {
+            "label": "Fabric Color",
+            "field": "color"
+          },
+          {
+            "label": "براند المنتج",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "Product Brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "فوائد المنتج",
+            "field": "product_benefit"
+          },
+          {
+            "label": "Product Benefit",
+            "field": "product_benefit"
+          },
+          {
+            "label": "قماش المنتج",
+            "field": "product_fabric"
+          },
+          {
+            "label": "Product Fabric",
+            "field": "product_fabric"
           }
         ],
         "fieldCatalog": [
@@ -1001,15 +1519,17 @@
             "field": "color",
             "label": "لون الثوب",
             "values": [
-              "أبيض",
-              "كريمي",
               "أسود",
               "رمادي",
               "بني",
               "كحلي",
+              "أزرق",
               "أخضر",
               "بيج",
-              "أزرق"
+              "أبيض",
+              "كريمي",
+              "عاجي",
+              "أحمر"
             ]
           },
           {
@@ -1041,7 +1561,7 @@
           },
           {
             "field": "fabric_season",
-            "label": "موسم القماش",
+            "label": "موسم الثوب",
             "values": [
               "صيفي",
               "شتوي"
@@ -1051,33 +1571,19 @@
             "field": "fabric_feel",
             "label": "قوام القماش",
             "values": [
+              "ثلث وقفة",
               "نص وقفة",
+              "منسدل",
               "ربع وقفة",
-              "ثقيل",
-              "منسدل"
-            ]
-          },
-          {
-            "field": "color",
-            "label": "لون القماش",
-            "values": [
-              "أبيض",
-              "كريمي",
-              "أسود",
-              "رمادي",
-              "بني",
-              "كحلي",
-              "أخضر",
-              "بيج",
-              "أزرق"
+              "ثقيل"
             ]
           },
           {
             "field": "thobe_type",
             "label": "نوع الثوب",
             "values": [
-              "رسمي",
               "عصري",
+              "رسمي",
               "مطرز"
             ]
           },
@@ -1086,43 +1592,45 @@
             "label": "براند الثوب",
             "values": [
               "كلاسيك",
-              "الفاخر",
-              "أعمال",
+              "فاخر",
+              "اعمال",
+              "اعمال برايم",
               "ري ثوب",
-              "زخرفات"
-            ]
-          },
-          {
-            "field": "fabric_season",
-            "label": "موسم الثوب",
-            "values": [
-              "صيفي",
-              "شتوي"
-            ]
-          },
-          {
-            "field": "fabric_feel",
-            "label": "ملمس الثوب",
-            "values": [
-              "نص وقفة",
-              "منسدل",
-              "ربع وقفة",
-              "454"
+              "زخرفات",
+              "ڤيرزاتشي",
+              "الشياكة",
+              "فينيري",
+              "إليزيه",
+              "قطن 100%",
+              "الفاخر",
+              "أعمال"
             ]
           },
           {
             "field": "fabric_feature",
-            "label": "ميزة القماش",
+            "label": "مزايا القماش",
             "values": [
+              "عملي و ناعم",
+              "بارد قابل للتهوية",
+              "يتنفس",
+              "ياباني رسمي",
+              "ياباني فاخر",
+              "ملمس حريري",
+              "بارد ملمس حريري",
+              "ملمس قطني عملي",
+              "مريح و ملمس حريري",
+              "بارد وناعم",
+              "عصري",
+              "ملمس الصوف",
+              "مقلم ملمس الصوف",
+              "منسوج محلياً",
+              "سميراميس درجة أولى",
               "مودال",
               "سميراميس",
               "ياباني",
               "توفسيل",
               "تترون",
-              "ملمس حريري",
-              "عصري",
-              "مطرز",
-              "ملمس الصوف"
+              "مطرز"
             ]
           },
           {
@@ -1131,7 +1639,58 @@
             "values": [
               "سادة",
               "قلاب",
+              "قلاب فرنسي",
               "قلاب ملكي"
+            ]
+          },
+          {
+            "field": "fabric_type",
+            "label": "اسم القماش",
+            "values": [
+              "تترون كوري",
+              "مودال",
+              "سميراميس كوري درجة أولى",
+              "مخلوط ڤينو ياباني",
+              "سلك درجة أولى",
+              "توفسيل ياباني",
+              "تترون درجة أولى",
+              "مخلوط ڤينو",
+              "ريثوب",
+              "سميراميس",
+              "ڤيسكوز",
+              "ڤيرزاتشي"
+            ]
+          },
+          {
+            "field": "product_category",
+            "label": "تصنيف المنتج",
+            "values": [
+              "ثوب",
+              "أشمغة",
+              "ملابس داخلية"
+            ]
+          },
+          {
+            "field": "product_benefit",
+            "label": "فوائد المنتج",
+            "values": [
+              "قطن مصري، الوان ساطعة وثابتة",
+              "قطن ١٠٠٪",
+              "خيوط إيطالية",
+              "كشميري",
+              "قطن بارد، ما يوبر",
+              "رزة ثابتة، تموج عالي",
+              "قطن 100%",
+              "سوبيما",
+              "ثيرمال"
+            ]
+          },
+          {
+            "field": "product_fabric",
+            "label": "قماش المنتج",
+            "values": [
+              "قطن 100%",
+              "سوبيما"
             ]
           }
         ],
@@ -1268,21 +1827,21 @@
             },
             {
               "field": "fabric_type",
-              "ar": "نوع القماش",
-              "en": "Fabric",
-              "override": false
+              "ar": "اسم القماش",
+              "en": "Fabric Name",
+              "override": true
             },
             {
               "field": "fabric_season",
-              "ar": "الموسم",
-              "en": "Season",
-              "override": false
+              "ar": "موسم الثوب",
+              "en": "Thobe Season",
+              "override": true
             },
             {
               "field": "fabric_feel",
               "ar": "قوام القماش",
-              "en": "Feel",
-              "override": false
+              "en": "Fabric Texture",
+              "override": true
             },
             {
               "field": "fabric_design",
@@ -1293,20 +1852,20 @@
             {
               "field": "thobe_type",
               "ar": "نوع الثوب",
-              "en": "Thobe type",
-              "override": false
+              "en": "Thobe Type",
+              "override": true
             },
             {
               "field": "fabric_feature",
-              "ar": "ميزة القماش",
-              "en": "Fabric feature",
-              "override": false
+              "ar": "مزايا القماش",
+              "en": "Fabric Benefits",
+              "override": true
             },
             {
               "field": "collar_type",
               "ar": "نوع الرقبة",
-              "en": "Collar type",
-              "override": false
+              "en": "Neck Type",
+              "override": true
             },
             {
               "field": "size",
@@ -1337,6 +1896,24 @@
               "ar": "العرض",
               "en": "Width",
               "override": false
+            },
+            {
+              "field": "product_category",
+              "ar": "تصنيف المنتج",
+              "en": "Product Category",
+              "override": true
+            },
+            {
+              "field": "product_fabric",
+              "ar": "قماش المنتج",
+              "en": "Product Fabric",
+              "override": true
+            },
+            {
+              "field": "product_benefit",
+              "ar": "فوائد المنتج",
+              "en": "Product Benefit",
+              "override": true
             }
           ],
           "visualAliases": [
@@ -1369,21 +1946,6 @@
               "name": "ياباني",
               "field": "fabric_type",
               "label": "قماش ياباني"
-            },
-            {
-              "name": "لا يتجعد",
-              "field": "fabric_feel",
-              "label": "لا يتجعد"
-            },
-            {
-              "name": "ضد التجعد",
-              "field": "fabric_feel",
-              "label": "لا يتجعد"
-            },
-            {
-              "name": "مقاوم للتجعد",
-              "field": "fabric_feel",
-              "label": "لا يتجعد"
             }
           ],
           "preferredVisualOrder": [
@@ -1407,6 +1969,9 @@
             "thobe_type",
             "fabric_feature",
             "collar_type",
+            "product_category",
+            "product_fabric",
+            "product_benefit",
             "price"
           ],
           "excludedLabels": [
@@ -1806,6 +2371,10 @@
                 "maroon"
               ]
             }
+          ],
+          "validatedFields": [
+            "fabric_season",
+            "fabric_feel"
           ]
         },
         "categoryNavigation": {
@@ -1928,7 +2497,7 @@
             "categoryIds": []
           },
           {
-            "field": "fabric_feature",
+            "field": "fabric_type",
             "value": "سميراميس",
             "label": "",
             "labelEn": "",
@@ -1938,7 +2507,7 @@
             "categoryIds": []
           },
           {
-            "field": "fabric_feature",
+            "field": "fabric_type",
             "value": "مودال",
             "label": "",
             "labelEn": "",
