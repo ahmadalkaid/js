@@ -1697,6 +1697,10 @@
         "visualTilesEnabled": true,
         "visualOrder": [
           {
+            "field": "fabric_season",
+            "value": "شتوي"
+          },
+          {
             "field": "thobe_type",
             "value": "رسمي"
           },
@@ -1745,10 +1749,6 @@
             "value": "منسدل"
           },
           {
-            "field": "fabric_season",
-            "value": "شتوي"
-          },
-          {
             "field": "fabric_feel",
             "value": "لا يتجعد"
           },
@@ -1782,7 +1782,7 @@
           },
           {
             "field": "fabric_brand",
-            "value": "أعمال"
+            "value": "اعمال"
           },
           {
             "field": "fabric_brand",
@@ -1791,6 +1791,102 @@
           {
             "field": "fabric_brand",
             "value": "زخرفات"
+          },
+          {
+            "field": "fabric_type",
+            "value": "سميراميس"
+          },
+          {
+            "field": "fabric_type",
+            "value": "مودال"
+          },
+          {
+            "field": "fabric_type",
+            "value": "تترون درجة أولى"
+          },
+          {
+            "field": "fabric_type",
+            "value": "تترون كوري"
+          },
+          {
+            "field": "fabric_type",
+            "value": "توفسيل ياباني"
+          },
+          {
+            "field": "fabric_feel",
+            "value": "ثلث وقفة"
+          },
+          {
+            "field": "fabric_type",
+            "value": "ريثوب"
+          },
+          {
+            "field": "fabric_type",
+            "value": "سلك درجة أولى"
+          },
+          {
+            "field": "fabric_type",
+            "value": "سميراميس كوري درجة أولى"
+          },
+          {
+            "field": "fabric_type",
+            "value": "ڤيرزاتشي"
+          },
+          {
+            "field": "fabric_type",
+            "value": "ڤيسكوز"
+          },
+          {
+            "field": "fabric_type",
+            "value": "مخلوط ڤينو"
+          },
+          {
+            "field": "fabric_type",
+            "value": "مخلوط ڤينو ياباني"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "فاخر"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "اعمال برايم"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "ڤيرزاتشي"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "الشياكة"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "فينيري"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "إليزيه"
+          },
+          {
+            "field": "fabric_brand",
+            "value": "قطن 100%"
+          },
+          {
+            "field": "product_type",
+            "value": "ثوب"
+          },
+          {
+            "field": "product_type",
+            "value": "أشمغة"
+          },
+          {
+            "field": "product_type",
+            "value": "جلابيات"
+          },
+          {
+            "field": "product_type",
+            "value": "جاكيت وسديري"
           }
         ],
         "filterDefinitions": {
