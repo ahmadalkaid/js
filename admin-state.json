@@ -312,7 +312,8 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::ريثوب": false
+                "fabric_brand::ريثوب": false,
+                "fabric_brand::ڤيرزاتشي": true
               }
             },
             "1693788052": {
