@@ -314,6 +314,9 @@
               "values": {
                 "fabric_brand::ريثوب": false,
                 "fabric_brand::ڤيرزاتشي": true
+              },
+              "presentation": {
+                "fabric_brand": "image"
               }
             },
             "1693788052": {
