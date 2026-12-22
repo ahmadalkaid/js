@@ -309,11 +309,13 @@
             },
             "919750293": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "fabric_design": true
               },
               "values": {
                 "fabric_brand::ريثوب": false,
-                "fabric_brand::ڤيرزاتشي": true
+                "fabric_brand::ڤيرزاتشي": true,
+                "fabric_design::سميراميس": true
               },
               "presentation": {
                 "fabric_brand": "image"
@@ -321,10 +323,12 @@
             },
             "1693788052": {
               "fields": {
-                "fabric_brand": true
+                "fabric_brand": true,
+                "fabric_design": true
               },
               "values": {
-                "fabric_brand::ڤيرزاتشي": true
+                "fabric_brand::ڤيرزاتشي": true,
+                "fabric_design::سميراميس": true
               }
             }
           },
@@ -332,7 +336,8 @@
             "style": "image",
             "fabric_type": "image",
             "fabric_feel": "image",
-            "fabric_design": "image"
+            "fabric_design": "image",
+            "fabric_brand": "image"
           },
           "syncWithSheet": false
         },
