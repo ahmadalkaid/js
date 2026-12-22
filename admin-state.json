@@ -1036,7 +1036,10 @@
             "field": "fabric_brand",
             "ar": "ڤيرزاتشي",
             "en": "Versace",
-            "override": true
+            "override": true,
+            "aliases": [
+              "فيرزاتشي"
+            ]
           },
           {
             "field": "fabric_brand",
@@ -1440,11 +1443,11 @@
             "field": "size"
           },
           {
-            "label": "براند",
+            "label": "براند القماش",
             "field": "fabric_brand"
           },
           {
-            "label": "براند",
+            "label": "براند الشماغ",
             "field": "fabric_brand"
           },
           {
@@ -1457,6 +1460,30 @@
           },
           {
             "label": "brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "fabric brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "براند الثوب",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "Thobe Brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "براند المنتج",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "Product Brand",
+            "field": "fabric_brand"
+          },
+          {
+            "label": "براند",
             "field": "fabric_brand"
           },
           {
@@ -1526,10 +1553,6 @@
           {
             "label": "colour",
             "field": "color"
-          },
-          {
-            "label": "brand",
-            "field": "fabric_brand"
           },
           {
             "label": "fabric use",
@@ -1656,14 +1679,6 @@
             "field": "thobe_type"
           },
           {
-            "label": "براند",
-            "field": "fabric_brand"
-          },
-          {
-            "label": "Brand",
-            "field": "fabric_brand"
-          },
-          {
             "label": "موسم الثوب",
             "field": "fabric_season"
           },
@@ -1718,14 +1733,6 @@
           {
             "label": "Fabric Color",
             "field": "color"
-          },
-          {
-            "label": "براند",
-            "field": "fabric_brand"
-          },
-          {
-            "label": "Brand",
-            "field": "fabric_brand"
           },
           {
             "label": "فوائد المنتج",
@@ -1819,7 +1826,7 @@
           },
           {
             "field": "fabric_brand",
-            "label": "براند الثوب",
+            "label": "براند",
             "values": [
               "كلاسيك",
               "فاخر",
@@ -2137,7 +2144,7 @@
               "field": "fabric_brand",
               "ar": "براند",
               "en": "Brand",
-              "override": false
+              "override": true
             },
             {
               "field": "fabric_use",
