@@ -320,7 +320,7 @@
                 "fabric_brand": true
               },
               "values": {
-                "fabric_brand::ڤيرزاتشي": false
+                "fabric_brand::ڤيرزاتشي": true
               }
             }
           },
@@ -2668,6 +2668,17 @@
             "image": "https://ahmadalkaid.github.io/js/filter-images/1797938806772-9f92eb3ac0555aab.webp",
             "categoryIds": [
               "919750293"
+            ]
+          },
+          {
+            "mode": "image",
+            "valueEn": "",
+            "audience": "",
+            "field": "fabric_brand",
+            "value": "ڤيرزاتشي",
+            "image": "https://ahmadalkaid.github.io/js/filter-images/1797939154875-a1615c44bba0aa98.webp",
+            "categoryIds": [
+              "1693788052"
             ]
           }
         ],

@@ -17,7 +17,7 @@ window.__SHEYAKA_MANIFEST__ = {
     ]
   },
   "category-filters": {
-    "file": "modules/category-filters.4c8c3822dc9f094e.js"
+    "file": "modules/category-filters.493f6bf6d32af041.js"
   },
   "mobile-header": {
     "file": "modules/mobile-header.947330d4e91f0960.js"
