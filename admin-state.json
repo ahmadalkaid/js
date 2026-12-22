@@ -315,7 +315,8 @@
               "values": {
                 "fabric_brand::ريثوب": false,
                 "fabric_brand::ڤيرزاتشي": true,
-                "fabric_design::سميراميس": true
+                "fabric_design::سميراميس": true,
+                "fabric_type::سميراميس": true
               },
               "presentation": {
                 "fabric_brand": "image"
