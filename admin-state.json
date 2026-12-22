@@ -298,7 +298,32 @@
             "fabric_brand::ري ثوب": false,
             "fabric_brand::زخرفات": false
           },
-          "categories": {},
+          "categories": {
+            "604593805": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::ڤيرزاتشي": false
+              }
+            },
+            "919750293": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::ريثوب": false
+              }
+            },
+            "1693788052": {
+              "fields": {
+                "fabric_brand": true
+              },
+              "values": {
+                "fabric_brand::ڤيرزاتشي": false
+              }
+            }
+          },
           "presentation": {
             "style": "image",
             "fabric_type": "image",
@@ -2633,6 +2658,17 @@
             "image": "https://cdn.files.salla.network/other/2024087497/ddc33356-ad27-46f2-96ef-258f4343b59f-original.webp",
             "mode": "tile",
             "categoryIds": []
+          },
+          {
+            "mode": "image",
+            "valueEn": "",
+            "audience": "",
+            "field": "fabric_brand",
+            "value": "ڤيرزاتشي",
+            "image": "https://ahmadalkaid.github.io/js/filter-images/1797938806772-9f92eb3ac0555aab.webp",
+            "categoryIds": [
+              "919750293"
+            ]
           }
         ],
         "categoryRegistry": [
