@@ -261,7 +261,9 @@
         "showMySizeBar": false,
         "enableCategorySizeFinder": true,
         "filterVisibility": {
-          "customFields": [],
+          "customFields": [
+            "fabric_brand"
+          ],
           "customValues": [],
           "fields": {
             "style": false,
@@ -1210,11 +1212,11 @@
             "field": "size"
           },
           {
-            "label": "براند القماش",
+            "label": "براند",
             "field": "fabric_brand"
           },
           {
-            "label": "براند الشماغ",
+            "label": "براند",
             "field": "fabric_brand"
           },
           {
@@ -1298,7 +1300,7 @@
             "field": "color"
           },
           {
-            "label": "fabric brand",
+            "label": "brand",
             "field": "fabric_brand"
           },
           {
@@ -1426,11 +1428,11 @@
             "field": "thobe_type"
           },
           {
-            "label": "براند الثوب",
+            "label": "براند",
             "field": "fabric_brand"
           },
           {
-            "label": "Thobe Brand",
+            "label": "Brand",
             "field": "fabric_brand"
           },
           {
@@ -1490,11 +1492,11 @@
             "field": "color"
           },
           {
-            "label": "براند المنتج",
+            "label": "براند",
             "field": "fabric_brand"
           },
           {
-            "label": "Product Brand",
+            "label": "Brand",
             "field": "fabric_brand"
           },
           {
@@ -1905,7 +1907,7 @@
             },
             {
               "field": "fabric_brand",
-              "ar": "براند الشماغ",
+              "ar": "براند",
               "en": "Brand",
               "override": false
             },
