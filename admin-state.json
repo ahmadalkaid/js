@@ -315,11 +315,11 @@
               "values": {
                 "fabric_brand::ريثوب": false,
                 "fabric_brand::ڤيرزاتشي": true,
-                "fabric_design::سميراميس": true,
-                "fabric_type::سميراميس": true
+                "fabric_design::سميراميس": true
               },
               "presentation": {
-                "fabric_brand": "image"
+                "fabric_brand": "image",
+                "fabric_design": "image"
               },
               "visualOrder": [
                 {
@@ -2891,6 +2891,29 @@
             "categoryIds": [
               "1693788052"
             ]
+          },
+          {
+            "mode": "tile",
+            "field": "fabric_design",
+            "value": "سميراميس",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/7cd99c9c-5471-4126-8ddb-3a4746b74cba-333.33333333333x500-hsqmKlOG9Uogg3C60YhstN1cUks37Mub6NbIhjkx.jpg",
+            "categoryIds": [
+              "919750293"
+            ],
+            "label": "سميراميس",
+            "labelEn": "Semiramis"
+          },
+          {
+            "mode": "image",
+            "field": "fabric_type",
+            "value": "سميراميس كوري درجة أولى",
+            "audience": "",
+            "image": "https://cdn.salla.sa/PdBQYz/7cd99c9c-5471-4126-8ddb-3a4746b74cba-333.33333333333x500-hsqmKlOG9Uogg3C60YhstN1cUks37Mub6NbIhjkx.jpg",
+            "categoryIds": [
+              "919750293"
+            ],
+            "valueEn": "First-Grade Korean Semiramis"
           }
         ],
         "categoryRegistry": [
