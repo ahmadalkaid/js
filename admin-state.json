@@ -3416,7 +3416,79 @@
             "hideMarker": true,
             "filterMode": "source"
           }
-        ]
+        ],
+        "categoryLayouts": {
+          "919750293": {
+            "ar": {
+              "quick": {
+                "color::ابيض": {
+                  "field": "color",
+                  "value": "أبيض",
+                  "lane": "swatch",
+                  "hidden": true
+                },
+                "fabric_design::سميراميس": {
+                  "field": "fabric_design",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_use::سميراميس درجه اولي": {
+                  "field": "fabric_use",
+                  "value": "سميراميس درجة أولى",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::ڤيرزاتشي": {
+                  "field": "fabric_type",
+                  "value": "ڤيرزاتشي",
+                  "lane": "image",
+                  "removed": true
+                }
+              },
+              "values": {
+                "style::وقفه كامله": {
+                  "hidden": false,
+                  "removed": false
+                }
+              }
+            },
+            "en": {
+              "quick": {
+                "color::ابيض": {
+                  "field": "color",
+                  "value": "أبيض",
+                  "lane": "swatch",
+                  "hidden": true
+                },
+                "fabric_design::سميراميس": {
+                  "field": "fabric_design",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_use::سميراميس درجه اولي": {
+                  "field": "fabric_use",
+                  "value": "سميراميس درجة أولى",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::ڤيرزاتشي": {
+                  "field": "fabric_type",
+                  "value": "ڤيرزاتشي",
+                  "lane": "image",
+                  "removed": true
+                }
+              },
+              "values": {
+                "style::وقفه كامله": {
+                  "hidden": false,
+                  "removed": false
+                }
+              }
+            }
+          }
+        }
       },
       "enabled": true,
       "slug": "category-filters",
