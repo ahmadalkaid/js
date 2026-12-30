@@ -3635,7 +3635,63 @@
                   "ar": "طقم فنيلة وبوكسر",
                   "en": "Undershirt & Boxer Set",
                   "image": "https://cdn.salla.sa/PdBQYz/aHbidnpaIUpHNbFV6fJuYVH4oDg0hVQ34tFSxKYL.jpg"
+                },
+                "product_subcategory::بوكسر": {
+                  "field": "product_subcategory",
+                  "value": "بوكسر",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "بوكسر",
+                  "en": "Boxer",
+                  "image": "https://cdn.salla.sa/PdBQYz/0bc0c411-d0c7-4cb9-b5c4-1d981b3ba56b-333.33333333333x500-T47IIvOqG7GUDiQROvs6hWRpTBhp7PdFpvE5MwT1.jpg"
+                },
+                "product_subcategory::فنيله": {
+                  "field": "product_subcategory",
+                  "value": "فنيلة",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "فنيلة",
+                  "en": "Undershirt",
+                  "image": "https://cdn.salla.sa/PdBQYz/bbce3cbd-4618-4ea4-943c-ec525b45bb44-333.33333333333x500-ia3LZ1DposBcnQHsHHCpuAL2x9FIjnI5eg31Ny0l.jpg"
+                },
+                "product_subcategory::سروال طويل": {
+                  "field": "product_subcategory",
+                  "value": "سروال طويل",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "سروال طويل",
+                  "en": "Long Pants",
+                  "image": "https://cdn.salla.sa/PdBQYz/df896de8-a67e-45a4-97c8-b6bc0b5569e4-333.33333333333x500-V4pBm1TG0zzdTjyJ0S5SzzTMk5osqJcAz2lgVd3a.jpg"
+                },
+                "fabric_brand::ڤيرزاتشي": {
+                  "field": "fabric_brand",
+                  "value": "ڤيرزاتشي",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "ڤيرزاتشي",
+                  "en": "Versace",
+                  "image": "https://ahmadalkaid.github.io/js/filter-images/1797938806772-9f92eb3ac0555aab.webp"
                 }
+              },
+              "order": {
+                "image": [
+                  "fabric_season::شتوي",
+                  "thobe_type::رسمي",
+                  "fabric_feature::عصري",
+                  "thobe_type::مطرز",
+                  "fabric_feature::ملمس الصوف",
+                  "fabric_type::سميراميس",
+                  "fabric_type::مودال",
+                  "fabric_brand::ڤيرزاتشي",
+                  "product_subcategory::طقم فنيله وبوكسر",
+                  "product_subcategory::سروال طويل",
+                  "product_subcategory::فنيله",
+                  "product_subcategory::بوكسر"
+                ]
               }
             },
             "en": {
@@ -3691,7 +3747,63 @@
                   "ar": "طقم فنيلة وبوكسر",
                   "en": "Undershirt & Boxer Set",
                   "image": "https://cdn.salla.sa/PdBQYz/aHbidnpaIUpHNbFV6fJuYVH4oDg0hVQ34tFSxKYL.jpg"
+                },
+                "product_subcategory::بوكسر": {
+                  "field": "product_subcategory",
+                  "value": "بوكسر",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "بوكسر",
+                  "en": "Boxer",
+                  "image": "https://cdn.salla.sa/PdBQYz/0bc0c411-d0c7-4cb9-b5c4-1d981b3ba56b-333.33333333333x500-T47IIvOqG7GUDiQROvs6hWRpTBhp7PdFpvE5MwT1.jpg"
+                },
+                "product_subcategory::فنيله": {
+                  "field": "product_subcategory",
+                  "value": "فنيلة",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "فنيلة",
+                  "en": "Undershirt",
+                  "image": "https://cdn.salla.sa/PdBQYz/bbce3cbd-4618-4ea4-943c-ec525b45bb44-333.33333333333x500-ia3LZ1DposBcnQHsHHCpuAL2x9FIjnI5eg31Ny0l.jpg"
+                },
+                "product_subcategory::سروال طويل": {
+                  "field": "product_subcategory",
+                  "value": "سروال طويل",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "سروال طويل",
+                  "en": "Long Pants",
+                  "image": "https://cdn.salla.sa/PdBQYz/df896de8-a67e-45a4-97c8-b6bc0b5569e4-333.33333333333x500-V4pBm1TG0zzdTjyJ0S5SzzTMk5osqJcAz2lgVd3a.jpg"
+                },
+                "fabric_brand::ڤيرزاتشي": {
+                  "field": "fabric_brand",
+                  "value": "ڤيرزاتشي",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "ڤيرزاتشي",
+                  "en": "Versace",
+                  "image": "https://ahmadalkaid.github.io/js/filter-images/1797938806772-9f92eb3ac0555aab.webp"
                 }
+              },
+              "order": {
+                "image": [
+                  "fabric_season::شتوي",
+                  "thobe_type::رسمي",
+                  "fabric_feature::عصري",
+                  "thobe_type::مطرز",
+                  "fabric_feature::ملمس الصوف",
+                  "fabric_type::سميراميس",
+                  "fabric_type::مودال",
+                  "fabric_brand::ڤيرزاتشي",
+                  "product_subcategory::طقم فنيله وبوكسر",
+                  "product_subcategory::سروال طويل",
+                  "product_subcategory::فنيله",
+                  "product_subcategory::بوكسر"
+                ]
               }
             }
           },
