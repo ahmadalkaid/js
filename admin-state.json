@@ -1798,6 +1798,30 @@
           {
             "label": "Fabric Design",
             "field": "fabric_design"
+          },
+          {
+            "label": "تصنيفات اللون",
+            "field": "color"
+          },
+          {
+            "label": "Color Classifications",
+            "field": "color"
+          },
+          {
+            "label": "Color Classification",
+            "field": "color"
+          },
+          {
+            "label": "لون المنتج",
+            "field": "color"
+          },
+          {
+            "label": "Product Color",
+            "field": "color"
+          },
+          {
+            "label": "Product Colour",
+            "field": "color"
           }
         ],
         "fieldCatalog": [
@@ -2999,7 +3023,8 @@
               "شتوي2026",
               "شتوي 2026",
               "شتاء 2026",
-              "شتاء2026"
+              "شتاء2026",
+              "Winter 2026"
             ],
             "sourceMatchers": [
               {
@@ -3167,7 +3192,8 @@
               }
             ],
             "hideMarker": true,
-            "filterMode": "source"
+            "filterMode": "source",
+            "directCategoryDefault": true
           }
         ],
         "categoryLayouts": {
@@ -3185,6 +3211,12 @@
                   "value": "ڤيرزاتشي",
                   "lane": "image",
                   "removed": true
+                },
+                "fabric_feature::سميراميس درجه اولي": {
+                  "field": "fabric_feature",
+                  "value": "سميراميس درجة أولى",
+                  "lane": "image",
+                  "hidden": true
                 }
               },
               "values": {}
@@ -3202,6 +3234,12 @@
                   "value": "ڤيرزاتشي",
                   "lane": "image",
                   "removed": true
+                },
+                "fabric_feature::سميراميس درجه اولي": {
+                  "field": "fabric_feature",
+                  "value": "سميراميس درجة أولى",
+                  "lane": "image",
+                  "hidden": true
                 }
               },
               "values": {}
