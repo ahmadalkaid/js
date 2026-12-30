@@ -3900,6 +3900,188 @@
                 }
               }
             }
+          },
+          "1835961503": {
+            "ar": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::شماغ": {
+                  "field": "product_subcategory",
+                  "value": "شماغ",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "شماغ",
+                  "en": "Shemagh",
+                  "image": "https://cdn.salla.sa/PdBQYz/a72ace6d-61c2-4d2a-9d62-cb6c635d31ce-333.33333333333x500-jvpyAbVSIGKc2Q4PU3NwUjsPjFaZCnwdPkfb2Cry.webp"
+                },
+                "product_subcategory::شماغ كشميري": {
+                  "field": "product_subcategory",
+                  "value": "شماغ كشميري",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "شماغ كشميري",
+                  "en": "Kashmiri Shemagh",
+                  "image": "https://cdn.files.salla.network/other/2024087497/739879f8-50db-4010-a88e-2aacee8ff3cd-original.webp"
+                },
+                "fabric_brand::ڤيرزاتشي": {
+                  "field": "fabric_brand",
+                  "value": "ڤيرزاتشي",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "ڤيرزاتشي",
+                  "en": "Versace",
+                  "image": "https://ahmadalkaid.github.io/js/filter-images/1797938806772-9f92eb3ac0555aab.webp"
+                }
+              },
+              "order": {
+                "image": [
+                  "fabric_season::شتوي",
+                  "thobe_type::رسمي",
+                  "fabric_feature::عصري",
+                  "thobe_type::مطرز",
+                  "fabric_feature::ملمس الصوف",
+                  "fabric_type::سميراميس",
+                  "fabric_type::مودال",
+                  "fabric_brand::ڤيرزاتشي",
+                  "product_subcategory::شماغ",
+                  "product_subcategory::شماغ كشميري"
+                ]
+              }
+            },
+            "en": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::شماغ": {
+                  "field": "product_subcategory",
+                  "value": "شماغ",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "شماغ",
+                  "en": "Shemagh",
+                  "image": "https://cdn.salla.sa/PdBQYz/a72ace6d-61c2-4d2a-9d62-cb6c635d31ce-333.33333333333x500-jvpyAbVSIGKc2Q4PU3NwUjsPjFaZCnwdPkfb2Cry.webp"
+                },
+                "product_subcategory::شماغ كشميري": {
+                  "field": "product_subcategory",
+                  "value": "شماغ كشميري",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "شماغ كشميري",
+                  "en": "Kashmiri Shemagh",
+                  "image": "https://cdn.files.salla.network/other/2024087497/739879f8-50db-4010-a88e-2aacee8ff3cd-original.webp"
+                },
+                "fabric_brand::ڤيرزاتشي": {
+                  "field": "fabric_brand",
+                  "value": "ڤيرزاتشي",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "ڤيرزاتشي",
+                  "en": "Versace",
+                  "image": "https://ahmadalkaid.github.io/js/filter-images/1797938806772-9f92eb3ac0555aab.webp"
+                }
+              },
+              "order": {
+                "image": [
+                  "fabric_season::شتوي",
+                  "thobe_type::رسمي",
+                  "fabric_feature::عصري",
+                  "thobe_type::مطرز",
+                  "fabric_feature::ملمس الصوف",
+                  "fabric_type::سميراميس",
+                  "fabric_type::مودال",
+                  "fabric_brand::ڤيرزاتشي",
+                  "product_subcategory::شماغ",
+                  "product_subcategory::شماغ كشميري"
+                ]
+              }
+            }
           }
         }
       },
