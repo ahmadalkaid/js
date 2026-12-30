@@ -3244,6 +3244,100 @@
               },
               "values": {}
             }
+          },
+          "1824113488": {
+            "ar": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                }
+              }
+            },
+            "en": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                }
+              }
+            }
           }
         }
       },
