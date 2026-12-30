@@ -3197,6 +3197,232 @@
           }
         ],
         "categoryLayouts": {
+          "519551816": {
+            "ar": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::ساده": {
+                  "field": "product_subcategory",
+                  "value": "سادة",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "سادة",
+                  "en": "Plain",
+                  "image": "https://cdn.salla.sa/PdBQYz/dddd1f92-8bce-46e4-9a66-9ebb4c16adff-333.33333333333x500-bBPYN3cB38TiJ21WXFHHu94Ml1uNGe6iGBqgKmzb.jpg"
+                },
+                "product_subcategory::مطرزه": {
+                  "field": "product_subcategory",
+                  "value": "مطرزة",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "مطرزة",
+                  "en": "Embroidered",
+                  "image": "https://cdn.salla.sa/PdBQYz/f60c060a-44fe-4694-aef8-99946fa371e6-333.33333333333x500-ugk55BmGvi26KtAcEk7qLyVEQe66oOKwnNt1KjI6.jpg"
+                },
+                "product_subcategory::مغربيه": {
+                  "field": "product_subcategory",
+                  "value": "مغربية",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "مغربية",
+                  "en": "Moroccan",
+                  "image": "https://cdn.salla.sa/PdBQYz/cad2cdb1-a001-4bd9-959a-36699104db63-333.33333333333x500-FlbT3JrlGWYBOypmCgHFR8oZU3ScVgrMpk8KddWw.jpg"
+                },
+                "product_subcategory::اماراتيه": {
+                  "field": "product_subcategory",
+                  "value": "إماراتية",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "إماراتية",
+                  "en": "Emirati",
+                  "image": "https://cdn.salla.sa/PdBQYz/e8f17952-15ec-452f-a747-e5a0f205ef54-333.33333333333x500-cgbqc0SoAZ5wcnUdAMw8hx17H8tzS1YsgDJHsz7w.jpg"
+                },
+                "product_subcategory::عمانيه": {
+                  "field": "product_subcategory",
+                  "value": "عمانية",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "عمانية",
+                  "en": "Omani",
+                  "image": "https://cdn.salla.sa/PdBQYz/92587d63-a2dc-4a23-b79d-79f4160de1e0-333.33333333333x500-3NcyZuVHcsSEttzBw7gxLSD0OnwL2q9uH9HQ0Jx5.jpg"
+                }
+              },
+              "order": {
+                "image": [
+                  "fabric_season::شتوي",
+                  "thobe_type::رسمي",
+                  "fabric_feature::عصري",
+                  "thobe_type::مطرز",
+                  "fabric_feature::ملمس الصوف",
+                  "fabric_type::سميراميس",
+                  "fabric_type::مودال",
+                  "product_subcategory::ساده",
+                  "product_subcategory::مغربيه",
+                  "product_subcategory::اماراتيه",
+                  "product_subcategory::عمانيه",
+                  "product_subcategory::مطرزه"
+                ]
+              }
+            },
+            "en": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::ساده": {
+                  "field": "product_subcategory",
+                  "value": "سادة",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "سادة",
+                  "en": "Plain",
+                  "image": "https://cdn.salla.sa/PdBQYz/dddd1f92-8bce-46e4-9a66-9ebb4c16adff-333.33333333333x500-bBPYN3cB38TiJ21WXFHHu94Ml1uNGe6iGBqgKmzb.jpg"
+                },
+                "product_subcategory::مطرزه": {
+                  "field": "product_subcategory",
+                  "value": "مطرزة",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "مطرزة",
+                  "en": "Embroidered",
+                  "image": "https://cdn.salla.sa/PdBQYz/f60c060a-44fe-4694-aef8-99946fa371e6-333.33333333333x500-ugk55BmGvi26KtAcEk7qLyVEQe66oOKwnNt1KjI6.jpg"
+                },
+                "product_subcategory::مغربيه": {
+                  "field": "product_subcategory",
+                  "value": "مغربية",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "مغربية",
+                  "en": "Moroccan",
+                  "image": "https://cdn.salla.sa/PdBQYz/cad2cdb1-a001-4bd9-959a-36699104db63-333.33333333333x500-FlbT3JrlGWYBOypmCgHFR8oZU3ScVgrMpk8KddWw.jpg"
+                },
+                "product_subcategory::اماراتيه": {
+                  "field": "product_subcategory",
+                  "value": "إماراتية",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "إماراتية",
+                  "en": "Emirati",
+                  "image": "https://cdn.salla.sa/PdBQYz/e8f17952-15ec-452f-a747-e5a0f205ef54-333.33333333333x500-cgbqc0SoAZ5wcnUdAMw8hx17H8tzS1YsgDJHsz7w.jpg"
+                },
+                "product_subcategory::عمانيه": {
+                  "field": "product_subcategory",
+                  "value": "عمانية",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "عمانية",
+                  "en": "Omani",
+                  "image": "https://cdn.salla.sa/PdBQYz/92587d63-a2dc-4a23-b79d-79f4160de1e0-333.33333333333x500-3NcyZuVHcsSEttzBw7gxLSD0OnwL2q9uH9HQ0Jx5.jpg"
+                }
+              },
+              "order": {
+                "image": [
+                  "fabric_season::شتوي",
+                  "thobe_type::رسمي",
+                  "fabric_feature::عصري",
+                  "thobe_type::مطرز",
+                  "fabric_feature::ملمس الصوف",
+                  "fabric_type::سميراميس",
+                  "fabric_type::مودال",
+                  "product_subcategory::ساده",
+                  "product_subcategory::مغربيه",
+                  "product_subcategory::اماراتيه",
+                  "product_subcategory::عمانيه",
+                  "product_subcategory::مطرزه"
+                ]
+              }
+            }
+          },
           "919750293": {
             "ar": {
               "quick": {
