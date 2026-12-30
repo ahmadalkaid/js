@@ -4301,6 +4301,140 @@
               }
             }
           },
+          "1611322960": {
+            "ar": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::سديري": {
+                  "field": "product_subcategory",
+                  "value": "سديري",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "سديري",
+                  "en": "Vest",
+                  "image": "https://cdn.files.salla.network/other/2024087497/b195cff5-43c9-4c27-8fe1-6f79128f98a7-original.webp"
+                },
+                "product_subcategory::جاكيت": {
+                  "field": "product_subcategory",
+                  "value": "جاكيت",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "جاكيت",
+                  "en": "Jacket",
+                  "image": "https://cdn.files.salla.network/other/2024087497/75b9442d-3d97-405e-93be-687b2dcd53e5-original.webp"
+                }
+              }
+            },
+            "en": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::سديري": {
+                  "field": "product_subcategory",
+                  "value": "سديري",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "سديري",
+                  "en": "Vest",
+                  "image": "https://cdn.files.salla.network/other/2024087497/b195cff5-43c9-4c27-8fe1-6f79128f98a7-original.webp"
+                },
+                "product_subcategory::جاكيت": {
+                  "field": "product_subcategory",
+                  "value": "جاكيت",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "جاكيت",
+                  "en": "Jacket",
+                  "image": "https://cdn.files.salla.network/other/2024087497/75b9442d-3d97-405e-93be-687b2dcd53e5-original.webp"
+                }
+              }
+            }
+          },
           "1824113488": {
             "ar": {
               "quick": {
