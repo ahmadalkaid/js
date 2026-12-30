@@ -3212,9 +3212,177 @@
                   "lane": "image",
                   "removed": true
                 },
+                "fabric_type::توفسيل ياباني": {
+                  "field": "fabric_type",
+                  "value": "توفسيل ياباني",
+                  "lane": "image",
+                  "hidden": true
+                },
                 "fabric_feature::سميراميس درجه اولي": {
                   "field": "fabric_feature",
                   "value": "سميراميس درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::نص وقفه": {
+                  "field": "fabric_feel",
+                  "value": "نص وقفة",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::ربع وقفه": {
+                  "field": "fabric_feel",
+                  "value": "ربع وقفة",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::منسدل": {
+                  "field": "fabric_feel",
+                  "value": "منسدل",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::تترون درجه اولي": {
+                  "field": "fabric_type",
+                  "value": "تترون درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::ثلث وقفه": {
+                  "field": "fabric_feel",
+                  "value": "ثلث وقفة",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::ريثوب": {
+                  "field": "fabric_type",
+                  "value": "ريثوب",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::سلك درجه اولي": {
+                  "field": "fabric_type",
+                  "value": "سلك درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::ڤيسكوز": {
+                  "field": "fabric_type",
+                  "value": "ڤيسكوز",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::سميراميس كوري درجه اولي": {
+                  "field": "fabric_type",
+                  "value": "سميراميس كوري درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::مخلوط ڤينو": {
+                  "field": "fabric_type",
+                  "value": "مخلوط ڤينو",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::تترون كوري": {
+                  "field": "fabric_type",
+                  "value": "تترون كوري",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::مخلوط ڤينو ياباني": {
+                  "field": "fabric_type",
+                  "value": "مخلوط ڤينو ياباني",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::فاخر": {
+                  "field": "fabric_brand",
+                  "value": "فاخر",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::فينيري": {
+                  "field": "fabric_brand",
+                  "value": "فينيري",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::قطن 100": {
+                  "field": "fabric_brand",
+                  "value": "قطن 100%",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::اعمال برايم": {
+                  "field": "fabric_brand",
+                  "value": "اعمال برايم",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::اليزيه": {
+                  "field": "fabric_brand",
+                  "value": "إليزيه",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلد": {
+                  "field": "fabric_type",
+                  "value": "جلد",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات نص كم": {
+                  "field": "fabric_type",
+                  "value": "جلابيات نص كم",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات كم طويل": {
+                  "field": "fabric_type",
+                  "value": "جلابيات كم طويل",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات ازرار": {
+                  "field": "fabric_type",
+                  "value": "جلابيات ازرار",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات سحاب": {
+                  "field": "fabric_type",
+                  "value": "جلابيات سحاب",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_design::جلابيات مغربيه": {
+                  "field": "fabric_design",
+                  "value": "جلابيات مغربية",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_design::جلابيات عماني": {
+                  "field": "fabric_design",
+                  "value": "جلابيات عماني",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::كاجوال": {
+                  "field": "fabric_brand",
+                  "value": "كاجوال",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::وسم": {
+                  "field": "fabric_brand",
+                  "value": "وسم",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_design::جلابيات اماراتيه": {
+                  "field": "fabric_design",
+                  "value": "جلابيات اماراتية",
                   "lane": "image",
                   "hidden": true
                 }
@@ -3235,14 +3403,296 @@
                   "lane": "image",
                   "removed": true
                 },
+                "fabric_type::توفسيل ياباني": {
+                  "field": "fabric_type",
+                  "value": "توفسيل ياباني",
+                  "lane": "image",
+                  "hidden": true
+                },
                 "fabric_feature::سميراميس درجه اولي": {
                   "field": "fabric_feature",
                   "value": "سميراميس درجة أولى",
                   "lane": "image",
                   "hidden": true
+                },
+                "fabric_feel::نص وقفه": {
+                  "field": "fabric_feel",
+                  "value": "نص وقفة",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::ربع وقفه": {
+                  "field": "fabric_feel",
+                  "value": "ربع وقفة",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::منسدل": {
+                  "field": "fabric_feel",
+                  "value": "منسدل",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::تترون درجه اولي": {
+                  "field": "fabric_type",
+                  "value": "تترون درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_feel::ثلث وقفه": {
+                  "field": "fabric_feel",
+                  "value": "ثلث وقفة",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::ريثوب": {
+                  "field": "fabric_type",
+                  "value": "ريثوب",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::سلك درجه اولي": {
+                  "field": "fabric_type",
+                  "value": "سلك درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::ڤيسكوز": {
+                  "field": "fabric_type",
+                  "value": "ڤيسكوز",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::سميراميس كوري درجه اولي": {
+                  "field": "fabric_type",
+                  "value": "سميراميس كوري درجة أولى",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::مخلوط ڤينو": {
+                  "field": "fabric_type",
+                  "value": "مخلوط ڤينو",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::تترون كوري": {
+                  "field": "fabric_type",
+                  "value": "تترون كوري",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::مخلوط ڤينو ياباني": {
+                  "field": "fabric_type",
+                  "value": "مخلوط ڤينو ياباني",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::فاخر": {
+                  "field": "fabric_brand",
+                  "value": "فاخر",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::فينيري": {
+                  "field": "fabric_brand",
+                  "value": "فينيري",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::قطن 100": {
+                  "field": "fabric_brand",
+                  "value": "قطن 100%",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::اعمال برايم": {
+                  "field": "fabric_brand",
+                  "value": "اعمال برايم",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::اليزيه": {
+                  "field": "fabric_brand",
+                  "value": "إليزيه",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلد": {
+                  "field": "fabric_type",
+                  "value": "جلد",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات نص كم": {
+                  "field": "fabric_type",
+                  "value": "جلابيات نص كم",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات كم طويل": {
+                  "field": "fabric_type",
+                  "value": "جلابيات كم طويل",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات ازرار": {
+                  "field": "fabric_type",
+                  "value": "جلابيات ازرار",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_type::جلابيات سحاب": {
+                  "field": "fabric_type",
+                  "value": "جلابيات سحاب",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_design::جلابيات مغربيه": {
+                  "field": "fabric_design",
+                  "value": "جلابيات مغربية",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_design::جلابيات عماني": {
+                  "field": "fabric_design",
+                  "value": "جلابيات عماني",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::كاجوال": {
+                  "field": "fabric_brand",
+                  "value": "كاجوال",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_brand::وسم": {
+                  "field": "fabric_brand",
+                  "value": "وسم",
+                  "lane": "image",
+                  "hidden": true
+                },
+                "fabric_design::جلابيات اماراتيه": {
+                  "field": "fabric_design",
+                  "value": "جلابيات اماراتية",
+                  "lane": "image",
+                  "hidden": true
                 }
               },
               "values": {}
+            }
+          },
+          "1265055819": {
+            "ar": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::طقم فنيله وبوكسر": {
+                  "field": "product_subcategory",
+                  "value": "طقم فنيلة وبوكسر",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "طقم فنيلة وبوكسر",
+                  "en": "Undershirt & Boxer Set",
+                  "image": "https://cdn.salla.sa/PdBQYz/aHbidnpaIUpHNbFV6fJuYVH4oDg0hVQ34tFSxKYL.jpg"
+                }
+              }
+            },
+            "en": {
+              "quick": {
+                "fabric_season::شتوي": {
+                  "field": "fabric_season",
+                  "value": "شتوي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::عصري": {
+                  "field": "fabric_feature",
+                  "value": "عصري",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::رسمي": {
+                  "field": "thobe_type",
+                  "value": "رسمي",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_feature::ملمس الصوف": {
+                  "field": "fabric_feature",
+                  "value": "ملمس الصوف",
+                  "lane": "image",
+                  "removed": true
+                },
+                "thobe_type::مطرز": {
+                  "field": "thobe_type",
+                  "value": "مطرز",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::مودال": {
+                  "field": "fabric_type",
+                  "value": "مودال",
+                  "lane": "image",
+                  "removed": true
+                },
+                "fabric_type::سميراميس": {
+                  "field": "fabric_type",
+                  "value": "سميراميس",
+                  "lane": "image",
+                  "removed": true
+                },
+                "product_subcategory::طقم فنيله وبوكسر": {
+                  "field": "product_subcategory",
+                  "value": "طقم فنيلة وبوكسر",
+                  "lane": "image",
+                  "hidden": false,
+                  "removed": false,
+                  "ar": "طقم فنيلة وبوكسر",
+                  "en": "Undershirt & Boxer Set",
+                  "image": "https://cdn.salla.sa/PdBQYz/aHbidnpaIUpHNbFV6fJuYVH4oDg0hVQ34tFSxKYL.jpg"
+                }
+              }
             }
           },
           "1824113488": {
